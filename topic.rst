@@ -5062,6 +5062,7 @@ kernelsu
 
 * `Baka-SU/BakaSU <https://github.com/Baka-SU/BakaSU>`_
 * `Dr-TSNG/ZygiskNext <https://github.com/Dr-TSNG/ZygiskNext>`_
+* `Tools-cx-app/meta-magic_mount-rs <https://github.com/Tools-cx-app/meta-magic_mount-rs>`_
 * `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
 * `awesome-android-root/awesome-android-root <https://github.com/awesome-android-root/awesome-android-root>`_
 * `bindhosts/bindhosts <https://github.com/bindhosts/bindhosts>`_
@@ -5070,6 +5071,7 @@ kernelsu-module
 ^^^^^^^^^^^^^^^
 
 * `Dr-TSNG/altdb <https://github.com/Dr-TSNG/altdb>`_
+* `Tools-cx-app/meta-magic_mount-rs <https://github.com/Tools-cx-app/meta-magic_mount-rs>`_
 * `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
 * `awesome-android-root/awesome-android-root <https://github.com/awesome-android-root/awesome-android-root>`_
 
