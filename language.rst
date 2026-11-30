@@ -19,7 +19,6 @@ C
 * `Bibapcs/BibaYanji <https://github.com/Bibapcs/BibaYanji>`_
 * `Cisco-Talos/clamav <https://github.com/Cisco-Talos/clamav>`_
 * `Dr-TSNG/ZygiskNext <https://github.com/Dr-TSNG/ZygiskNext>`_
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
 * `HandBrake/HandBrake <https://github.com/HandBrake/HandBrake>`_
 * `LuaJIT/LuaJIT <https://github.com/LuaJIT/LuaJIT>`_
 * `NLnetLabs/unbound <https://github.com/NLnetLabs/unbound>`_
@@ -109,7 +108,6 @@ Go
 * `Createitv/agc-cli <https://github.com/Createitv/agc-cli>`_
 * `DNSControl/dnscontrol <https://github.com/DNSControl/dnscontrol>`_
 * `DrWhax/unfairplay <https://github.com/DrWhax/unfairplay>`_
-* `HyNetworks/hysteria <https://github.com/HyNetworks/hysteria>`_
 * `JetBrains/go-modern-guidelines <https://github.com/JetBrains/go-modern-guidelines>`_
 * `MobAI-App/simslim <https://github.com/MobAI-App/simslim>`_
 * `SagerNet/sing-box <https://github.com/SagerNet/sing-box>`_
@@ -145,7 +143,6 @@ Go
 * `shoenig/test <https://github.com/shoenig/test>`_
 * `ssut/payload-dumper-go <https://github.com/ssut/payload-dumper-go>`_
 * `syncthing/syncthing <https://github.com/syncthing/syncthing>`_
-* `usememos/memos <https://github.com/usememos/memos>`_
 * `woodpecker-ci/woodpecker <https://github.com/woodpecker-ci/woodpecker>`_
 
 HTML
@@ -165,6 +162,11 @@ Haskell
 * `hledgerorg/hledger <https://github.com/hledgerorg/hledger>`_
 * `simplex-chat/simplexmq <https://github.com/simplex-chat/simplexmq>`_
 * `ucsd-progsys/liquidhaskell <https://github.com/ucsd-progsys/liquidhaskell>`_
+
+Haxe
+^^^^
+
+* `tiqian-cjk/tiqian <https://github.com/tiqian-cjk/tiqian>`_
 
 Java
 ^^^^
@@ -258,7 +260,6 @@ Kotlin
 * `YuKongA/payload_extract_gui <https://github.com/YuKongA/payload_extract_gui>`_
 * `YuKongA/scripta <https://github.com/YuKongA/scripta>`_
 * `aistra0528/Hail <https://github.com/aistra0528/Hail>`_
-* `android/skills <https://github.com/android/skills>`_
 * `anilbeesetti/nextplayer <https://github.com/anilbeesetti/nextplayer>`_
 * `chenxiaolong/BCR <https://github.com/chenxiaolong/BCR>`_
 * `chenxiaolong/BasicSync <https://github.com/chenxiaolong/BasicSync>`_
@@ -394,14 +395,13 @@ Python
 * `WeblateOrg/weblate <https://github.com/WeblateOrg/weblate>`_
 * `astral-sh/ty <https://github.com/astral-sh/ty>`_
 * `baidu/Unlimited-OCR <https://github.com/baidu/Unlimited-OCR>`_
+* `chenshuo/typeset <https://github.com/chenshuo/typeset>`_
 * `dortania/OpenCore-Legacy-Patcher <https://github.com/dortania/OpenCore-Legacy-Patcher>`_
 * `dwolfhub/zxcvbn-python <https://github.com/dwolfhub/zxcvbn-python>`_
 * `gidgethub/gidgethub <https://github.com/gidgethub/gidgethub>`_
 * `jawah/niquests <https://github.com/jawah/niquests>`_
 * `justinwetch/HIGAgentSkills <https://github.com/justinwetch/HIGAgentSkills>`_
 * `karpetrosyan/hishel <https://github.com/karpetrosyan/hishel>`_
-* `lilialla/request-right-skill-reference <https://github.com/lilialla/request-right-skill-reference>`_
-* `linhay/harmony-next.skills <https://github.com/linhay/harmony-next.skills>`_
 * `madeye/subtitle_anywhere <https://github.com/madeye/subtitle_anywhere>`_
 * `marshmallow-code/marshmallow <https://github.com/marshmallow-code/marshmallow>`_
 * `matrix-org/synapse-s3-storage-provider <https://github.com/matrix-org/synapse-s3-storage-provider>`_
@@ -409,7 +409,6 @@ Python
 * `mitmproxy/mitmproxy <https://github.com/mitmproxy/mitmproxy>`_
 * `mizorewww/laya-coreml <https://github.com/mizorewww/laya-coreml>`_
 * `mizorewww/laya-mlx <https://github.com/mizorewww/laya-mlx>`_
-* `morganlinton/BeautifulRust <https://github.com/morganlinton/BeautifulRust>`_
 * `mwilliamson/python-mammoth <https://github.com/mwilliamson/python-mammoth>`_
 * `nikopueringer/CorridorKey <https://github.com/nikopueringer/CorridorKey>`_
 * `nullmoth/1401 <https://github.com/nullmoth/1401>`_
@@ -623,6 +622,7 @@ Swift
 * `dfed/swift-async-queue <https://github.com/dfed/swift-async-queue>`_
 * `dimasusername/TaskGate <https://github.com/dimasusername/TaskGate>`_
 * `drumih/turbo-fieldfare <https://github.com/drumih/turbo-fieldfare>`_
+* `elementary-swift/actor-rpc <https://github.com/elementary-swift/actor-rpc>`_
 * `f/textream <https://github.com/f/textream>`_
 * `fatbobman/CoreDataEvolution <https://github.com/fatbobman/CoreDataEvolution>`_
 * `fatbobman/ObservableDefaults <https://github.com/fatbobman/ObservableDefaults>`_
@@ -750,7 +750,6 @@ TypeScript
 * `TimeleapLabs/sia <https://github.com/TimeleapLabs/sia>`_
 * `UNIkeEN/SJMCL <https://github.com/UNIkeEN/SJMCL>`_
 * `akazwz/hostc <https://github.com/akazwz/hostc>`_
-* `ameyalambat/swiftui-skills <https://github.com/ameyalambat/swiftui-skills>`_
 * `angular/angular <https://github.com/angular/angular>`_
 * `awesome-android-root/awesome-android-root <https://github.com/awesome-android-root/awesome-android-root>`_
 * `ax-design/ax-design.github.io <https://github.com/ax-design/ax-design.github.io>`_
@@ -797,6 +796,7 @@ TypeScript
 * `toss/es-toolkit <https://github.com/toss/es-toolkit>`_
 * `umami-software/umami <https://github.com/umami-software/umami>`_
 * `unocss/unocss <https://github.com/unocss/unocss>`_
+* `usememos/memos <https://github.com/usememos/memos>`_
 * `useplunk/plunk <https://github.com/useplunk/plunk>`_
 * `voidzero-dev/vite-plus <https://github.com/voidzero-dev/vite-plus>`_
 * `withastro/astro <https://github.com/withastro/astro>`_

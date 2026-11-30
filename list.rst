@@ -129,7 +129,6 @@ DOMAIN: Network
 ^^^^^^^^^^^^^^^
 
 * `DNSControl/dnscontrol <https://github.com/DNSControl/dnscontrol>`_
-* `HyNetworks/hysteria <https://github.com/HyNetworks/hysteria>`_
 * `RTLPlayground/firmware <https://github.com/RTLPlayground/firmware>`_
 * `SagerNet/sing-box <https://github.com/SagerNet/sing-box>`_
 * `TeddyHuang-00/sshping <https://github.com/TeddyHuang-00/sshping>`_
@@ -178,6 +177,7 @@ DOMAIN: Typography
 * `HenryXiaoYang/realtime-tex <https://github.com/HenryXiaoYang/realtime-tex>`_
 * `JetBrains/JetBrainsMono <https://github.com/JetBrains/JetBrainsMono>`_
 * `TakWolf/ark-pixel-font <https://github.com/TakWolf/ark-pixel-font>`_
+* `chenshuo/typeset <https://github.com/chenshuo/typeset>`_
 * `chianjin/zhvt-classic <https://github.com/chianjin/zhvt-classic>`_
 * `clerkma/ptex-ng <https://github.com/clerkma/ptex-ng>`_
 * `cmhughes/latexindent.pl <https://github.com/cmhughes/latexindent.pl>`_
@@ -191,6 +191,7 @@ DOMAIN: Typography
 * `storytold/indd-utils <https://github.com/storytold/indd-utils>`_
 * `subframe7536/maple-font <https://github.com/subframe7536/maple-font>`_
 * `subframe7536/obsidian-theme-maple <https://github.com/subframe7536/obsidian-theme-maple>`_
+* `tiqian-cjk/tiqian <https://github.com/tiqian-cjk/tiqian>`_
 
 DOMAIN: VPS / VDS
 ^^^^^^^^^^^^^^^^^
@@ -235,7 +236,6 @@ KNOWHOW: Agent
 
 * `Alice39s/agent-stash <https://github.com/Alice39s/agent-stash>`_
 * `EveryInc/compound-engineering-plugin <https://github.com/EveryInc/compound-engineering-plugin>`_
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
 * `HammingDev/haiming-app-monetization <https://github.com/HammingDev/haiming-app-monetization>`_
 * `Hisn00w/ASu-skills <https://github.com/Hisn00w/ASu-skills>`_
 * `Ikaleio/lm-detector <https://github.com/Ikaleio/lm-detector>`_
@@ -245,8 +245,6 @@ KNOWHOW: Agent
 * `OpenBMB/MiniCPM <https://github.com/OpenBMB/MiniCPM>`_
 * `YD-233/kimi-break <https://github.com/YD-233/kimi-break>`_
 * `ZzzLc0405/photo-abstract-editorial <https://github.com/ZzzLc0405/photo-abstract-editorial>`_
-* `ameyalambat/swiftui-skills <https://github.com/ameyalambat/swiftui-skills>`_
-* `android/skills <https://github.com/android/skills>`_
 * `baidu/Unlimited-OCR <https://github.com/baidu/Unlimited-OCR>`_
 * `deepseek-ai/chat-demo <https://github.com/deepseek-ai/chat-demo>`_
 * `deepseek-ai/deepseek-harness <https://github.com/deepseek-ai/deepseek-harness>`_
@@ -259,15 +257,12 @@ KNOWHOW: Agent
 * `laosb/agentc <https://github.com/laosb/agentc>`_
 * `lcandy2/sim-agentation <https://github.com/lcandy2/sim-agentation>`_
 * `ldomaradzki/xcsift <https://github.com/ldomaradzki/xcsift>`_
-* `lilialla/request-right-skill-reference <https://github.com/lilialla/request-right-skill-reference>`_
-* `linhay/harmony-next.skills <https://github.com/linhay/harmony-next.skills>`_
 * `lycorp-jp/sim-use <https://github.com/lycorp-jp/sim-use>`_
 * `mexicat/pdoom-video <https://github.com/mexicat/pdoom-video>`_
 * `mfskys/M3E-Skills <https://github.com/mfskys/M3E-Skills>`_
 * `mizorewww/laya-coreml <https://github.com/mizorewww/laya-coreml>`_
 * `mizorewww/laya-mlx <https://github.com/mizorewww/laya-mlx>`_
 * `mjmirza/app-store-compliance <https://github.com/mjmirza/app-store-compliance>`_
-* `morganlinton/BeautifulRust <https://github.com/morganlinton/BeautifulRust>`_
 * `pbakaus/impeccable <https://github.com/pbakaus/impeccable>`_
 * `smol-machines/smolvm <https://github.com/smol-machines/smolvm>`_
 * `trycua/cua <https://github.com/trycua/cua>`_
@@ -337,6 +332,7 @@ LANG: Kotlin / Java
 * `square/workflow-kotlin <https://github.com/square/workflow-kotlin>`_
 * `suqi8/coui <https://github.com/suqi8/coui>`_
 * `terrakok/kmp-awesome <https://github.com/terrakok/kmp-awesome>`_
+* `tiqian-cjk/tiqian <https://github.com/tiqian-cjk/tiqian>`_
 
 LANG: Python
 ^^^^^^^^^^^^
@@ -371,6 +367,7 @@ LANG: Rust
 * `madsmtm/objc2 <https://github.com/madsmtm/objc2>`_
 * `mozilla/cbindgen <https://github.com/mozilla/cbindgen>`_
 * `mozilla/uniffi-rs <https://github.com/mozilla/uniffi-rs>`_
+* `tiqian-cjk/tiqian <https://github.com/tiqian-cjk/tiqian>`_
 
 LANG: Swift
 ^^^^^^^^^^^
@@ -423,6 +420,7 @@ LANG: Swift
 * `davedelong/time <https://github.com/davedelong/time>`_
 * `dfed/swift-async-queue <https://github.com/dfed/swift-async-queue>`_
 * `dimasusername/TaskGate <https://github.com/dimasusername/TaskGate>`_
+* `elementary-swift/actor-rpc <https://github.com/elementary-swift/actor-rpc>`_
 * `fatbobman/CoreDataEvolution <https://github.com/fatbobman/CoreDataEvolution>`_
 * `fatbobman/ObservableDefaults <https://github.com/fatbobman/ObservableDefaults>`_
 * `fatbobman/PersistentHistoryTrackingKit <https://github.com/fatbobman/PersistentHistoryTrackingKit>`_
@@ -481,6 +479,7 @@ LANG: Swift
 * `swiftlang/swift-docc-render-artifact <https://github.com/swiftlang/swift-docc-render-artifact>`_
 * `swiftlang/swift-markdown <https://github.com/swiftlang/swift-markdown>`_
 * `swiftwasm/WasmKit <https://github.com/swiftwasm/WasmKit>`_
+* `tiqian-cjk/tiqian <https://github.com/tiqian-cjk/tiqian>`_
 * `tokijh/ViewCondition <https://github.com/tokijh/ViewCondition>`_
 * `toprakdeviren/msf <https://github.com/toprakdeviren/msf>`_
 * `trickart/PBXProjKit <https://github.com/trickart/PBXProjKit>`_
@@ -531,6 +530,7 @@ LANG: TypeScript / JavaScript
 * `saadeghi/daisyui <https://github.com/saadeghi/daisyui>`_
 * `shadcn-ui/ui <https://github.com/shadcn-ui/ui>`_
 * `slorber/trailing-slash-guide <https://github.com/slorber/trailing-slash-guide>`_
+* `tiqian-cjk/tiqian <https://github.com/tiqian-cjk/tiqian>`_
 * `toss/es-git <https://github.com/toss/es-git>`_
 * `toss/es-toolkit <https://github.com/toss/es-toolkit>`_
 * `unocss/unocss <https://github.com/unocss/unocss>`_

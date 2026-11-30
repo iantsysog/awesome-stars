@@ -37,7 +37,6 @@ Others
 * `Hisn00w/ASu-skills <https://github.com/Hisn00w/ASu-skills>`_
 * `HuangZhuoRui/LocationSpoofer <https://github.com/HuangZhuoRui/LocationSpoofer>`_
 * `Ikaleio/lm-detector <https://github.com/Ikaleio/lm-detector>`_
-* `InnoSquadCorp/InnoDI <https://github.com/InnoSquadCorp/InnoDI>`_
 * `Iron-Ham/Lists <https://github.com/Iron-Ham/Lists>`_
 * `KOWX712/PlayIntegrityFix <https://github.com/KOWX712/PlayIntegrityFix>`_
 * `Kotlin/ktfmt <https://github.com/Kotlin/ktfmt>`_
@@ -111,6 +110,7 @@ Others
 * `biggerstar/wedecode <https://github.com/biggerstar/wedecode>`_
 * `bytedance/DanceUI <https://github.com/bytedance/DanceUI>`_
 * `cashwu/iphoneLocationMove <https://github.com/cashwu/iphoneLocationMove>`_
+* `chenshuo/typeset <https://github.com/chenshuo/typeset>`_
 * `chenxiaolong/BCR <https://github.com/chenxiaolong/BCR>`_
 * `chenxiaolong/BasicSync <https://github.com/chenxiaolong/BasicSync>`_
 * `chianjin/zhvt-classic <https://github.com/chianjin/zhvt-classic>`_
@@ -161,7 +161,6 @@ Others
 * `ldomaradzki/xcsift <https://github.com/ldomaradzki/xcsift>`_
 * `libffi/libffi <https://github.com/libffi/libffi>`_
 * `libxzr/FastbootEnhance <https://github.com/libxzr/FastbootEnhance>`_
-* `lilialla/request-right-skill-reference <https://github.com/lilialla/request-right-skill-reference>`_
 * `lingqiqi5211/CrashCatcher <https://github.com/lingqiqi5211/CrashCatcher>`_
 * `lukeed/empathic <https://github.com/lukeed/empathic>`_
 * `lwtw123456/one_byte_patchN <https://github.com/lwtw123456/one_byte_patchN>`_
@@ -361,7 +360,6 @@ agent-skills
 ^^^^^^^^^^^^
 
 * `Alice39s/agent-stash <https://github.com/Alice39s/agent-stash>`_
-* `morganlinton/BeautifulRust <https://github.com/morganlinton/BeautifulRust>`_
 * `pbakaus/impeccable <https://github.com/pbakaus/impeccable>`_
 
 agentic-ai
@@ -377,7 +375,6 @@ agents-md
 ai
 ^^
 
-* `ameyalambat/swiftui-skills <https://github.com/ameyalambat/swiftui-skills>`_
 * `microsoft/SwiftStreamingMarkdown <https://github.com/microsoft/SwiftStreamingMarkdown>`_
 * `pbakaus/impeccable <https://github.com/pbakaus/impeccable>`_
 * `shadcn-ui/ui <https://github.com/shadcn-ui/ui>`_
@@ -394,7 +391,6 @@ ai-agents
 
 * `Alice39s/agent-stash <https://github.com/Alice39s/agent-stash>`_
 * `JetBrains/go-modern-guidelines <https://github.com/JetBrains/go-modern-guidelines>`_
-* `ameyalambat/swiftui-skills <https://github.com/ameyalambat/swiftui-skills>`_
 * `deepseek-ai/deepseek-harness <https://github.com/deepseek-ai/deepseek-harness>`_
 * `lcandy2/sim-agentation <https://github.com/lcandy2/sim-agentation>`_
 * `lycorp-jp/sim-use <https://github.com/lycorp-jp/sim-use>`_
@@ -415,11 +411,6 @@ ai-blocker
 ^^^^^^^^^^
 
 * `omlahore/RemoveMacAI <https://github.com/omlahore/RemoveMacAI>`_
-
-ai-coding-assistant
-^^^^^^^^^^^^^^^^^^^
-
-* `linhay/harmony-next.skills <https://github.com/linhay/harmony-next.skills>`_
 
 ai-development
 ^^^^^^^^^^^^^^
@@ -781,11 +772,6 @@ api
 
 * `neovim/neovim <https://github.com/neovim/neovim>`_
 
-api-26
-^^^^^^
-
-* `linhay/harmony-next.skills <https://github.com/linhay/harmony-next.skills>`_
-
 api-client
 ^^^^^^^^^^
 
@@ -957,11 +943,6 @@ architecture
 * `nenadvulic/solid-like-a-rock <https://github.com/nenadvulic/solid-like-a-rock>`_
 * `slackhq/circuit <https://github.com/slackhq/circuit>`_
 
-arkts
-^^^^^
-
-* `linhay/harmony-next.skills <https://github.com/linhay/harmony-next.skills>`_
-
 arm64
 ^^^^^
 
@@ -1093,11 +1074,6 @@ automation
 * `usebruno/bruno <https://github.com/usebruno/bruno>`_
 * `woodpecker-ci/woodpecker <https://github.com/woodpecker-ci/woodpecker>`_
 
-automation-testing
-^^^^^^^^^^^^^^^^^^
-
-* `linhay/harmony-next.skills <https://github.com/linhay/harmony-next.skills>`_
-
 avatars
 ^^^^^^^
 
@@ -1122,7 +1098,6 @@ avif
 avx2
 ^^^^
 
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
 * `coregx/coregex <https://github.com/coregx/coregex>`_
 
 await
@@ -1534,11 +1509,6 @@ c-plus-plus
 
 * `Snaipe/Criterion <https://github.com/Snaipe/Criterion>`_
 
-c99
-^^^
-
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
-
 cache-cleaner
 ^^^^^^^^^^^^^
 
@@ -1631,11 +1601,6 @@ cdp
 
 * `h4ckf0r0day/obscura <https://github.com/h4ckf0r0day/obscura>`_
 * `lightpanda-io/browser <https://github.com/lightpanda-io/browser>`_
-
-censorship-circumvention
-^^^^^^^^^^^^^^^^^^^^^^^^
-
-* `HyNetworks/hysteria <https://github.com/HyNetworks/hysteria>`_
 
 certificate
 ^^^^^^^^^^^
@@ -1779,6 +1744,7 @@ cjk
 
 * `CTeX-org/ctex-kit <https://github.com/CTeX-org/ctex-kit>`_
 * `TakWolf/ark-pixel-font <https://github.com/TakWolf/ark-pixel-font>`_
+* `tiqian-cjk/tiqian <https://github.com/tiqian-cjk/tiqian>`_
 
 cjk-font
 ^^^^^^^^
@@ -1804,21 +1770,8 @@ claude-code
 ^^^^^^^^^^^
 
 * `Alice39s/agent-stash <https://github.com/Alice39s/agent-stash>`_
-* `ameyalambat/swiftui-skills <https://github.com/ameyalambat/swiftui-skills>`_
 * `lcandy2/sim-agentation <https://github.com/lcandy2/sim-agentation>`_
-* `linhay/harmony-next.skills <https://github.com/linhay/harmony-next.skills>`_
 * `mjmirza/app-store-compliance <https://github.com/mjmirza/app-store-compliance>`_
-* `morganlinton/BeautifulRust <https://github.com/morganlinton/BeautifulRust>`_
-
-claude-plugin
-^^^^^^^^^^^^^
-
-* `morganlinton/BeautifulRust <https://github.com/morganlinton/BeautifulRust>`_
-
-claude-skills
-^^^^^^^^^^^^^
-
-* `morganlinton/BeautifulRust <https://github.com/morganlinton/BeautifulRust>`_
 
 clean
 ^^^^^
@@ -1879,11 +1832,6 @@ clipboard-manager
 ^^^^^^^^^^^^^^^^^
 
 * `abue-ammar/tinycast <https://github.com/abue-ammar/tinycast>`_
-
-clippy
-^^^^^^
-
-* `morganlinton/BeautifulRust <https://github.com/morganlinton/BeautifulRust>`_
 
 cloc
 ^^^^
@@ -1995,11 +1943,6 @@ code-quality
 * `nenadvulic/solid-like-a-rock <https://github.com/nenadvulic/solid-like-a-rock>`_
 * `pyrefly-org/pyrefly <https://github.com/pyrefly-org/pyrefly>`_
 
-code-review
-^^^^^^^^^^^
-
-* `morganlinton/BeautifulRust <https://github.com/morganlinton/BeautifulRust>`_
-
 codegen
 ^^^^^^^
 
@@ -2025,16 +1968,13 @@ codex
 ^^^^^
 
 * `Alice39s/agent-stash <https://github.com/Alice39s/agent-stash>`_
-* `ameyalambat/swiftui-skills <https://github.com/ameyalambat/swiftui-skills>`_
 * `lcandy2/sim-agentation <https://github.com/lcandy2/sim-agentation>`_
-* `linhay/harmony-next.skills <https://github.com/linhay/harmony-next.skills>`_
 
 coding-agent
 ^^^^^^^^^^^^
 
 * `Alice39s/agent-stash <https://github.com/Alice39s/agent-stash>`_
 * `JetBrains/go-modern-guidelines <https://github.com/JetBrains/go-modern-guidelines>`_
-* `morganlinton/BeautifulRust <https://github.com/morganlinton/BeautifulRust>`_
 
 coding-agents
 ^^^^^^^^^^^^^
@@ -2437,11 +2377,6 @@ cpp98
 
 * `edgcpp/compiler <https://github.com/edgcpp/compiler>`_
 
-cpu-inference
-^^^^^^^^^^^^^
-
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
-
 cpu-monitor
 ^^^^^^^^^^^
 
@@ -2572,12 +2507,6 @@ cups
 ^^^^
 
 * `sapireli/AirPrint_Bridge <https://github.com/sapireli/AirPrint_Bridge>`_
-
-cursor
-^^^^^^
-
-* `ameyalambat/swiftui-skills <https://github.com/ameyalambat/swiftui-skills>`_
-* `morganlinton/BeautifulRust <https://github.com/morganlinton/BeautifulRust>`_
 
 cyclonedx
 ^^^^^^^^^
@@ -2741,11 +2670,6 @@ decryption
 
 * `emanuele-f/PCAPdroid <https://github.com/emanuele-f/PCAPdroid>`_
 
-deep-learning
-^^^^^^^^^^^^^
-
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
-
 deepseek-harness
 ^^^^^^^^^^^^^^^^
 
@@ -2784,9 +2708,15 @@ dependencies-management
 
 * `kingsword09/gvc <https://github.com/kingsword09/gvc>`_
 
+dependency-graph
+^^^^^^^^^^^^^^^^
+
+* `InnoSquadCorp/InnoDI <https://github.com/InnoSquadCorp/InnoDI>`_
+
 dependency-injection
 ^^^^^^^^^^^^^^^^^^^^
 
+* `InnoSquadCorp/InnoDI <https://github.com/InnoSquadCorp/InnoDI>`_
 * `auramagi/swift-scoped-state <https://github.com/auramagi/swift-scoped-state>`_
 * `fatbobman/TinyDependency <https://github.com/fatbobman/TinyDependency>`_
 * `hmlongco/Factory <https://github.com/hmlongco/Factory>`_
@@ -2853,11 +2783,6 @@ dev-tools
 
 * `kingsword09/gvc <https://github.com/kingsword09/gvc>`_
 
-deveco-studio
-^^^^^^^^^^^^^
-
-* `linhay/harmony-next.skills <https://github.com/linhay/harmony-next.skills>`_
-
 developer-tools
 ^^^^^^^^^^^^^^^
 
@@ -2868,7 +2793,6 @@ developer-tools
 * `jithin-sabu/purge-app <https://github.com/jithin-sabu/purge-app>`_
 * `keytyapp/Keyty <https://github.com/keytyapp/Keyty>`_
 * `lcandy2/sim-agentation <https://github.com/lcandy2/sim-agentation>`_
-* `linhay/harmony-next.skills <https://github.com/linhay/harmony-next.skills>`_
 * `nenadvulic/solid-like-a-rock <https://github.com/nenadvulic/solid-like-a-rock>`_
 * `razvandimescu/numa <https://github.com/razvandimescu/numa>`_
 * `rorkai/App-Store-Connect-CLI <https://github.com/rorkai/App-Store-Connect-CLI>`_
@@ -2903,6 +2827,11 @@ dhizuku
 ^^^^^^^
 
 * `wxxsfxyzm/InstallerX-Revived <https://github.com/wxxsfxyzm/InstallerX-Revived>`_
+
+di
+^^
+
+* `InnoSquadCorp/InnoDI <https://github.com/InnoSquadCorp/InnoDI>`_
 
 diagramming
 ^^^^^^^^^^^
@@ -2943,6 +2872,11 @@ display
 ^^^^^^^
 
 * `niklasr22/BrightIntosh <https://github.com/niklasr22/BrightIntosh>`_
+
+distributed-actors
+^^^^^^^^^^^^^^^^^^
+
+* `elementary-swift/actor-rpc <https://github.com/elementary-swift/actor-rpc>`_
 
 distributed-systems
 ^^^^^^^^^^^^^^^^^^^
@@ -3138,7 +3072,6 @@ dsh-plugin
 
 * `Alice39s/agent-stash <https://github.com/Alice39s/agent-stash>`_
 * `deepseek-ai/deepseek-harness <https://github.com/deepseek-ai/deepseek-harness>`_
-* `linhay/harmony-next.skills <https://github.com/linhay/harmony-next.skills>`_
 * `tw93/Mole <https://github.com/tw93/Mole>`_
 
 dsh-plugin-market
@@ -3301,6 +3234,11 @@ email
 
 * `hieunc229/mailflare <https://github.com/hieunc229/mailflare>`_
 * `thunderbird/thunderbird-android <https://github.com/thunderbird/thunderbird-android>`_
+
+embedded-swift
+^^^^^^^^^^^^^^
+
+* `elementary-swift/actor-rpc <https://github.com/elementary-swift/actor-rpc>`_
 
 emboss
 ^^^^^^
@@ -3696,11 +3634,6 @@ fresh
 
 * `freshframework/fresh <https://github.com/freshframework/fresh>`_
 
-from-scratch
-^^^^^^^^^^^^
-
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
-
 front-end
 ^^^^^^^^^
 
@@ -3826,11 +3759,6 @@ gdpr
 ^^^^
 
 * `mjmirza/app-store-compliance <https://github.com/mjmirza/app-store-compliance>`_
-
-gemini-cli
-^^^^^^^^^^
-
-* `linhay/harmony-next.skills <https://github.com/linhay/harmony-next.skills>`_
 
 gemini-cli-extension
 ^^^^^^^^^^^^^^^^^^^^
@@ -3987,7 +3915,6 @@ goimports
 golang
 ^^^^^^
 
-* `HyNetworks/hysteria <https://github.com/HyNetworks/hysteria>`_
 * `JetBrains/go-modern-guidelines <https://github.com/JetBrains/go-modern-guidelines>`_
 * `TwiN/gatus <https://github.com/TwiN/gatus>`_
 * `alecthomas/kong <https://github.com/alecthomas/kong>`_
@@ -4194,12 +4121,6 @@ harmonyos
 ^^^^^^^^^
 
 * `PerryTS/perry <https://github.com/PerryTS/perry>`_
-* `linhay/harmony-next.skills <https://github.com/linhay/harmony-next.skills>`_
-
-harmonyos-next
-^^^^^^^^^^^^^^
-
-* `linhay/harmony-next.skills <https://github.com/linhay/harmony-next.skills>`_
 
 haskell
 ^^^^^^^
@@ -4211,6 +4132,11 @@ haskell-applications
 ^^^^^^^^^^^^^^^^^^^^
 
 * `hledgerorg/hledger <https://github.com/hledgerorg/hledger>`_
+
+haxe
+^^^^
+
+* `tiqian-cjk/tiqian <https://github.com/tiqian-cjk/tiqian>`_
 
 hdr
 ^^^
@@ -4329,6 +4255,7 @@ htop
 http
 ^^^^
 
+* `elementary-swift/actor-rpc <https://github.com/elementary-swift/actor-rpc>`_
 * `jawah/niquests <https://github.com/jawah/niquests>`_
 * `karpetrosyan/hishel <https://github.com/karpetrosyan/hishel>`_
 * `mitmproxy/mitmproxy <https://github.com/mitmproxy/mitmproxy>`_
@@ -4345,11 +4272,6 @@ http-client
 * `jawah/niquests <https://github.com/jawah/niquests>`_
 * `swift-server/async-http-client <https://github.com/swift-server/async-http-client>`_
 * `usebruno/bruno <https://github.com/usebruno/bruno>`_
-
-http-proxy
-^^^^^^^^^^
-
-* `HyNetworks/hysteria <https://github.com/HyNetworks/hysteria>`_
 
 http2
 ^^^^^
@@ -4419,11 +4341,6 @@ hyprland
 ^^^^^^^^
 
 * `lgse/strata <https://github.com/lgse/strata>`_
-
-hysteria
-^^^^^^^^
-
-* `HyNetworks/hysteria <https://github.com/HyNetworks/hysteria>`_
 
 i18n
 ^^^^
@@ -4552,11 +4469,6 @@ inference
 
 * `mizorewww/laya-mlx <https://github.com/mizorewww/laya-mlx>`_
 
-inference-engine
-^^^^^^^^^^^^^^^^
-
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
-
 influxdb
 ^^^^^^^^
 
@@ -4652,6 +4564,11 @@ invokedynamic
 
 * `Fadouse/neko-obfuscator <https://github.com/Fadouse/neko-obfuscator>`_
 
+ioc-container
+^^^^^^^^^^^^^
+
+* `InnoSquadCorp/InnoDI <https://github.com/InnoSquadCorp/InnoDI>`_
+
 ios
 ^^^
 
@@ -4659,6 +4576,7 @@ ios
 * `DnV1eX/LiquidGlassKit <https://github.com/DnV1eX/LiquidGlassKit>`_
 * `EmergeTools/Pow <https://github.com/EmergeTools/Pow>`_
 * `HMAKT99/UnTouchID <https://github.com/HMAKT99/UnTouchID>`_
+* `InnoSquadCorp/InnoDI <https://github.com/InnoSquadCorp/InnoDI>`_
 * `Lessica/Reveil <https://github.com/Lessica/Reveil>`_
 * `Leviidev/Husk <https://github.com/Leviidev/Husk>`_
 * `Mijick/Camera <https://github.com/Mijick/Camera>`_
@@ -4922,6 +4840,7 @@ jetpack-compose
 * `anilbeesetti/nextplayer <https://github.com/anilbeesetti/nextplayer>`_
 * `komi-store/komi-store <https://github.com/komi-store/komi-store>`_
 * `mfskys/M3E-Skills <https://github.com/mfskys/M3E-Skills>`_
+* `tiqian-cjk/tiqian <https://github.com/tiqian-cjk/tiqian>`_
 
 jit
 ^^^
@@ -5125,11 +5044,6 @@ keystrokes
 ^^^^^^^^^^
 
 * `keytyapp/Keyty <https://github.com/keytyapp/Keyty>`_
-
-kimi-k3
-^^^^^^^
-
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
 
 kiss
 ^^^^
@@ -5389,11 +5303,6 @@ lima
 
 * `abiosoft/colima <https://github.com/abiosoft/colima>`_
 
-linear-attention
-^^^^^^^^^^^^^^^^
-
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
-
 lint
 ^^^^
 
@@ -5465,7 +5374,6 @@ llama-cpp
 llm
 ^^^
 
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
 * `drumih/turbo-fieldfare <https://github.com/drumih/turbo-fieldfare>`_
 * `kennss/SiliconScope <https://github.com/kennss/SiliconScope>`_
 * `microsoft/SwiftStreamingMarkdown <https://github.com/microsoft/SwiftStreamingMarkdown>`_
@@ -5474,7 +5382,6 @@ llm
 llm-inference
 ^^^^^^^^^^^^^
 
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
 * `drumih/turbo-fieldfare <https://github.com/drumih/turbo-fieldfare>`_
 
 llvm
@@ -5703,7 +5610,6 @@ mach-o
 machine-learning
 ^^^^^^^^^^^^^^^^
 
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
 * `mizorewww/laya-mlx <https://github.com/mizorewww/laya-mlx>`_
 
 macho
@@ -5718,6 +5624,7 @@ macos
 * `Caldis/Mos <https://github.com/Caldis/Mos>`_
 * `CircuitProApp/CircuitPro <https://github.com/CircuitProApp/CircuitPro>`_
 * `HMAKT99/UnTouchID <https://github.com/HMAKT99/UnTouchID>`_
+* `InnoSquadCorp/InnoDI <https://github.com/InnoSquadCorp/InnoDI>`_
 * `Intentify-app/Intentify <https://github.com/Intentify-app/Intentify>`_
 * `LunarBar-app/LunarBar <https://github.com/LunarBar-app/LunarBar>`_
 * `MarkEdit-app/MarkEdit <https://github.com/MarkEdit-app/MarkEdit>`_
@@ -6075,11 +5982,6 @@ memory
 
 * `dkorunic/betteralign <https://github.com/dkorunic/betteralign>`_
 
-memory-efficient
-^^^^^^^^^^^^^^^^
-
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
-
 memory-optimization
 ^^^^^^^^^^^^^^^^^^^
 
@@ -6250,11 +6152,6 @@ miuix
 * `compose-miuix-ui/miuix <https://github.com/compose-miuix-ui/miuix>`_
 * `wxxsfxyzm/InstallerX-Revived <https://github.com/wxxsfxyzm/InstallerX-Revived>`_
 
-mixture-of-experts
-^^^^^^^^^^^^^^^^^^
-
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
-
 mksh
 ^^^^
 
@@ -6314,11 +6211,6 @@ modular
 ^^^^^^^
 
 * `open-circle/valibot <https://github.com/open-circle/valibot>`_
-
-moe
-^^^
-
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
 
 mongodb
 ^^^^^^^
@@ -6467,11 +6359,6 @@ mvi
 ^^^
 
 * `slackhq/circuit <https://github.com/slackhq/circuit>`_
-
-mxfp4
-^^^^^
-
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
 
 mysql
 ^^^^^
@@ -6911,7 +6798,6 @@ opencode
 ^^^^^^^^
 
 * `Alice39s/agent-stash <https://github.com/Alice39s/agent-stash>`_
-* `ameyalambat/swiftui-skills <https://github.com/ameyalambat/swiftui-skills>`_
 
 opencore
 ^^^^^^^^
@@ -6924,11 +6810,6 @@ opengl
 ^^^^^^
 
 * `NekoyaHouse/Epsilon <https://github.com/NekoyaHouse/Epsilon>`_
-
-openharmony
-^^^^^^^^^^^
-
-* `linhay/harmony-next.skills <https://github.com/linhay/harmony-next.skills>`_
 
 openmtp
 ^^^^^^^
@@ -7274,11 +7155,6 @@ performance-monitoring
 ^^^^^^^^^^^^^^^^^^^^^^
 
 * `kennss/SiliconScope <https://github.com/kennss/SiliconScope>`_
-
-performance-tuning
-^^^^^^^^^^^^^^^^^^
-
-* `linhay/harmony-next.skills <https://github.com/linhay/harmony-next.skills>`_
 
 perl
 ^^^^
@@ -7667,7 +7543,6 @@ protocol-buffers
 proxy
 ^^^^^
 
-* `HyNetworks/hysteria <https://github.com/HyNetworks/hysteria>`_
 * `mitmproxy/mitmproxy <https://github.com/mitmproxy/mitmproxy>`_
 
 ptp
@@ -7760,15 +7635,9 @@ qml
 
 * `iDescriptor/iDescriptor <https://github.com/iDescriptor/iDescriptor>`_
 
-quantization
-^^^^^^^^^^^^
-
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
-
 quic
 ^^^^
 
-* `HyNetworks/hysteria <https://github.com/HyNetworks/hysteria>`_
 * `jawah/niquests <https://github.com/jawah/niquests>`_
 * `nginx/nginx <https://github.com/nginx/nginx>`_
 
@@ -7961,16 +7830,6 @@ registry
 
 * `eclipse-openvsx/openvsx <https://github.com/eclipse-openvsx/openvsx>`_
 
-relay
-^^^^^
-
-* `HyNetworks/hysteria <https://github.com/HyNetworks/hysteria>`_
-
-reliable-udp
-^^^^^^^^^^^^
-
-* `HyNetworks/hysteria <https://github.com/HyNetworks/hysteria>`_
-
 remote-cache
 ^^^^^^^^^^^^
 
@@ -8140,6 +7999,11 @@ router
 * `honojs/hono <https://github.com/honojs/hono>`_
 * `insel-null/lemmih <https://github.com/insel-null/lemmih>`_
 
+rpc
+^^^
+
+* `elementary-swift/actor-rpc <https://github.com/elementary-swift/actor-rpc>`_
+
 rsa-signature
 ^^^^^^^^^^^^^
 
@@ -8220,7 +8084,6 @@ rust
 * `madsmtm/objc2 <https://github.com/madsmtm/objc2>`_
 * `matrix-construct/tuwunel <https://github.com/matrix-construct/tuwunel>`_
 * `microsoft/edit <https://github.com/microsoft/edit>`_
-* `morganlinton/BeautifulRust <https://github.com/morganlinton/BeautifulRust>`_
 * `nushell/nushell <https://github.com/nushell/nushell>`_
 * `ouch-org/ouch <https://github.com/ouch-org/ouch>`_
 * `oxipng/oxipng <https://github.com/oxipng/oxipng>`_
@@ -8484,6 +8347,7 @@ server-side-swift
 ^^^^^^^^^^^^^^^^^
 
 * `brightdigit/MistKit <https://github.com/brightdigit/MistKit>`_
+* `elementary-swift/actor-rpc <https://github.com/elementary-swift/actor-rpc>`_
 * `ordo-one/benchmark <https://github.com/ordo-one/benchmark>`_
 
 service-discovery
@@ -8605,7 +8469,6 @@ sile
 simd
 ^^^^
 
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
 * `coregx/coregex <https://github.com/coregx/coregex>`_
 
 simple
@@ -8646,8 +8509,6 @@ sjtu
 skills
 ^^^^^^
 
-* `ameyalambat/swiftui-skills <https://github.com/ameyalambat/swiftui-skills>`_
-* `android/skills <https://github.com/android/skills>`_
 * `enesozturk/dimensional-drawing <https://github.com/enesozturk/dimensional-drawing>`_
 * `justinwetch/HIGAgentSkills <https://github.com/justinwetch/HIGAgentSkills>`_
 
@@ -8726,11 +8587,6 @@ socks
 ^^^^^
 
 * `netchx/netch <https://github.com/netchx/netch>`_
-
-socks5
-^^^^^^
-
-* `HyNetworks/hysteria <https://github.com/HyNetworks/hysteria>`_
 
 software
 ^^^^^^^^
@@ -8994,7 +8850,6 @@ style-guide
 ^^^^^^^^^^^
 
 * `astral-sh/ruff <https://github.com/astral-sh/ruff>`_
-* `morganlinton/BeautifulRust <https://github.com/morganlinton/BeautifulRust>`_
 
 styleguide
 ^^^^^^^^^^
@@ -9072,6 +8927,7 @@ swift
 * `Dave861/swift-span-algorithms <https://github.com/Dave861/swift-span-algorithms>`_
 * `EmergeTools/Pow <https://github.com/EmergeTools/Pow>`_
 * `HMAKT99/UnTouchID <https://github.com/HMAKT99/UnTouchID>`_
+* `InnoSquadCorp/InnoDI <https://github.com/InnoSquadCorp/InnoDI>`_
 * `Intentify-app/Intentify <https://github.com/Intentify-app/Intentify>`_
 * `Jitsusama/UInt128 <https://github.com/Jitsusama/UInt128>`_
 * `LunarBar-app/LunarBar <https://github.com/LunarBar-app/LunarBar>`_
@@ -9099,6 +8955,7 @@ swift
 * `davedelong/time <https://github.com/davedelong/time>`_
 * `dimasusername/TaskGate <https://github.com/dimasusername/TaskGate>`_
 * `drumih/turbo-fieldfare <https://github.com/drumih/turbo-fieldfare>`_
+* `elementary-swift/actor-rpc <https://github.com/elementary-swift/actor-rpc>`_
 * `emexlab/Nyxian <https://github.com/emexlab/Nyxian>`_
 * `fatbobman/CoreDataEvolution <https://github.com/fatbobman/CoreDataEvolution>`_
 * `fatbobman/ObservableDefaults <https://github.com/fatbobman/ObservableDefaults>`_
@@ -9179,6 +9036,7 @@ swift-library
 swift-macros
 ^^^^^^^^^^^^
 
+* `InnoSquadCorp/InnoDI <https://github.com/InnoSquadCorp/InnoDI>`_
 * `fatbobman/CoreDataEvolution <https://github.com/fatbobman/CoreDataEvolution>`_
 * `ordo-one/equatable <https://github.com/ordo-one/equatable>`_
 
@@ -9203,6 +9061,7 @@ swift-package-manager
 ^^^^^^^^^^^^^^^^^^^^^
 
 * `DnV1eX/LiquidGlassKit <https://github.com/DnV1eX/LiquidGlassKit>`_
+* `InnoSquadCorp/InnoDI <https://github.com/InnoSquadCorp/InnoDI>`_
 * `Mijick/Camera <https://github.com/Mijick/Camera>`_
 * `fatbobman/ObservableDefaults <https://github.com/fatbobman/ObservableDefaults>`_
 * `fatbobman/PersistentHistoryTrackingKit <https://github.com/fatbobman/PersistentHistoryTrackingKit>`_
@@ -9243,6 +9102,7 @@ swift5
 swift6
 ^^^^^^
 
+* `InnoSquadCorp/InnoDI <https://github.com/InnoSquadCorp/InnoDI>`_
 * `harflabs/SwiftVLC <https://github.com/harflabs/SwiftVLC>`_
 
 swiftdata
@@ -9286,6 +9146,7 @@ swiftui
 
 * `CircuitProApp/CircuitPro <https://github.com/CircuitProApp/CircuitPro>`_
 * `EmergeTools/Pow <https://github.com/EmergeTools/Pow>`_
+* `InnoSquadCorp/InnoDI <https://github.com/InnoSquadCorp/InnoDI>`_
 * `Kyle-Ye/ScreenShieldKit <https://github.com/Kyle-Ye/ScreenShieldKit>`_
 * `Lessica/Reveil <https://github.com/Lessica/Reveil>`_
 * `Mijick/Camera <https://github.com/Mijick/Camera>`_
@@ -9293,7 +9154,6 @@ swiftui
 * `SteliyanH/kadr <https://github.com/SteliyanH/kadr>`_
 * `SwiftedMind/Tessera <https://github.com/SwiftedMind/Tessera>`_
 * `XcodesOrg/XcodesApp <https://github.com/XcodesOrg/XcodesApp>`_
-* `ameyalambat/swiftui-skills <https://github.com/ameyalambat/swiftui-skills>`_
 * `auramagi/swift-scoped-state <https://github.com/auramagi/swift-scoped-state>`_
 * `fatbobman/TinyDependency <https://github.com/fatbobman/TinyDependency>`_
 * `fatbobman/iCloudSyncStatusKit <https://github.com/fatbobman/iCloudSyncStatusKit>`_
@@ -9414,11 +9274,6 @@ system-one
 ^^^^^^^^^^
 
 * `mizorewww/laya-mlx <https://github.com/mizorewww/laya-mlx>`_
-
-systems-programming
-^^^^^^^^^^^^^^^^^^^
-
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
 
 tableview
 ^^^^^^^^^
@@ -9742,11 +9597,6 @@ traffic-monitor
 
 * `emanuele-f/PCAPdroid <https://github.com/emanuele-f/PCAPdroid>`_
 
-transformer
-^^^^^^^^^^^
-
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
-
 transitions
 ^^^^^^^^^^^
 
@@ -9808,11 +9658,6 @@ tui
 
 * `CLoaKY233/siltop <https://github.com/CLoaKY233/siltop>`_
 * `hledgerorg/hledger <https://github.com/hledgerorg/hledger>`_
-
-tun
-^^^
-
-* `HyNetworks/hysteria <https://github.com/HyNetworks/hysteria>`_
 
 tun2socks
 ^^^^^^^^^
@@ -9967,6 +9812,7 @@ typography
 ^^^^^^^^^^
 
 * `subframe7536/maple-font <https://github.com/subframe7536/maple-font>`_
+* `tiqian-cjk/tiqian <https://github.com/tiqian-cjk/tiqian>`_
 
 udf
 ^^^
@@ -10452,7 +10298,6 @@ vpn
 ^^^
 
 * `AdAway/AdAway <https://github.com/AdAway/AdAway>`_
-* `HyNetworks/hysteria <https://github.com/HyNetworks/hysteria>`_
 * `Mygod/VPNHotspot <https://github.com/Mygod/VPNHotspot>`_
 
 vscode
@@ -10596,6 +10441,7 @@ webassembly
 ^^^^^^^^^^^
 
 * `bytecodealliance/wasmtime <https://github.com/bytecodealliance/wasmtime>`_
+* `elementary-swift/actor-rpc <https://github.com/elementary-swift/actor-rpc>`_
 * `swiftwasm/WasmKit <https://github.com/swiftwasm/WasmKit>`_
 
 webassembly-runtime
@@ -10961,11 +10807,6 @@ zero-allocation
 ^^^^^^^^^^^^^^^
 
 * `Dave861/swift-span-algorithms <https://github.com/Dave861/swift-span-algorithms>`_
-
-zero-dependencies
-^^^^^^^^^^^^^^^^^
-
-* `FareedKhan-dev/kimi-k3-in-c <https://github.com/FareedKhan-dev/kimi-k3-in-c>`_
 
 zig
 ^^^
