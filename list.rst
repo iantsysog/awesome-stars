@@ -285,7 +285,9 @@ LANG: C / C++ / C#
 * `clice-io/clice <https://github.com/clice-io/clice>`_
 * `dotnet/roslynator <https://github.com/dotnet/roslynator>`_
 * `edgcpp/compiler <https://github.com/edgcpp/compiler>`_
+* `greg7mdp/gtl <https://github.com/greg7mdp/gtl>`_
 * `kstenerud/bonjson <https://github.com/kstenerud/bonjson>`_
+* `lance-format/lance <https://github.com/lance-format/lance>`_
 * `libffi/libffi <https://github.com/libffi/libffi>`_
 * `pizlonator/fil-c <https://github.com/pizlonator/fil-c>`_
 * `sheredom/utest.h <https://github.com/sheredom/utest.h>`_
@@ -306,6 +308,7 @@ LANG: Go
 * `dkorunic/betteralign <https://github.com/dkorunic/betteralign>`_
 * `go-task/task <https://github.com/go-task/task>`_
 * `kstenerud/bonjson <https://github.com/kstenerud/bonjson>`_
+* `lance-format/lance <https://github.com/lance-format/lance>`_
 * `mvdan/gofumpt <https://github.com/mvdan/gofumpt>`_
 * `omissis/go-jsonschema <https://github.com/omissis/go-jsonschema>`_
 * `shoenig/test <https://github.com/shoenig/test>`_
@@ -325,6 +328,7 @@ LANG: Kotlin / Java
 * `google/guice <https://github.com/google/guice>`_
 * `kingsword09/gvc <https://github.com/kingsword09/gvc>`_
 * `ktlint/ktlint <https://github.com/ktlint/ktlint>`_
+* `lance-format/lance <https://github.com/lance-format/lance>`_
 * `lnkiai/m3e-canvas <https://github.com/lnkiai/m3e-canvas>`_
 * `mikepenz/AboutLibraries <https://github.com/mikepenz/AboutLibraries>`_
 * `nyas1/Material-You-app-list <https://github.com/nyas1/Material-You-app-list>`_
@@ -348,6 +352,7 @@ LANG: Python
 * `gidgethub/gidgethub <https://github.com/gidgethub/gidgethub>`_
 * `jawah/niquests <https://github.com/jawah/niquests>`_
 * `karpetrosyan/hishel <https://github.com/karpetrosyan/hishel>`_
+* `lance-format/lance <https://github.com/lance-format/lance>`_
 * `marshmallow-code/marshmallow <https://github.com/marshmallow-code/marshmallow>`_
 * `mwilliamson/python-mammoth <https://github.com/mwilliamson/python-mammoth>`_
 * `profusion/sgqlc <https://github.com/profusion/sgqlc>`_
@@ -364,6 +369,7 @@ LANG: Rust
 * `erweixin/RaTeX <https://github.com/erweixin/RaTeX>`_
 * `killercup/cargo-edit <https://github.com/killercup/cargo-edit>`_
 * `kstenerud/bonjson <https://github.com/kstenerud/bonjson>`_
+* `lance-format/lance <https://github.com/lance-format/lance>`_
 * `madsmtm/objc2 <https://github.com/madsmtm/objc2>`_
 * `mozilla/cbindgen <https://github.com/mozilla/cbindgen>`_
 * `mozilla/uniffi-rs <https://github.com/mozilla/uniffi-rs>`_
@@ -420,7 +426,7 @@ LANG: Swift
 * `davedelong/time <https://github.com/davedelong/time>`_
 * `dfed/swift-async-queue <https://github.com/dfed/swift-async-queue>`_
 * `dimasusername/TaskGate <https://github.com/dimasusername/TaskGate>`_
-* `elementary-swift/actor-rpc <https://github.com/elementary-swift/actor-rpc>`_
+* `elementary-swift/covalent-rpc <https://github.com/elementary-swift/covalent-rpc>`_
 * `fatbobman/CoreDataEvolution <https://github.com/fatbobman/CoreDataEvolution>`_
 * `fatbobman/ObservableDefaults <https://github.com/fatbobman/ObservableDefaults>`_
 * `fatbobman/PersistentHistoryTrackingKit <https://github.com/fatbobman/PersistentHistoryTrackingKit>`_
@@ -634,7 +640,7 @@ PLAT: Android
 * `fork-maintainers/iceraven-browser <https://github.com/fork-maintainers/iceraven-browser>`_
 * `iamr0s/Dhizuku <https://github.com/iamr0s/Dhizuku>`_
 * `iamr0s/Dhizuku-API-Xposed <https://github.com/iamr0s/Dhizuku-API-Xposed>`_
-* `juanma0511/kknd_Root_Detector <https://github.com/juanma0511/kknd_Root_Detector>`_
+* `juanma0511/kknd-Root-Detector <https://github.com/juanma0511/kknd-Root-Detector>`_
 * `kiriashi/BioPay <https://github.com/kiriashi/BioPay>`_
 * `librepods-org/librepods <https://github.com/librepods-org/librepods>`_
 * `libxzr/FastbootEnhance <https://github.com/libxzr/FastbootEnhance>`_

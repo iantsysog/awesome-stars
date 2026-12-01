@@ -72,6 +72,7 @@ C++
 * `aviraxp/ZN-hostsredirect <https://github.com/aviraxp/ZN-hostsredirect>`_
 * `clice-io/clice <https://github.com/clice-io/clice>`_
 * `facebookincubator/cinderx <https://github.com/facebookincubator/cinderx>`_
+* `greg7mdp/gtl <https://github.com/greg7mdp/gtl>`_
 * `keepassxreboot/keepassxc <https://github.com/keepassxreboot/keepassxc>`_
 * `klzgrad/naiveproxy <https://github.com/klzgrad/naiveproxy>`_
 * `lwtw123456/one_byte_patchN <https://github.com/lwtw123456/one_byte_patchN>`_
@@ -271,7 +272,7 @@ Kotlin
 * `fcitx5-android/fcitx5-android <https://github.com/fcitx5-android/fcitx5-android>`_
 * `fork-maintainers/iceraven-browser <https://github.com/fork-maintainers/iceraven-browser>`_
 * `iamr0s/Dhizuku <https://github.com/iamr0s/Dhizuku>`_
-* `juanma0511/kknd_Root_Detector <https://github.com/juanma0511/kknd_Root_Detector>`_
+* `juanma0511/kknd-Root-Detector <https://github.com/juanma0511/kknd-Root-Detector>`_
 * `kiriashi/BioPay <https://github.com/kiriashi/BioPay>`_
 * `komi-store/komi-store <https://github.com/komi-store/komi-store>`_
 * `ktlint/ktlint <https://github.com/ktlint/ktlint>`_
@@ -481,6 +482,7 @@ Rust
 * `jj-vcs/jj <https://github.com/jj-vcs/jj>`_
 * `killercup/cargo-edit <https://github.com/killercup/cargo-edit>`_
 * `kingsword09/gvc <https://github.com/kingsword09/gvc>`_
+* `lance-format/lance <https://github.com/lance-format/lance>`_
 * `lgse/strata <https://github.com/lgse/strata>`_
 * `lingqiqi5211/CrashCatcher <https://github.com/lingqiqi5211/CrashCatcher>`_
 * `louis-e/arnis <https://github.com/louis-e/arnis>`_
@@ -622,7 +624,7 @@ Swift
 * `dfed/swift-async-queue <https://github.com/dfed/swift-async-queue>`_
 * `dimasusername/TaskGate <https://github.com/dimasusername/TaskGate>`_
 * `drumih/turbo-fieldfare <https://github.com/drumih/turbo-fieldfare>`_
-* `elementary-swift/actor-rpc <https://github.com/elementary-swift/actor-rpc>`_
+* `elementary-swift/covalent-rpc <https://github.com/elementary-swift/covalent-rpc>`_
 * `f/textream <https://github.com/f/textream>`_
 * `fatbobman/CoreDataEvolution <https://github.com/fatbobman/CoreDataEvolution>`_
 * `fatbobman/ObservableDefaults <https://github.com/fatbobman/ObservableDefaults>`_

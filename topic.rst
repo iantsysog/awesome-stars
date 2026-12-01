@@ -151,7 +151,7 @@ Others
 * `jj-vcs/jj <https://github.com/jj-vcs/jj>`_
 * `joshpuckett/bloom <https://github.com/joshpuckett/bloom>`_
 * `jsoftware/jsource <https://github.com/jsoftware/jsource>`_
-* `juanma0511/kknd_Root_Detector <https://github.com/juanma0511/kknd_Root_Detector>`_
+* `juanma0511/kknd-Root-Detector <https://github.com/juanma0511/kknd-Root-Detector>`_
 * `kateinoigakukun/swift-tar <https://github.com/kateinoigakukun/swift-tar>`_
 * `kiriashi/BioPay <https://github.com/kiriashi/BioPay>`_
 * `klzgrad/naiveproxy <https://github.com/klzgrad/naiveproxy>`_
@@ -755,6 +755,11 @@ aot
 
 * `bytecodealliance/wasmtime <https://github.com/bytecodealliance/wasmtime>`_
 
+apache-arrow
+^^^^^^^^^^^^
+
+* `lance-format/lance <https://github.com/lance-format/lance>`_
+
 apatch
 ^^^^^^
 
@@ -1279,6 +1284,16 @@ biometrics
 
 * `HMAKT99/UnTouchID <https://github.com/HMAKT99/UnTouchID>`_
 
+bit-vector
+^^^^^^^^^^
+
+* `greg7mdp/gtl <https://github.com/greg7mdp/gtl>`_
+
+bit-vectors
+^^^^^^^^^^^
+
+* `greg7mdp/gtl <https://github.com/greg7mdp/gtl>`_
+
 bitmap
 ^^^^^^
 
@@ -1293,6 +1308,16 @@ bitmap-fonts
 ^^^^^^^^^^^^
 
 * `TakWolf/ark-pixel-font <https://github.com/TakWolf/ark-pixel-font>`_
+
+bitset
+^^^^^^
+
+* `greg7mdp/gtl <https://github.com/greg7mdp/gtl>`_
+
+bitvector
+^^^^^^^^^
+
+* `greg7mdp/gtl <https://github.com/greg7mdp/gtl>`_
 
 bitwarden
 ^^^^^^^^^
@@ -1417,6 +1442,11 @@ btop
 
 * `CLoaKY233/siltop <https://github.com/CLoaKY233/siltop>`_
 * `Nongfsq/ftop <https://github.com/Nongfsq/ftop>`_
+
+btree
+^^^^^
+
+* `greg7mdp/gtl <https://github.com/greg7mdp/gtl>`_
 
 bugtracker
 ^^^^^^^^^^
@@ -2195,6 +2225,11 @@ computer-use-agent
 
 * `trycua/cua <https://github.com/trycua/cua>`_
 
+computer-vision
+^^^^^^^^^^^^^^^
+
+* `lance-format/lance <https://github.com/lance-format/lance>`_
+
 concurrency
 ^^^^^^^^^^^
 
@@ -2202,6 +2237,11 @@ concurrency
 * `auramagi/swift-scoped-state <https://github.com/auramagi/swift-scoped-state>`_
 * `dimasusername/TaskGate <https://github.com/dimasusername/TaskGate>`_
 * `fatbobman/TinyDependency <https://github.com/fatbobman/TinyDependency>`_
+
+concurrent
+^^^^^^^^^^
+
+* `greg7mdp/gtl <https://github.com/greg7mdp/gtl>`_
 
 conduit
 ^^^^^^^
@@ -2258,6 +2298,7 @@ containers
 * `abiosoft/colima <https://github.com/abiosoft/colima>`_
 * `anchore/syft <https://github.com/anchore/syft>`_
 * `andrew-waters/orchard <https://github.com/andrew-waters/orchard>`_
+* `greg7mdp/gtl <https://github.com/greg7mdp/gtl>`_
 * `smol-machines/smolvm <https://github.com/smol-machines/smolvm>`_
 
 content-cache
@@ -2548,10 +2589,35 @@ data
 * `asymbas/datastorekit <https://github.com/asymbas/datastorekit>`_
 * `christophhagen/BinaryCodable <https://github.com/christophhagen/BinaryCodable>`_
 
+data-analysis
+^^^^^^^^^^^^^
+
+* `lance-format/lance <https://github.com/lance-format/lance>`_
+
+data-analytics
+^^^^^^^^^^^^^^
+
+* `lance-format/lance <https://github.com/lance-format/lance>`_
+
+data-centric
+^^^^^^^^^^^^
+
+* `lance-format/lance <https://github.com/lance-format/lance>`_
+
+data-format
+^^^^^^^^^^^
+
+* `lance-format/lance <https://github.com/lance-format/lance>`_
+
 data-safety
 ^^^^^^^^^^^
 
 * `mjmirza/app-store-compliance <https://github.com/mjmirza/app-store-compliance>`_
+
+data-science
+^^^^^^^^^^^^
+
+* `lance-format/lance <https://github.com/lance-format/lance>`_
 
 data-visualization
 ^^^^^^^^^^^^^^^^^^
@@ -2575,6 +2641,11 @@ database-gui
 ^^^^^^^^^^^^
 
 * `TableProApp/TablePro <https://github.com/TableProApp/TablePro>`_
+
+dataops
+^^^^^^^
+
+* `lance-format/lance <https://github.com/lance-format/lance>`_
 
 datastore
 ^^^^^^^^^
@@ -2669,6 +2740,11 @@ decryption
 ^^^^^^^^^^
 
 * `emanuele-f/PCAPdroid <https://github.com/emanuele-f/PCAPdroid>`_
+
+deep-learning
+^^^^^^^^^^^^^
+
+* `lance-format/lance <https://github.com/lance-format/lance>`_
 
 deepseek-harness
 ^^^^^^^^^^^^^^^^
@@ -2876,7 +2952,7 @@ display
 distributed-actors
 ^^^^^^^^^^^^^^^^^^
 
-* `elementary-swift/actor-rpc <https://github.com/elementary-swift/actor-rpc>`_
+* `elementary-swift/covalent-rpc <https://github.com/elementary-swift/covalent-rpc>`_
 
 distributed-systems
 ^^^^^^^^^^^^^^^^^^^
@@ -3099,6 +3175,7 @@ duckdb
 ^^^^^^
 
 * `TableProApp/TablePro <https://github.com/TableProApp/TablePro>`_
+* `lance-format/lance <https://github.com/lance-format/lance>`_
 
 dune-2000
 ^^^^^^^^^
@@ -3134,6 +3211,11 @@ dylib
 ^^^^^
 
 * `p-x9/MachOKit <https://github.com/p-x9/MachOKit>`_
+
+dynamic-bitset
+^^^^^^^^^^^^^^
+
+* `greg7mdp/gtl <https://github.com/greg7mdp/gtl>`_
 
 dynamic-subscripts
 ^^^^^^^^^^^^^^^^^^
@@ -3238,7 +3320,12 @@ email
 embedded-swift
 ^^^^^^^^^^^^^^
 
-* `elementary-swift/actor-rpc <https://github.com/elementary-swift/actor-rpc>`_
+* `elementary-swift/covalent-rpc <https://github.com/elementary-swift/covalent-rpc>`_
+
+embeddings
+^^^^^^^^^^
+
+* `lance-format/lance <https://github.com/lance-format/lance>`_
 
 emboss
 ^^^^^^
@@ -4122,6 +4209,21 @@ harmonyos
 
 * `PerryTS/perry <https://github.com/PerryTS/perry>`_
 
+hash
+^^^^
+
+* `greg7mdp/gtl <https://github.com/greg7mdp/gtl>`_
+
+hash-container
+^^^^^^^^^^^^^^
+
+* `greg7mdp/gtl <https://github.com/greg7mdp/gtl>`_
+
+hashmap
+^^^^^^^
+
+* `greg7mdp/gtl <https://github.com/greg7mdp/gtl>`_
+
 haskell
 ^^^^^^^
 
@@ -4255,7 +4357,7 @@ htop
 http
 ^^^^
 
-* `elementary-swift/actor-rpc <https://github.com/elementary-swift/actor-rpc>`_
+* `elementary-swift/covalent-rpc <https://github.com/elementary-swift/covalent-rpc>`_
 * `jawah/niquests <https://github.com/jawah/niquests>`_
 * `karpetrosyan/hishel <https://github.com/karpetrosyan/hishel>`_
 * `mitmproxy/mitmproxy <https://github.com/mitmproxy/mitmproxy>`_
@@ -5384,6 +5486,11 @@ llm-inference
 
 * `drumih/turbo-fieldfare <https://github.com/drumih/turbo-fieldfare>`_
 
+llms
+^^^^
+
+* `lance-format/lance <https://github.com/lance-format/lance>`_
+
 llvm
 ^^^^
 
@@ -5447,6 +5554,11 @@ logicola
 ^^^^^^^^
 
 * `malikpiara/logicola <https://github.com/malikpiara/logicola>`_
+
+lru-cache
+^^^^^^^^^
+
+* `greg7mdp/gtl <https://github.com/greg7mdp/gtl>`_
 
 lsp
 ^^^
@@ -5610,6 +5722,7 @@ mach-o
 machine-learning
 ^^^^^^^^^^^^^^^^
 
+* `lance-format/lance <https://github.com/lance-format/lance>`_
 * `mizorewww/laya-mlx <https://github.com/mizorewww/laya-mlx>`_
 
 macho
@@ -5977,6 +6090,11 @@ memo
 
 * `usememos/memos <https://github.com/usememos/memos>`_
 
+memoize
+^^^^^^^
+
+* `greg7mdp/gtl <https://github.com/greg7mdp/gtl>`_
+
 memory
 ^^^^^^
 
@@ -6156,6 +6274,11 @@ mksh
 ^^^^
 
 * `mvdan/sh <https://github.com/mvdan/sh>`_
+
+mlops
+^^^^^
+
+* `lance-format/lance <https://github.com/lance-format/lance>`_
 
 mlx
 ^^^
@@ -7598,6 +7721,7 @@ python
 * `gidgethub/gidgethub <https://github.com/gidgethub/gidgethub>`_
 * `jawah/niquests <https://github.com/jawah/niquests>`_
 * `karpetrosyan/hishel <https://github.com/karpetrosyan/hishel>`_
+* `lance-format/lance <https://github.com/lance-format/lance>`_
 * `marshmallow-code/marshmallow <https://github.com/marshmallow-code/marshmallow>`_
 * `matrix-org/synapse-s3-storage-provider <https://github.com/matrix-org/synapse-s3-storage-provider>`_
 * `mitmproxy/mitmproxy <https://github.com/mitmproxy/mitmproxy>`_
@@ -8002,7 +8126,7 @@ router
 rpc
 ^^^
 
-* `elementary-swift/actor-rpc <https://github.com/elementary-swift/actor-rpc>`_
+* `elementary-swift/covalent-rpc <https://github.com/elementary-swift/covalent-rpc>`_
 
 rsa-signature
 ^^^^^^^^^^^^^
@@ -8079,6 +8203,7 @@ rust
 * `iDescriptor/iDescriptor <https://github.com/iDescriptor/iDescriptor>`_
 * `killercup/cargo-edit <https://github.com/killercup/cargo-edit>`_
 * `kingsword09/gvc <https://github.com/kingsword09/gvc>`_
+* `lance-format/lance <https://github.com/lance-format/lance>`_
 * `lgse/strata <https://github.com/lgse/strata>`_
 * `louis-e/arnis <https://github.com/louis-e/arnis>`_
 * `madsmtm/objc2 <https://github.com/madsmtm/objc2>`_
@@ -8347,7 +8472,7 @@ server-side-swift
 ^^^^^^^^^^^^^^^^^
 
 * `brightdigit/MistKit <https://github.com/brightdigit/MistKit>`_
-* `elementary-swift/actor-rpc <https://github.com/elementary-swift/actor-rpc>`_
+* `elementary-swift/covalent-rpc <https://github.com/elementary-swift/covalent-rpc>`_
 * `ordo-one/benchmark <https://github.com/ordo-one/benchmark>`_
 
 service-discovery
@@ -8582,6 +8707,11 @@ sniffing
 ^^^^^^^^
 
 * `emanuele-f/PCAPdroid <https://github.com/emanuele-f/PCAPdroid>`_
+
+soa
+^^^
+
+* `greg7mdp/gtl <https://github.com/greg7mdp/gtl>`_
 
 socks
 ^^^^^
@@ -8955,7 +9085,7 @@ swift
 * `davedelong/time <https://github.com/davedelong/time>`_
 * `dimasusername/TaskGate <https://github.com/dimasusername/TaskGate>`_
 * `drumih/turbo-fieldfare <https://github.com/drumih/turbo-fieldfare>`_
-* `elementary-swift/actor-rpc <https://github.com/elementary-swift/actor-rpc>`_
+* `elementary-swift/covalent-rpc <https://github.com/elementary-swift/covalent-rpc>`_
 * `emexlab/Nyxian <https://github.com/emexlab/Nyxian>`_
 * `fatbobman/CoreDataEvolution <https://github.com/fatbobman/CoreDataEvolution>`_
 * `fatbobman/ObservableDefaults <https://github.com/fatbobman/ObservableDefaults>`_
@@ -9971,6 +10101,16 @@ unocss
 
 * `unocss/unocss <https://github.com/unocss/unocss>`_
 
+unordered
+^^^^^^^^^
+
+* `greg7mdp/gtl <https://github.com/greg7mdp/gtl>`_
+
+unordered-set
+^^^^^^^^^^^^^
+
+* `greg7mdp/gtl <https://github.com/greg7mdp/gtl>`_
+
 unrealircd
 ^^^^^^^^^^
 
@@ -10441,7 +10581,7 @@ webassembly
 ^^^^^^^^^^^
 
 * `bytecodealliance/wasmtime <https://github.com/bytecodealliance/wasmtime>`_
-* `elementary-swift/actor-rpc <https://github.com/elementary-swift/actor-rpc>`_
+* `elementary-swift/covalent-rpc <https://github.com/elementary-swift/covalent-rpc>`_
 * `swiftwasm/WasmKit <https://github.com/swiftwasm/WasmKit>`_
 
 webassembly-runtime
