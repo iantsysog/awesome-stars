@@ -341,6 +341,11 @@ adguard
 
 * `SukkaW/location-guard-ng <https://github.com/SukkaW/location-guard-ng>`_
 
+affinity
+^^^^^^^^
+
+* `SethRobinson/Patchy <https://github.com/SethRobinson/Patchy>`_
+
 agent
 ^^^^^
 
@@ -3263,6 +3268,7 @@ editor
 * `CircuitProApp/CircuitPro <https://github.com/CircuitProApp/CircuitPro>`_
 * `HenryXiaoYang/realtime-tex <https://github.com/HenryXiaoYang/realtime-tex>`_
 * `MarkEdit-app/MarkEdit <https://github.com/MarkEdit-app/MarkEdit>`_
+* `SethRobinson/Patchy <https://github.com/SethRobinson/Patchy>`_
 * `krzyzanowskim/STTextView <https://github.com/krzyzanowskim/STTextView>`_
 * `microsoft/edit <https://github.com/microsoft/edit>`_
 
@@ -4504,6 +4510,11 @@ idrix
 
 * `veracrypt/VeraCrypt <https://github.com/veracrypt/VeraCrypt>`_
 
+image
+^^^^^
+
+* `SethRobinson/Patchy <https://github.com/SethRobinson/Patchy>`_
+
 image-compression
 ^^^^^^^^^^^^^^^^^
 
@@ -5314,6 +5325,11 @@ laya
 
 * `mizorewww/laya-coreml <https://github.com/mizorewww/laya-coreml>`_
 * `mizorewww/laya-mlx <https://github.com/mizorewww/laya-mlx>`_
+
+layer
+^^^^^
+
+* `SethRobinson/Patchy <https://github.com/SethRobinson/Patchy>`_
 
 layout
 ^^^^^^
@@ -7300,6 +7316,11 @@ photo-viewer
 
 * `featherview/featherview <https://github.com/featherview/featherview>`_
 
+photoshop
+^^^^^^^^^
+
+* `SethRobinson/Patchy <https://github.com/SethRobinson/Patchy>`_
+
 pi-agent
 ^^^^^^^^
 
@@ -7667,6 +7688,11 @@ proxy
 ^^^^^
 
 * `mitmproxy/mitmproxy <https://github.com/mitmproxy/mitmproxy>`_
+
+psd
+^^^
+
+* `SethRobinson/Patchy <https://github.com/SethRobinson/Patchy>`_
 
 ptp
 ^^^
@@ -8985,6 +9011,11 @@ styleguide
 ^^^^^^^^^^
 
 * `astral-sh/ruff <https://github.com/astral-sh/ruff>`_
+
+styles
+^^^^^^
+
+* `SethRobinson/Patchy <https://github.com/SethRobinson/Patchy>`_
 
 stylua
 ^^^^^^

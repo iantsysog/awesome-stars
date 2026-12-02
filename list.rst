@@ -690,6 +690,7 @@ PLAT: Linux
 * `Losses/rune <https://github.com/Losses/rune>`_
 * `NLnetLabs/unbound <https://github.com/NLnetLabs/unbound>`_
 * `NeverDecaf/chromium-web-store <https://github.com/NeverDecaf/chromium-web-store>`_
+* `SethRobinson/Patchy <https://github.com/SethRobinson/Patchy>`_
 * `SukkaW/dnscontrol-gitops-template <https://github.com/SukkaW/dnscontrol-gitops-template>`_
 * `TwiN/gatus <https://github.com/TwiN/gatus>`_
 * `YuKongA/payload_extract_gui <https://github.com/YuKongA/payload_extract_gui>`_
@@ -756,6 +757,7 @@ PLAT: Windows
 * `Nephelium/PhoneticToolbox <https://github.com/Nephelium/PhoneticToolbox>`_
 * `NeverDecaf/chromium-web-store <https://github.com/NeverDecaf/chromium-web-store>`_
 * `Ray-lea/Argus <https://github.com/Ray-lea/Argus>`_
+* `SethRobinson/Patchy <https://github.com/SethRobinson/Patchy>`_
 * `Stapxs/pinentry-modern <https://github.com/Stapxs/pinentry-modern>`_
 * `YuKongA/payload_extract_gui <https://github.com/YuKongA/payload_extract_gui>`_
 * `cinnyapp/cinny-desktop <https://github.com/cinnyapp/cinny-desktop>`_
@@ -836,6 +838,7 @@ PLAT: macOS
 * `NeverDecaf/chromium-web-store <https://github.com/NeverDecaf/chromium-web-store>`_
 * `Nongfsq/ftop <https://github.com/Nongfsq/ftop>`_
 * `PeronGH/esp32-universal-control <https://github.com/PeronGH/esp32-universal-control>`_
+* `SethRobinson/Patchy <https://github.com/SethRobinson/Patchy>`_
 * `Stapxs/pinentry-modern <https://github.com/Stapxs/pinentry-modern>`_
 * `TableProApp/TablePro <https://github.com/TableProApp/TablePro>`_
 * `Torteous44/radioform <https://github.com/Torteous44/radioform>`_
