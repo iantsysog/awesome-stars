@@ -774,6 +774,7 @@ PLAT: Windows
 * `microsoft/WindowsDeveloperConfig <https://github.com/microsoft/WindowsDeveloperConfig>`_
 * `microsoft/coreutils <https://github.com/microsoft/coreutils>`_
 * `microsoft/edit <https://github.com/microsoft/edit>`_
+* `mxhm11cr/WSM <https://github.com/mxhm11cr/WSM>`_
 * `neovim/neovim <https://github.com/neovim/neovim>`_
 * `netchx/netch <https://github.com/netchx/netch>`_
 * `nullmoth/1401 <https://github.com/nullmoth/1401>`_
@@ -884,6 +885,7 @@ PLAT: macOS
 * `localsend/localsend <https://github.com/localsend/localsend>`_
 * `macos-fuse-t/libfuse <https://github.com/macos-fuse-t/libfuse>`_
 * `madeye/subtitle_anywhere <https://github.com/madeye/subtitle_anywhere>`_
+* `mahaupt/mailgpg <https://github.com/mahaupt/mailgpg>`_
 * `majd/ipatool <https://github.com/majd/ipatool>`_
 * `maxgoedjen/secretive <https://github.com/maxgoedjen/secretive>`_
 * `microsoft/Procexp-Mac <https://github.com/microsoft/Procexp-Mac>`_

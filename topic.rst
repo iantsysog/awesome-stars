@@ -184,6 +184,7 @@ Others
 * `moeru-ai/std <https://github.com/moeru-ai/std>`_
 * `mozilla/cbindgen <https://github.com/mozilla/cbindgen>`_
 * `mwilliamson/python-mammoth <https://github.com/mwilliamson/python-mammoth>`_
+* `mxhm11cr/WSM <https://github.com/mxhm11cr/WSM>`_
 * `mysk-research/loupe <https://github.com/mysk-research/loupe>`_
 * `naan/FocusOnAppear <https://github.com/naan/FocusOnAppear>`_
 * `nfzerox/VirtualIntelMacOnAppleSilicon <https://github.com/nfzerox/VirtualIntelMacOnAppleSilicon>`_
@@ -894,6 +895,11 @@ apple-intelligence
 ^^^^^^^^^^^^^^^^^^
 
 * `omlahore/RemoveMacAI <https://github.com/omlahore/RemoveMacAI>`_
+
+apple-mail
+^^^^^^^^^^
+
+* `mahaupt/mailgpg <https://github.com/mahaupt/mailgpg>`_
 
 apple-music
 ^^^^^^^^^^^
@@ -3227,6 +3233,11 @@ dynamic-subscripts
 
 * `mhdhejazi/Dynamic <https://github.com/mhdhejazi/Dynamic>`_
 
+e2ee
+^^^^
+
+* `mahaupt/mailgpg <https://github.com/mahaupt/mailgpg>`_
+
 ear-detection
 ^^^^^^^^^^^^^
 
@@ -3321,6 +3332,7 @@ email
 ^^^^^
 
 * `hieunc229/mailflare <https://github.com/hieunc229/mailflare>`_
+* `mahaupt/mailgpg <https://github.com/mahaupt/mailgpg>`_
 * `thunderbird/thunderbird-android <https://github.com/thunderbird/thunderbird-android>`_
 
 embedded-swift
@@ -3367,6 +3379,7 @@ encryption
 ^^^^^^^^^^
 
 * `cryptomator/cryptomator <https://github.com/cryptomator/cryptomator>`_
+* `mahaupt/mailgpg <https://github.com/mahaupt/mailgpg>`_
 * `veracrypt/VeraCrypt <https://github.com/veracrypt/VeraCrypt>`_
 
 encryption-algorithms
@@ -4053,6 +4066,11 @@ google-play-policy
 ^^^^^^^^^^^^^^^^^^
 
 * `mjmirza/app-store-compliance <https://github.com/mjmirza/app-store-compliance>`_
+
+gpg
+^^^
+
+* `mahaupt/mailgpg <https://github.com/mahaupt/mailgpg>`_
 
 gpgpu
 ^^^^^
@@ -5794,6 +5812,7 @@ macos
 * `lcandy2/sim-agentation <https://github.com/lcandy2/sim-agentation>`_
 * `lingyired/status-trio <https://github.com/lingyired/status-trio>`_
 * `madsmtm/objc2 <https://github.com/madsmtm/objc2>`_
+* `mahaupt/mailgpg <https://github.com/mahaupt/mailgpg>`_
 * `majd/ipatool <https://github.com/majd/ipatool>`_
 * `microsoft/SwiftStreamingMarkdown <https://github.com/microsoft/SwiftStreamingMarkdown>`_
 * `microsoft/plcrashreporter <https://github.com/microsoft/plcrashreporter>`_
@@ -5920,10 +5939,20 @@ mail
 
 * `stalwartlabs/stalwart <https://github.com/stalwartlabs/stalwart>`_
 
+mail-extension
+^^^^^^^^^^^^^^
+
+* `mahaupt/mailgpg <https://github.com/mahaupt/mailgpg>`_
+
 mail-proxy-server
 ^^^^^^^^^^^^^^^^^
 
 * `nginx/nginx <https://github.com/nginx/nginx>`_
+
+mailkit
+^^^^^^^
+
+* `mahaupt/mailgpg <https://github.com/mahaupt/mailgpg>`_
 
 maintainer-wanted
 ^^^^^^^^^^^^^^^^^
@@ -6916,6 +6945,7 @@ open-source
 * `HMAKT99/UnTouchID <https://github.com/HMAKT99/UnTouchID>`_
 * `Torteous44/radioform <https://github.com/Torteous44/radioform>`_
 * `harflabs/SwiftVLC <https://github.com/harflabs/SwiftVLC>`_
+* `hieunc229/mailflare <https://github.com/hieunc229/mailflare>`_
 * `jithin-sabu/purge-app <https://github.com/jithin-sabu/purge-app>`_
 * `keytyapp/Keyty <https://github.com/keytyapp/Keyty>`_
 * `pinchen147/PageFlow <https://github.com/pinchen147/PageFlow>`_
@@ -6954,6 +6984,11 @@ openmtp
 ^^^^^^^
 
 * `ganeshrvel/openmtp <https://github.com/ganeshrvel/openmtp>`_
+
+openpgp
+^^^^^^^
+
+* `mahaupt/mailgpg <https://github.com/mahaupt/mailgpg>`_
 
 openra
 ^^^^^^
@@ -7310,6 +7345,11 @@ persistent-history
 ^^^^^^^^^^^^^^^^^^
 
 * `fatbobman/PersistentHistoryTrackingKit <https://github.com/fatbobman/PersistentHistoryTrackingKit>`_
+
+pgp
+^^^
+
+* `mahaupt/mailgpg <https://github.com/mahaupt/mailgpg>`_
 
 photo-viewer
 ^^^^^^^^^^^^
@@ -9136,6 +9176,7 @@ swift
 * `krzyzanowskim/STTextView <https://github.com/krzyzanowskim/STTextView>`_
 * `lcandy2/sim-agentation <https://github.com/lcandy2/sim-agentation>`_
 * `lingyired/status-trio <https://github.com/lingyired/status-trio>`_
+* `mahaupt/mailgpg <https://github.com/mahaupt/mailgpg>`_
 * `majd/ipatool <https://github.com/majd/ipatool>`_
 * `manuelCarlos/Easing <https://github.com/manuelCarlos/Easing>`_
 * `mhayes853/swift-uuidv7 <https://github.com/mhayes853/swift-uuidv7>`_

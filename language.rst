@@ -78,6 +78,7 @@ C++
 * `klzgrad/naiveproxy <https://github.com/klzgrad/naiveproxy>`_
 * `lwtw123456/one_byte_patchN <https://github.com/lwtw123456/one_byte_patchN>`_
 * `mizorewww/rime-qwen-freq <https://github.com/mizorewww/rime-qwen-freq>`_
+* `mxhm11cr/WSM <https://github.com/mxhm11cr/WSM>`_
 * `sainnhe/caj2pdf-qt <https://github.com/sainnhe/caj2pdf-qt>`_
 * `sheredom/utest.h <https://github.com/sheredom/utest.h>`_
 * `uazo/cromite <https://github.com/uazo/cromite>`_
@@ -219,11 +220,6 @@ JavaScript
 * `saadeghi/daisyui <https://github.com/saadeghi/daisyui>`_
 * `usebruno/bruno <https://github.com/usebruno/bruno>`_
 * `zotero/zotero <https://github.com/zotero/zotero>`_
-
-Jupyter Notebook
-^^^^^^^^^^^^^^^^
-
-* `OpenBMB/MiniCPM <https://github.com/OpenBMB/MiniCPM>`_
 
 Kotlin
 ^^^^^^
@@ -391,6 +387,7 @@ Python
 * `Liam0205/fdwm <https://github.com/Liam0205/fdwm>`_
 * `MG1937/ASC <https://github.com/MG1937/ASC>`_
 * `Nephelium/PhoneticToolbox <https://github.com/Nephelium/PhoneticToolbox>`_
+* `OpenBMB/MiniCPM <https://github.com/OpenBMB/MiniCPM>`_
 * `Rainbow-Dreamer/musicpy <https://github.com/Rainbow-Dreamer/musicpy>`_
 * `ReactiveX/RxPY <https://github.com/ReactiveX/RxPY>`_
 * `TakWolf/ark-pixel-font <https://github.com/TakWolf/ark-pixel-font>`_
@@ -661,6 +658,7 @@ Swift
 * `ldomaradzki/xcsift <https://github.com/ldomaradzki/xcsift>`_
 * `lingyired/status-trio <https://github.com/lingyired/status-trio>`_
 * `lycorp-jp/sim-use <https://github.com/lycorp-jp/sim-use>`_
+* `mahaupt/mailgpg <https://github.com/mahaupt/mailgpg>`_
 * `manuelCarlos/Easing <https://github.com/manuelCarlos/Easing>`_
 * `mattt/Uncertain <https://github.com/mattt/Uncertain>`_
 * `maxgoedjen/secretive <https://github.com/maxgoedjen/secretive>`_
