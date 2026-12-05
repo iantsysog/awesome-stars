@@ -67,6 +67,7 @@ C++
 * `JingMatrix/NeoZygisk <https://github.com/JingMatrix/NeoZygisk>`_
 * `JingMatrix/TEESimulator <https://github.com/JingMatrix/TEESimulator>`_
 * `NEURAX-FX/Widevine-deviceUniqueId <https://github.com/NEURAX-FX/Widevine-deviceUniqueId>`_
+* `Rouyashiki/ZNNext <https://github.com/Rouyashiki/ZNNext>`_
 * `SethRobinson/Patchy <https://github.com/SethRobinson/Patchy>`_
 * `TelegramMessenger/twidget <https://github.com/TelegramMessenger/twidget>`_
 * `XiaoTong6666/FuseHide <https://github.com/XiaoTong6666/FuseHide>`_
@@ -380,6 +381,7 @@ Python
 ^^^^^^
 
 * `5ec1cff/payload-dumper <https://github.com/5ec1cff/payload-dumper>`_
+* `87owo/PYAS <https://github.com/87owo/PYAS>`_
 * `Bartixxx32/OnePlus-antirollchecker <https://github.com/Bartixxx32/OnePlus-antirollchecker>`_
 * `Diolinux/PhotoGIMP <https://github.com/Diolinux/PhotoGIMP>`_
 * `DocCLab/VersionedDocC <https://github.com/DocCLab/VersionedDocC>`_
@@ -445,6 +447,7 @@ Rust
 * `Dr-TSNG/fancyboot <https://github.com/Dr-TSNG/fancyboot>`_
 * `EpicGames/lore <https://github.com/EpicGames/lore>`_
 * `HenryXiaoYang/realtime-tex <https://github.com/HenryXiaoYang/realtime-tex>`_
+* `ITxiao6666/CustomMyKeymint <https://github.com/ITxiao6666/CustomMyKeymint>`_
 * `JohnnyMorganz/StyLua <https://github.com/JohnnyMorganz/StyLua>`_
 * `Kampfkarren/selene <https://github.com/Kampfkarren/selene>`_
 * `LadybirdBrowser/ladybird <https://github.com/LadybirdBrowser/ladybird>`_
@@ -456,7 +459,6 @@ Rust
 * `Ray-lea/Argus <https://github.com/Ray-lea/Argus>`_
 * `TeddyHuang-00/sshping <https://github.com/TeddyHuang-00/sshping>`_
 * `Tools-cx-app/meta-magic_mount-rs <https://github.com/Tools-cx-app/meta-magic_mount-rs>`_
-* `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
 * `amll-dev/amll-ttml-db <https://github.com/amll-dev/amll-ttml-db>`_
 * `anomalyco/rift <https://github.com/anomalyco/rift>`_
 * `arxanas/git-branchless <https://github.com/arxanas/git-branchless>`_
@@ -500,7 +502,6 @@ Rust
 * `oxipng/oxipng <https://github.com/oxipng/oxipng>`_
 * `pbakaus/impeccable <https://github.com/pbakaus/impeccable>`_
 * `pyrefly-org/pyrefly <https://github.com/pyrefly-org/pyrefly>`_
-* `qwq233/OhMyKeymint <https://github.com/qwq233/OhMyKeymint>`_
 * `razvandimescu/numa <https://github.com/razvandimescu/numa>`_
 * `rust-alert/ra2.exe <https://github.com/rust-alert/ra2.exe>`_
 * `sharkdp/hyperfine <https://github.com/sharkdp/hyperfine>`_
@@ -744,7 +745,7 @@ TypeScript
 * `AnInsomniacy/rayburst <https://github.com/AnInsomniacy/rayburst>`_
 * `DavidHDev/canvas-ui <https://github.com/DavidHDev/canvas-ui>`_
 * `EveryInc/compound-engineering-plugin <https://github.com/EveryInc/compound-engineering-plugin>`_
-* `Ikaleio/lm-detector <https://github.com/Ikaleio/lm-detector>`_
+* `Ikaleio/dubias <https://github.com/Ikaleio/dubias>`_
 * `KOWX712/PlayIntegrityFix <https://github.com/KOWX712/PlayIntegrityFix>`_
 * `SukkaW/location-guard-ng <https://github.com/SukkaW/location-guard-ng>`_
 * `SukkaW/nolyfill <https://github.com/SukkaW/nolyfill>`_
@@ -812,11 +813,6 @@ XML
 ^^^
 
 * `zotero-chinese/styles <https://github.com/zotero-chinese/styles>`_
-
-YARA
-^^^^
-
-* `87owo/PYAS <https://github.com/87owo/PYAS>`_
 
 Zig
 ^^^

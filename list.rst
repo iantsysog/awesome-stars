@@ -238,7 +238,7 @@ KNOWHOW: Agent
 * `EveryInc/compound-engineering-plugin <https://github.com/EveryInc/compound-engineering-plugin>`_
 * `HammingDev/haiming-app-monetization <https://github.com/HammingDev/haiming-app-monetization>`_
 * `Hisn00w/ASu-skills <https://github.com/Hisn00w/ASu-skills>`_
-* `Ikaleio/lm-detector <https://github.com/Ikaleio/lm-detector>`_
+* `Ikaleio/dubias <https://github.com/Ikaleio/dubias>`_
 * `JetBrains/go-modern-guidelines <https://github.com/JetBrains/go-modern-guidelines>`_
 * `Lakr233/ui-copy-polish <https://github.com/Lakr233/ui-copy-polish>`_
 * `MobAI-App/simslim <https://github.com/MobAI-App/simslim>`_
@@ -579,6 +579,7 @@ PLAT: Android
 * `Droid-ify/client <https://github.com/Droid-ify/client>`_
 * `GrapheneOS/PdfViewer <https://github.com/GrapheneOS/PdfViewer>`_
 * `HuangZhuoRui/LocationSpoofer <https://github.com/HuangZhuoRui/LocationSpoofer>`_
+* `ITxiao6666/CustomMyKeymint <https://github.com/ITxiao6666/CustomMyKeymint>`_
 * `IacobIonut01/ReFra <https://github.com/IacobIonut01/ReFra>`_
 * `JingMatrix/ChromeXt <https://github.com/JingMatrix/ChromeXt>`_
 * `JingMatrix/NeoZygisk <https://github.com/JingMatrix/NeoZygisk>`_
@@ -600,6 +601,7 @@ PLAT: Android
 * `NEORUAA/WeType_UI_Enhanced <https://github.com/NEORUAA/WeType_UI_Enhanced>`_
 * `NEURAX-FX/Widevine-deviceUniqueId <https://github.com/NEURAX-FX/Widevine-deviceUniqueId>`_
 * `Riteshp2001/mpvRx <https://github.com/Riteshp2001/mpvRx>`_
+* `Rouyashiki/ZNNext <https://github.com/Rouyashiki/ZNNext>`_
 * `Rove24/XposedSmsCode <https://github.com/Rove24/XposedSmsCode>`_
 * `SchildiChat/schildichat-android-next <https://github.com/SchildiChat/schildichat-android-next>`_
 * `SlimeNull/OppoCustomSideButtonFunctions <https://github.com/SlimeNull/OppoCustomSideButtonFunctions>`_
@@ -611,7 +613,6 @@ PLAT: Android
 * `Uotan-Dev/UotanToolboxNT <https://github.com/Uotan-Dev/UotanToolboxNT>`_
 * `VegaBobo/DSU-Sideloader <https://github.com/VegaBobo/DSU-Sideloader>`_
 * `VeryBaaad/HMA-OSS <https://github.com/VeryBaaad/HMA-OSS>`_
-* `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
 * `VisionR1/KeyAttestation <https://github.com/VisionR1/KeyAttestation>`_
 * `Vstory/AppErrorNotify <https://github.com/Vstory/AppErrorNotify>`_
 * `Vstory/ColorOSGalleryNomediaGuard <https://github.com/Vstory/ColorOSGalleryNomediaGuard>`_
@@ -650,7 +651,6 @@ PLAT: Android
 * `magisk317/XposedSmsCode <https://github.com/magisk317/XposedSmsCode>`_
 * `maxsteeel/nomount <https://github.com/maxsteeel/nomount>`_
 * `osm0sis/PlayIntegrityFork <https://github.com/osm0sis/PlayIntegrityFork>`_
-* `qwq233/OhMyKeymint <https://github.com/qwq233/OhMyKeymint>`_
 * `reveny/Android-Native-Root-Detector <https://github.com/reveny/Android-Native-Root-Detector>`_
 * `rikumi/coloros-mod <https://github.com/rikumi/coloros-mod>`_
 * `roro2239/Stellar <https://github.com/roro2239/Stellar>`_
