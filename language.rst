@@ -389,6 +389,7 @@ Python
 * `Liam0205/fdwm <https://github.com/Liam0205/fdwm>`_
 * `MG1937/ASC <https://github.com/MG1937/ASC>`_
 * `Nephelium/PhoneticToolbox <https://github.com/Nephelium/PhoneticToolbox>`_
+* `Neywa-Labs/mlx-vlm <https://github.com/Neywa-Labs/mlx-vlm>`_
 * `OpenBMB/MiniCPM <https://github.com/OpenBMB/MiniCPM>`_
 * `Rainbow-Dreamer/musicpy <https://github.com/Rainbow-Dreamer/musicpy>`_
 * `ReactiveX/RxPY <https://github.com/ReactiveX/RxPY>`_

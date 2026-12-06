@@ -920,6 +920,7 @@ apple-silicon
 ^^^^^^^^^^^^^
 
 * `CLoaKY233/siltop <https://github.com/CLoaKY233/siltop>`_
+* `Neywa-Labs/mlx-vlm <https://github.com/Neywa-Labs/mlx-vlm>`_
 * `Nongfsq/ftop <https://github.com/Nongfsq/ftop>`_
 * `drumih/turbo-fieldfare <https://github.com/drumih/turbo-fieldfare>`_
 * `featherview/featherview <https://github.com/featherview/featherview>`_
@@ -3638,6 +3639,11 @@ flexbox
 
 * `DioxusLabs/taffy <https://github.com/DioxusLabs/taffy>`_
 
+florence2
+^^^^^^^^^
+
+* `Neywa-Labs/mlx-vlm <https://github.com/Neywa-Labs/mlx-vlm>`_
+
 flutter
 ^^^^^^^
 
@@ -4506,6 +4512,11 @@ ide
 * `JetBrains/intellij-community <https://github.com/JetBrains/intellij-community>`_
 * `emexlab/Nyxian <https://github.com/emexlab/Nyxian>`_
 * `pyrefly-org/pyrefly <https://github.com/pyrefly-org/pyrefly>`_
+
+idefics
+^^^^^^^
+
+* `Neywa-Labs/mlx-vlm <https://github.com/Neywa-Labs/mlx-vlm>`_
 
 identity
 ^^^^^^^^
@@ -5507,9 +5518,15 @@ llama-cpp
 
 * `kennss/SiliconScope <https://github.com/kennss/SiliconScope>`_
 
+llava
+^^^^^
+
+* `Neywa-Labs/mlx-vlm <https://github.com/Neywa-Labs/mlx-vlm>`_
+
 llm
 ^^^
 
+* `Neywa-Labs/mlx-vlm <https://github.com/Neywa-Labs/mlx-vlm>`_
 * `drumih/turbo-fieldfare <https://github.com/drumih/turbo-fieldfare>`_
 * `kennss/SiliconScope <https://github.com/kennss/SiliconScope>`_
 * `microsoft/SwiftStreamingMarkdown <https://github.com/microsoft/SwiftStreamingMarkdown>`_
@@ -5544,6 +5561,7 @@ load-balancer
 local-ai
 ^^^^^^^^
 
+* `Neywa-Labs/mlx-vlm <https://github.com/Neywa-Labs/mlx-vlm>`_
 * `drumih/turbo-fieldfare <https://github.com/drumih/turbo-fieldfare>`_
 * `mizorewww/laya-coreml <https://github.com/mizorewww/laya-coreml>`_
 * `mizorewww/laya-mlx <https://github.com/mizorewww/laya-mlx>`_
@@ -6328,6 +6346,7 @@ mlops
 mlx
 ^^^
 
+* `Neywa-Labs/mlx-vlm <https://github.com/Neywa-Labs/mlx-vlm>`_
 * `kennss/SiliconScope <https://github.com/kennss/SiliconScope>`_
 * `mizorewww/laya-mlx <https://github.com/mizorewww/laya-mlx>`_
 
@@ -6379,6 +6398,11 @@ modular
 ^^^^^^^
 
 * `open-circle/valibot <https://github.com/open-circle/valibot>`_
+
+molmo
+^^^^^
+
+* `Neywa-Labs/mlx-vlm <https://github.com/Neywa-Labs/mlx-vlm>`_
 
 mongodb
 ^^^^^^^
@@ -7136,6 +7160,11 @@ padding
 
 * `dkorunic/betteralign <https://github.com/dkorunic/betteralign>`_
 
+paligemma
+^^^^^^^^^
+
+* `Neywa-Labs/mlx-vlm <https://github.com/Neywa-Labs/mlx-vlm>`_
+
 pam
 ^^^
 
@@ -7415,6 +7444,11 @@ pixel-fonts
 ^^^^^^^^^^^
 
 * `TakWolf/ark-pixel-font <https://github.com/TakWolf/ark-pixel-font>`_
+
+pixtral
+^^^^^^^
+
+* `Neywa-Labs/mlx-vlm <https://github.com/Neywa-Labs/mlx-vlm>`_
 
 pkl
 ^^^
@@ -10429,6 +10463,21 @@ virus-scanning
 ^^^^^^^^^^^^^^
 
 * `MaintainTeam/Hypatia <https://github.com/MaintainTeam/Hypatia>`_
+
+vision-framework
+^^^^^^^^^^^^^^^^
+
+* `Neywa-Labs/mlx-vlm <https://github.com/Neywa-Labs/mlx-vlm>`_
+
+vision-language-model
+^^^^^^^^^^^^^^^^^^^^^
+
+* `Neywa-Labs/mlx-vlm <https://github.com/Neywa-Labs/mlx-vlm>`_
+
+vision-transformer
+^^^^^^^^^^^^^^^^^^
+
+* `Neywa-Labs/mlx-vlm <https://github.com/Neywa-Labs/mlx-vlm>`_
 
 visionos
 ^^^^^^^^
