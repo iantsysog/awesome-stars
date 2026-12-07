@@ -66,12 +66,14 @@ C++
 * `BYVoid/OpenCC <https://github.com/BYVoid/OpenCC>`_
 * `JingMatrix/NeoZygisk <https://github.com/JingMatrix/NeoZygisk>`_
 * `JingMatrix/TEESimulator <https://github.com/JingMatrix/TEESimulator>`_
+* `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
 * `NEURAX-FX/Widevine-deviceUniqueId <https://github.com/NEURAX-FX/Widevine-deviceUniqueId>`_
 * `Rouyashiki/ZNNext <https://github.com/Rouyashiki/ZNNext>`_
 * `SethRobinson/Patchy <https://github.com/SethRobinson/Patchy>`_
 * `TelegramMessenger/twidget <https://github.com/TelegramMessenger/twidget>`_
 * `XiaoTong6666/FuseHide <https://github.com/XiaoTong6666/FuseHide>`_
 * `aviraxp/ZN-hostsredirect <https://github.com/aviraxp/ZN-hostsredirect>`_
+* `changkun/modern-cpp-tutorial <https://github.com/changkun/modern-cpp-tutorial>`_
 * `clice-io/clice <https://github.com/clice-io/clice>`_
 * `facebookincubator/cinderx <https://github.com/facebookincubator/cinderx>`_
 * `greg7mdp/gtl <https://github.com/greg7mdp/gtl>`_
@@ -84,6 +86,11 @@ C++
 * `sheredom/utest.h <https://github.com/sheredom/utest.h>`_
 * `uazo/cromite <https://github.com/uazo/cromite>`_
 * `wolfpld/tracy <https://github.com/wolfpld/tracy>`_
+
+CSS
+^^^
+
+* `isocpp/CppCoreGuidelines <https://github.com/isocpp/CppCoreGuidelines>`_
 
 Cangjie
 ^^^^^^^
@@ -186,6 +193,7 @@ Java
 * `MorpheApp/morphe-patches <https://github.com/MorpheApp/morphe-patches>`_
 * `MuntashirAkon/AppManager <https://github.com/MuntashirAkon/AppManager>`_
 * `Rove24/XposedSmsCode <https://github.com/Rove24/XposedSmsCode>`_
+* `TNG/ArchUnit <https://github.com/TNG/ArchUnit>`_
 * `VisionR1/KeyAttestation <https://github.com/VisionR1/KeyAttestation>`_
 * `Vstory/AppErrorNotify <https://github.com/Vstory/AppErrorNotify>`_
 * `Vstory/ColorOSGalleryNomediaGuard <https://github.com/Vstory/ColorOSGalleryNomediaGuard>`_
@@ -218,6 +226,7 @@ JavaScript
 * `fishjar/kiss-translator <https://github.com/fishjar/kiss-translator>`_
 * `ganeshrvel/openmtp <https://github.com/ganeshrvel/openmtp>`_
 * `l0o0/translators_CN <https://github.com/l0o0/translators_CN>`_
+* `oh-my-webbridge/oh-my-webbridge <https://github.com/oh-my-webbridge/oh-my-webbridge>`_
 * `saadeghi/daisyui <https://github.com/saadeghi/daisyui>`_
 * `usebruno/bruno <https://github.com/usebruno/bruno>`_
 * `zotero/zotero <https://github.com/zotero/zotero>`_
@@ -242,6 +251,7 @@ Kotlin
 * `Kotlin/ktfmt <https://github.com/Kotlin/ktfmt>`_
 * `Kr0oked/Compass <https://github.com/Kr0oked/Compass>`_
 * `Kyant0/AndroidLiquidGlass <https://github.com/Kyant0/AndroidLiquidGlass>`_
+* `LemonAppDev/konsist <https://github.com/LemonAppDev/konsist>`_
 * `Mahmud0808/ColorBlendr <https://github.com/Mahmud0808/ColorBlendr>`_
 * `MaintainTeam/Hypatia <https://github.com/MaintainTeam/Hypatia>`_
 * `MorpheApp/morphe-manager <https://github.com/MorpheApp/morphe-manager>`_
@@ -385,6 +395,7 @@ Python
 * `Bartixxx32/OnePlus-antirollchecker <https://github.com/Bartixxx32/OnePlus-antirollchecker>`_
 * `Diolinux/PhotoGIMP <https://github.com/Diolinux/PhotoGIMP>`_
 * `DocCLab/VersionedDocC <https://github.com/DocCLab/VersionedDocC>`_
+* `HakkaCL/Sinitic-Lexicon-Skills <https://github.com/HakkaCL/Sinitic-Lexicon-Skills>`_
 * `Lakr233/ui-copy-polish <https://github.com/Lakr233/ui-copy-polish>`_
 * `Liam0205/fdwm <https://github.com/Liam0205/fdwm>`_
 * `MG1937/ASC <https://github.com/MG1937/ASC>`_
@@ -715,6 +726,7 @@ Swift
 * `swift-server/async-http-client <https://github.com/swift-server/async-http-client>`_
 * `swiftlang/swift-crashlog-processing <https://github.com/swiftlang/swift-crashlog-processing>`_
 * `swiftlang/swift-markdown <https://github.com/swiftlang/swift-markdown>`_
+* `swiftlang/swift-serialization <https://github.com/swiftlang/swift-serialization>`_
 * `swiftwasm/WasmKit <https://github.com/swiftwasm/WasmKit>`_
 * `tokijh/ViewCondition <https://github.com/tokijh/ViewCondition>`_
 * `trickart/PBXProjKit <https://github.com/trickart/PBXProjKit>`_

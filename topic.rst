@@ -53,6 +53,7 @@ Others
 * `Lakr233/MuseAmp <https://github.com/Lakr233/MuseAmp>`_
 * `Lakr233/ui-copy-polish <https://github.com/Lakr233/ui-copy-polish>`_
 * `Lakr233/vphone-cli <https://github.com/Lakr233/vphone-cli>`_
+* `LemonAppDev/konsist <https://github.com/LemonAppDev/konsist>`_
 * `LiYanan2004/MathShape <https://github.com/LiYanan2004/MathShape>`_
 * `Liam0205/fdwm <https://github.com/Liam0205/fdwm>`_
 * `Libera-Chat/sable <https://github.com/Libera-Chat/sable>`_
@@ -80,6 +81,7 @@ Others
 * `SukkaW/nolyfill <https://github.com/SukkaW/nolyfill>`_
 * `SuperTurtleDev/gbl_root_canoe <https://github.com/SuperTurtleDev/gbl_root_canoe>`_
 * `SwiftDevStudent/PhoneNumberKitSwiftUI <https://github.com/SwiftDevStudent/PhoneNumberKitSwiftUI>`_
+* `TNG/ArchUnit <https://github.com/TNG/ArchUnit>`_
 * `TWRP-Test/platform_manifest_twrp_aosp <https://github.com/TWRP-Test/platform_manifest_twrp_aosp>`_
 * `TelegramMessenger/twidget <https://github.com/TelegramMessenger/twidget>`_
 * `TelegramMessenger/widget-sandbox <https://github.com/TelegramMessenger/widget-sandbox>`_
@@ -146,6 +148,7 @@ Others
 * `iamr0s/Dhizuku-API-Xposed <https://github.com/iamr0s/Dhizuku-API-Xposed>`_
 * `idawnlight/ShichiZip <https://github.com/idawnlight/ShichiZip>`_
 * `imputnet/ublock-origin-crx <https://github.com/imputnet/ublock-origin-crx>`_
+* `isocpp/CppCoreGuidelines <https://github.com/isocpp/CppCoreGuidelines>`_
 * `ivg-design/SidebarFavorites <https://github.com/ivg-design/SidebarFavorites>`_
 * `jdx/mise <https://github.com/jdx/mise>`_
 * `jiacai2050/zig-maker <https://github.com/jiacai2050/zig-maker>`_
@@ -221,6 +224,7 @@ Others
 * `swiftlang/swift-crashlog-processing <https://github.com/swiftlang/swift-crashlog-processing>`_
 * `swiftlang/swift-docc-render-artifact <https://github.com/swiftlang/swift-docc-render-artifact>`_
 * `swiftlang/swift-markdown <https://github.com/swiftlang/swift-markdown>`_
+* `swiftlang/swift-serialization <https://github.com/swiftlang/swift-serialization>`_
 * `thedjchi/Shizuku <https://github.com/thedjchi/Shizuku>`_
 * `tigerbeetle/tigerbeetle <https://github.com/tigerbeetle/tigerbeetle>`_
 * `tokijh/ViewCondition <https://github.com/tokijh/ViewCondition>`_
@@ -366,6 +370,7 @@ agent-skills
 ^^^^^^^^^^^^
 
 * `Alice39s/agent-stash <https://github.com/Alice39s/agent-stash>`_
+* `HakkaCL/Sinitic-Lexicon-Skills <https://github.com/HakkaCL/Sinitic-Lexicon-Skills>`_
 * `pbakaus/impeccable <https://github.com/pbakaus/impeccable>`_
 
 agentic-ai
@@ -401,6 +406,7 @@ ai-agents
 * `lcandy2/sim-agentation <https://github.com/lcandy2/sim-agentation>`_
 * `lycorp-jp/sim-use <https://github.com/lycorp-jp/sim-use>`_
 * `mjmirza/app-store-compliance <https://github.com/mjmirza/app-store-compliance>`_
+* `oh-my-webbridge/oh-my-webbridge <https://github.com/oh-my-webbridge/oh-my-webbridge>`_
 * `smol-machines/smolvm <https://github.com/smol-machines/smolvm>`_
 
 ai-arena
@@ -1443,6 +1449,7 @@ browser-automation
 
 * `h4ckf0r0day/obscura <https://github.com/h4ckf0r0day/obscura>`_
 * `lightpanda-io/browser <https://github.com/lightpanda-io/browser>`_
+* `oh-my-webbridge/oh-my-webbridge <https://github.com/oh-my-webbridge/oh-my-webbridge>`_
 
 browser-engine
 ^^^^^^^^^^^^^^
@@ -1561,6 +1568,11 @@ caching
 
 * `karpetrosyan/hishel <https://github.com/karpetrosyan/hishel>`_
 
+caesium
+^^^^^^^
+
+* `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
+
 caj
 ^^^
 
@@ -1643,6 +1655,7 @@ cdp
 
 * `h4ckf0r0day/obscura <https://github.com/h4ckf0r0day/obscura>`_
 * `lightpanda-io/browser <https://github.com/lightpanda-io/browser>`_
+* `oh-my-webbridge/oh-my-webbridge <https://github.com/oh-my-webbridge/oh-my-webbridge>`_
 
 certificate
 ^^^^^^^^^^^
@@ -1692,6 +1705,11 @@ chinese-conversion
 
 * `BYVoid/OpenCC <https://github.com/BYVoid/OpenCC>`_
 
+chinese-dialects
+^^^^^^^^^^^^^^^^
+
+* `HakkaCL/Sinitic-Lexicon-Skills <https://github.com/HakkaCL/Sinitic-Lexicon-Skills>`_
+
 chinese-simplified
 ^^^^^^^^^^^^^^^^^^
 
@@ -1716,6 +1734,7 @@ chrome-extension
 ^^^^^^^^^^^^^^^^
 
 * `NeverDecaf/chromium-web-store <https://github.com/NeverDecaf/chromium-web-store>`_
+* `oh-my-webbridge/oh-my-webbridge <https://github.com/oh-my-webbridge/oh-my-webbridge>`_
 
 chromium
 ^^^^^^^^
@@ -2214,6 +2233,7 @@ compound
 compression
 ^^^^^^^^^^^
 
+* `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
 * `inikep/lzbench <https://github.com/inikep/lzbench>`_
 * `ouch-org/ouch <https://github.com/ouch-org/ouch>`_
 
@@ -2221,6 +2241,11 @@ compressor
 ^^^^^^^^^^
 
 * `inikep/lzbench <https://github.com/inikep/lzbench>`_
+
+computational-linguistics
+^^^^^^^^^^^^^^^^^^^^^^^^^
+
+* `HakkaCL/Sinitic-Lexicon-Skills <https://github.com/HakkaCL/Sinitic-Lexicon-Skills>`_
 
 compute-graphics
 ^^^^^^^^^^^^^^^^
@@ -2385,6 +2410,7 @@ cpp
 
 * `87owo/PYAS <https://github.com/87owo/PYAS>`_
 * `Torteous44/radioform <https://github.com/Torteous44/radioform>`_
+* `changkun/modern-cpp-tutorial <https://github.com/changkun/modern-cpp-tutorial>`_
 * `clice-io/clice <https://github.com/clice-io/clice>`_
 * `edgcpp/compiler <https://github.com/edgcpp/compiler>`_
 * `sheredom/utest.h <https://github.com/sheredom/utest.h>`_
@@ -2399,24 +2425,33 @@ cpp-programming
 
 * `edgcpp/compiler <https://github.com/edgcpp/compiler>`_
 
+cpp-tutorial
+^^^^^^^^^^^^
+
+* `changkun/modern-cpp-tutorial <https://github.com/changkun/modern-cpp-tutorial>`_
+
 cpp11
 ^^^^^
 
+* `changkun/modern-cpp-tutorial <https://github.com/changkun/modern-cpp-tutorial>`_
 * `edgcpp/compiler <https://github.com/edgcpp/compiler>`_
 
 cpp14
 ^^^^^
 
+* `changkun/modern-cpp-tutorial <https://github.com/changkun/modern-cpp-tutorial>`_
 * `edgcpp/compiler <https://github.com/edgcpp/compiler>`_
 
 cpp17
 ^^^^^
 
+* `changkun/modern-cpp-tutorial <https://github.com/changkun/modern-cpp-tutorial>`_
 * `edgcpp/compiler <https://github.com/edgcpp/compiler>`_
 
 cpp20
 ^^^^^
 
+* `changkun/modern-cpp-tutorial <https://github.com/changkun/modern-cpp-tutorial>`_
 * `clice-io/clice <https://github.com/clice-io/clice>`_
 * `edgcpp/compiler <https://github.com/edgcpp/compiler>`_
 
@@ -2468,6 +2503,7 @@ creative-coding
 cross-platform
 ^^^^^^^^^^^^^^
 
+* `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
 * `OpenRA/OpenRA <https://github.com/OpenRA/OpenRA>`_
 * `Snaipe/Criterion <https://github.com/Snaipe/Criterion>`_
 * `keepassxreboot/keepassxc <https://github.com/keepassxreboot/keepassxc>`_
@@ -3597,6 +3633,11 @@ firebase-cloud-messaging
 
 * `ByteJuno/fcmfix-coloros <https://github.com/ByteJuno/fcmfix-coloros>`_
 
+firefox-extension
+^^^^^^^^^^^^^^^^^
+
+* `oh-my-webbridge/oh-my-webbridge <https://github.com/oh-my-webbridge/oh-my-webbridge>`_
+
 firewall
 ^^^^^^^^
 
@@ -4547,6 +4588,7 @@ image
 image-compression
 ^^^^^^^^^^^^^^^^^
 
+* `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
 * `oxipng/oxipng <https://github.com/oxipng/oxipng>`_
 
 image-converter
@@ -5396,6 +5438,16 @@ lexer
 
 * `toprakdeviren/msf <https://github.com/toprakdeviren/msf>`_
 
+lexicography
+^^^^^^^^^^^^
+
+* `HakkaCL/Sinitic-Lexicon-Skills <https://github.com/HakkaCL/Sinitic-Lexicon-Skills>`_
+
+libcaesium
+^^^^^^^^^^
+
+* `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
+
 libkrun
 ^^^^^^^
 
@@ -5469,6 +5521,7 @@ linter
 linux
 ^^^^^
 
+* `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
 * `TableProApp/TablePro <https://github.com/TableProApp/TablePro>`_
 * `keepassxreboot/keepassxc <https://github.com/keepassxreboot/keepassxc>`_
 * `komi-store/komi-store <https://github.com/komi-store/komi-store>`_
@@ -5792,6 +5845,7 @@ macos
 * `InnoSquadCorp/InnoDI <https://github.com/InnoSquadCorp/InnoDI>`_
 * `Intentify-app/Intentify <https://github.com/Intentify-app/Intentify>`_
 * `LunarBar-app/LunarBar <https://github.com/LunarBar-app/LunarBar>`_
+* `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
 * `MarkEdit-app/MarkEdit <https://github.com/MarkEdit-app/MarkEdit>`_
 * `NSStudent/TearKit <https://github.com/NSStudent/TearKit>`_
 * `Nongfsq/ftop <https://github.com/Nongfsq/ftop>`_
@@ -6387,6 +6441,11 @@ model-context-protocol-servers
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * `getsentry/MobileBuildMCP <https://github.com/getsentry/MobileBuildMCP>`_
+
+modern-cpp
+^^^^^^^^^^
+
+* `changkun/modern-cpp-tutorial <https://github.com/changkun/modern-cpp-tutorial>`_
 
 modernbert
 ^^^^^^^^^^
@@ -10840,6 +10899,7 @@ windows
 
 * `87owo/PYAS <https://github.com/87owo/PYAS>`_
 * `BCUninstaller/Bulk-Crap-Uninstaller <https://github.com/BCUninstaller/Bulk-Crap-Uninstaller>`_
+* `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
 * `PerryTS/perry <https://github.com/PerryTS/perry>`_
 * `Ray-lea/Argus <https://github.com/Ray-lea/Argus>`_
 * `keepassxreboot/keepassxc <https://github.com/keepassxreboot/keepassxc>`_

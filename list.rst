@@ -236,6 +236,7 @@ KNOWHOW: Agent
 
 * `Alice39s/agent-stash <https://github.com/Alice39s/agent-stash>`_
 * `EveryInc/compound-engineering-plugin <https://github.com/EveryInc/compound-engineering-plugin>`_
+* `HakkaCL/Sinitic-Lexicon-Skills <https://github.com/HakkaCL/Sinitic-Lexicon-Skills>`_
 * `HammingDev/haiming-app-monetization <https://github.com/HammingDev/haiming-app-monetization>`_
 * `Hisn00w/ASu-skills <https://github.com/Hisn00w/ASu-skills>`_
 * `Ikaleio/dubias <https://github.com/Ikaleio/dubias>`_
@@ -264,6 +265,7 @@ KNOWHOW: Agent
 * `mizorewww/laya-coreml <https://github.com/mizorewww/laya-coreml>`_
 * `mizorewww/laya-mlx <https://github.com/mizorewww/laya-mlx>`_
 * `mjmirza/app-store-compliance <https://github.com/mjmirza/app-store-compliance>`_
+* `oh-my-webbridge/oh-my-webbridge <https://github.com/oh-my-webbridge/oh-my-webbridge>`_
 * `pbakaus/impeccable <https://github.com/pbakaus/impeccable>`_
 * `smol-machines/smolvm <https://github.com/smol-machines/smolvm>`_
 * `trycua/cua <https://github.com/trycua/cua>`_
@@ -283,10 +285,12 @@ LANG: C / C++ / C#
 
 * `Snaipe/Criterion <https://github.com/Snaipe/Criterion>`_
 * `belav/csharpier <https://github.com/belav/csharpier>`_
+* `changkun/modern-cpp-tutorial <https://github.com/changkun/modern-cpp-tutorial>`_
 * `clice-io/clice <https://github.com/clice-io/clice>`_
 * `dotnet/roslynator <https://github.com/dotnet/roslynator>`_
 * `edgcpp/compiler <https://github.com/edgcpp/compiler>`_
 * `greg7mdp/gtl <https://github.com/greg7mdp/gtl>`_
+* `isocpp/CppCoreGuidelines <https://github.com/isocpp/CppCoreGuidelines>`_
 * `kstenerud/bonjson <https://github.com/kstenerud/bonjson>`_
 * `lance-format/lance <https://github.com/lance-format/lance>`_
 * `libffi/libffi <https://github.com/libffi/libffi>`_
@@ -320,7 +324,9 @@ LANG: Kotlin / Java
 * `Fadouse/neko-obfuscator <https://github.com/Fadouse/neko-obfuscator>`_
 * `Kotlin/ktfmt <https://github.com/Kotlin/ktfmt>`_
 * `Kyant0/AndroidLiquidGlass <https://github.com/Kyant0/AndroidLiquidGlass>`_
+* `LemonAppDev/konsist <https://github.com/LemonAppDev/konsist>`_
 * `NEORUAA/Glasmio <https://github.com/NEORUAA/Glasmio>`_
+* `TNG/ArchUnit <https://github.com/TNG/ArchUnit>`_
 * `TelegramMessenger/twidget <https://github.com/TelegramMessenger/twidget>`_
 * `TelegramMessenger/widget-sandbox <https://github.com/TelegramMessenger/widget-sandbox>`_
 * `compose-miuix-ui/miuix <https://github.com/compose-miuix-ui/miuix>`_
@@ -485,6 +491,7 @@ LANG: Swift
 * `swiftlang/swift-crashlog-processing <https://github.com/swiftlang/swift-crashlog-processing>`_
 * `swiftlang/swift-docc-render-artifact <https://github.com/swiftlang/swift-docc-render-artifact>`_
 * `swiftlang/swift-markdown <https://github.com/swiftlang/swift-markdown>`_
+* `swiftlang/swift-serialization <https://github.com/swiftlang/swift-serialization>`_
 * `swiftwasm/WasmKit <https://github.com/swiftwasm/WasmKit>`_
 * `tiqian-cjk/tiqian <https://github.com/tiqian-cjk/tiqian>`_
 * `tokijh/ViewCondition <https://github.com/tokijh/ViewCondition>`_
@@ -689,6 +696,7 @@ PLAT: Linux
 * `LadybirdBrowser/ladybird <https://github.com/LadybirdBrowser/ladybird>`_
 * `Libera-Chat/sable <https://github.com/Libera-Chat/sable>`_
 * `Losses/rune <https://github.com/Losses/rune>`_
+* `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
 * `NLnetLabs/unbound <https://github.com/NLnetLabs/unbound>`_
 * `NeverDecaf/chromium-web-store <https://github.com/NeverDecaf/chromium-web-store>`_
 * `SethRobinson/Patchy <https://github.com/SethRobinson/Patchy>`_
@@ -755,6 +763,7 @@ PLAT: Windows
 * `JetBrains/intellij-community <https://github.com/JetBrains/intellij-community>`_
 * `LadybirdBrowser/ladybird <https://github.com/LadybirdBrowser/ladybird>`_
 * `Losses/rune <https://github.com/Losses/rune>`_
+* `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
 * `Nephelium/PhoneticToolbox <https://github.com/Nephelium/PhoneticToolbox>`_
 * `NeverDecaf/chromium-web-store <https://github.com/NeverDecaf/chromium-web-store>`_
 * `Ray-lea/Argus <https://github.com/Ray-lea/Argus>`_
@@ -833,6 +842,7 @@ PLAT: macOS
 * `Lessica/Reveil <https://github.com/Lessica/Reveil>`_
 * `Losses/rune <https://github.com/Losses/rune>`_
 * `LunarBar-app/LunarBar <https://github.com/LunarBar-app/LunarBar>`_
+* `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
 * `MarkEdit-app/MarkEdit <https://github.com/MarkEdit-app/MarkEdit>`_
 * `Mcrich-LLC/DocB <https://github.com/Mcrich-LLC/DocB>`_
 * `NSAntoine/Samra <https://github.com/NSAntoine/Samra>`_
