@@ -42,6 +42,7 @@ C
 * `nginx/nginx <https://github.com/nginx/nginx>`_
 * `quickjs-ng/quickjs <https://github.com/quickjs-ng/quickjs>`_
 * `silentbicycle/greatest <https://github.com/silentbicycle/greatest>`_
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
 * `toprakdeviren/msf <https://github.com/toprakdeviren/msf>`_
 * `veracrypt/VeraCrypt <https://github.com/veracrypt/VeraCrypt>`_
 * `zx2c4/cgit <https://github.com/zx2c4/cgit>`_

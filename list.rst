@@ -297,6 +297,7 @@ LANG: C / C++ / C#
 * `pizlonator/fil-c <https://github.com/pizlonator/fil-c>`_
 * `sheredom/utest.h <https://github.com/sheredom/utest.h>`_
 * `silentbicycle/greatest <https://github.com/silentbicycle/greatest>`_
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
 
 LANG: Cangjie
 ^^^^^^^^^^^^^

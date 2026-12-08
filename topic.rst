@@ -526,6 +526,11 @@ alipay-records
 
 * `deb-sig/double-entry-generator <https://github.com/deb-sig/double-entry-generator>`_
 
+altivec
+^^^^^^^
+
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
+
 altstore
 ^^^^^^^^
 
@@ -966,10 +971,16 @@ architecture
 * `nenadvulic/solid-like-a-rock <https://github.com/nenadvulic/solid-like-a-rock>`_
 * `slackhq/circuit <https://github.com/slackhq/circuit>`_
 
+arm
+^^^
+
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
+
 arm64
 ^^^^^
 
 * `kksimp/Mac.apk <https://github.com/kksimp/Mac.apk>`_
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
 
 art
 ^^^
@@ -1118,10 +1129,21 @@ avif
 
 * `featherview/featherview <https://github.com/featherview/featherview>`_
 
+avx
+^^^
+
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
+
 avx2
 ^^^^
 
 * `coregx/coregex <https://github.com/coregx/coregex>`_
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
+
+avx512
+^^^^^^
+
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
 
 await
 ^^^^^
@@ -3701,6 +3723,11 @@ flutter-latex
 
 * `erweixin/RaTeX <https://github.com/erweixin/RaTeX>`_
 
+fma
+^^^
+
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
+
 font
 ^^^^
 
@@ -3962,6 +3989,11 @@ gettext
 ^^^^^^^
 
 * `WeblateOrg/weblate <https://github.com/WeblateOrg/weblate>`_
+
+gfni
+^^^^
+
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
 
 gh-pages
 ^^^^^^^^
@@ -6409,6 +6441,11 @@ mlx-lm
 
 * `andrew-waters/orchard <https://github.com/andrew-waters/orchard>`_
 
+mmx
+^^^
+
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
+
 mobile
 ^^^^^^
 
@@ -6643,6 +6680,11 @@ neoforge
 ^^^^^^^^
 
 * `NekoyaHouse/Epsilon <https://github.com/NekoyaHouse/Epsilon>`_
+
+neon
+^^^^
+
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
 
 neovim
 ^^^^^^
@@ -7621,6 +7663,11 @@ postgresql
 
 * `TableProApp/TablePro <https://github.com/TableProApp/TablePro>`_
 * `drizzle-team/drizzle-orm <https://github.com/drizzle-team/drizzle-orm>`_
+
+powerpc
+^^^^^^^
+
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
 
 powershell
 ^^^^^^^^^^
@@ -8754,6 +8801,12 @@ simd
 ^^^^
 
 * `coregx/coregex <https://github.com/coregx/coregex>`_
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
+
+simd-intrinsics
+^^^^^^^^^^^^^^^
+
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
 
 simple
 ^^^^^^
@@ -8965,6 +9018,31 @@ sre
 
 * `awesome-foss/awesome-sysadmin <https://github.com/awesome-foss/awesome-sysadmin>`_
 
+sse
+^^^
+
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
+
+sse2
+^^^^
+
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
+
+sse3
+^^^^
+
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
+
+sse41
+^^^^^
+
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
+
+sse42
+^^^^^
+
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
+
 ssg
 ^^^
 
@@ -8995,6 +9073,7 @@ ssse3
 ^^^^^
 
 * `coregx/coregex <https://github.com/coregx/coregex>`_
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
 
 standalone
 ^^^^^^^^^^
@@ -10415,6 +10494,11 @@ vector-graphics
 ^^^^^^^^^^^^^^^
 
 * `storytold/vectorcraft <https://github.com/storytold/vectorcraft>`_
+
+vectorization
+^^^^^^^^^^^^^
+
+* `simd-everywhere/simde <https://github.com/simd-everywhere/simde>`_
 
 veracrypt
 ^^^^^^^^^
