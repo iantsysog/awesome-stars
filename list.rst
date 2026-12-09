@@ -175,6 +175,7 @@ DOMAIN: Typography
 * `BYVoid/OpenCC <https://github.com/BYVoid/OpenCC>`_
 * `CTeX-org/ctex-kit <https://github.com/CTeX-org/ctex-kit>`_
 * `HenryXiaoYang/realtime-tex <https://github.com/HenryXiaoYang/realtime-tex>`_
+* `Hulenkius/sotyr <https://github.com/Hulenkius/sotyr>`_
 * `JetBrains/JetBrainsMono <https://github.com/JetBrains/JetBrainsMono>`_
 * `TakWolf/ark-pixel-font <https://github.com/TakWolf/ark-pixel-font>`_
 * `chenshuo/typeset <https://github.com/chenshuo/typeset>`_
@@ -183,6 +184,7 @@ DOMAIN: Typography
 * `cmhughes/latexindent.pl <https://github.com/cmhughes/latexindent.pl>`_
 * `d2lang/d2 <https://github.com/d2lang/d2>`_
 * `gfngfn/SATySFi <https://github.com/gfngfn/SATySFi>`_
+* `kaonashi-tyc/zi2zi-JiT <https://github.com/kaonashi-tyc/zi2zi-JiT>`_
 * `latex3/latex3 <https://github.com/latex3/latex3>`_
 * `qinglee/maoxuan <https://github.com/qinglee/maoxuan>`_
 * `sainnhe/caj2pdf-qt <https://github.com/sainnhe/caj2pdf-qt>`_
@@ -192,6 +194,7 @@ DOMAIN: Typography
 * `subframe7536/maple-font <https://github.com/subframe7536/maple-font>`_
 * `subframe7536/obsidian-theme-maple <https://github.com/subframe7536/obsidian-theme-maple>`_
 * `tiqian-cjk/tiqian <https://github.com/tiqian-cjk/tiqian>`_
+* `wangwenho/HanziGen <https://github.com/wangwenho/HanziGen>`_
 
 DOMAIN: VPS / VDS
 ^^^^^^^^^^^^^^^^^
@@ -464,7 +467,6 @@ LANG: Swift
 * `naan/FocusOnAppear <https://github.com/naan/FocusOnAppear>`_
 * `nalexn/ViewInspector <https://github.com/nalexn/ViewInspector>`_
 * `nenadvulic/solid-like-a-rock <https://github.com/nenadvulic/solid-like-a-rock>`_
-* `nodes-app/swift-markdown-engine <https://github.com/nodes-app/swift-markdown-engine>`_
 * `oozoofrog/swiftlang-wiki <https://github.com/oozoofrog/swiftlang-wiki>`_
 * `orchetect/MenuBarExtraAccess <https://github.com/orchetect/MenuBarExtraAccess>`_
 * `ordo-one/FuzzyMatch <https://github.com/ordo-one/FuzzyMatch>`_
@@ -505,6 +507,7 @@ LANG: Swift
 * `vanvoorden/MemoProperty <https://github.com/vanvoorden/MemoProperty>`_
 * `vanvoorden/TaskProperty <https://github.com/vanvoorden/TaskProperty>`_
 * `vmanot/Swallow <https://github.com/vmanot/Swallow>`_
+* `werk-42/swift-markdown-engine <https://github.com/werk-42/swift-markdown-engine>`_
 * `yellowplushq/ScribbleLetterView <https://github.com/yellowplushq/ScribbleLetterView>`_
 
 LANG: TypeScript / JavaScript
@@ -614,7 +617,6 @@ PLAT: Android
 * `Rove24/XposedSmsCode <https://github.com/Rove24/XposedSmsCode>`_
 * `SchildiChat/schildichat-android-next <https://github.com/SchildiChat/schildichat-android-next>`_
 * `SlimeNull/OppoCustomSideButtonFunctions <https://github.com/SlimeNull/OppoCustomSideButtonFunctions>`_
-* `SukkaW/location-guard-ng <https://github.com/SukkaW/location-guard-ng>`_
 * `SuperTurtleDev/gbl_root_canoe <https://github.com/SuperTurtleDev/gbl_root_canoe>`_
 * `TWRP-Test/platform_manifest_twrp_aosp <https://github.com/TWRP-Test/platform_manifest_twrp_aosp>`_
 * `TheKingBucket001/txtoi <https://github.com/TheKingBucket001/txtoi>`_
@@ -653,7 +655,6 @@ PLAT: Android
 * `juanma0511/kknd-Root-Detector <https://github.com/juanma0511/kknd-Root-Detector>`_
 * `kiriashi/BioPay <https://github.com/kiriashi/BioPay>`_
 * `librepods-org/librepods <https://github.com/librepods-org/librepods>`_
-* `libxzr/FastbootEnhance <https://github.com/libxzr/FastbootEnhance>`_
 * `lihenggui/blocker <https://github.com/lihenggui/blocker>`_
 * `lingqiqi5211/CrashCatcher <https://github.com/lingqiqi5211/CrashCatcher>`_
 * `magisk317/MiPushFramework <https://github.com/magisk317/MiPushFramework>`_
@@ -778,6 +779,7 @@ PLAT: Windows
 * `imputnet/ublock-origin-crx <https://github.com/imputnet/ublock-origin-crx>`_
 * `keepassxreboot/keepassxc <https://github.com/keepassxreboot/keepassxc>`_
 * `komi-store/komi-store <https://github.com/komi-store/komi-store>`_
+* `libxzr/FastbootEnhance <https://github.com/libxzr/FastbootEnhance>`_
 * `lightpanda-io/browser <https://github.com/lightpanda-io/browser>`_
 * `localsend/localsend <https://github.com/localsend/localsend>`_
 * `lostindark/DriverStoreExplorer <https://github.com/lostindark/DriverStoreExplorer>`_

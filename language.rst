@@ -67,6 +67,7 @@ C++
 * `BYVoid/OpenCC <https://github.com/BYVoid/OpenCC>`_
 * `JingMatrix/NeoZygisk <https://github.com/JingMatrix/NeoZygisk>`_
 * `JingMatrix/TEESimulator <https://github.com/JingMatrix/TEESimulator>`_
+* `KOWX712/PlayIntegrityFix <https://github.com/KOWX712/PlayIntegrityFix>`_
 * `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
 * `NEURAX-FX/Widevine-deviceUniqueId <https://github.com/NEURAX-FX/Widevine-deviceUniqueId>`_
 * `Rouyashiki/ZNNext <https://github.com/Rouyashiki/ZNNext>`_
@@ -362,7 +363,9 @@ Others
 
 * `HammingDev/haiming-app-monetization <https://github.com/HammingDev/haiming-app-monetization>`_
 * `HuangZhuoRui/LocationSpoofer <https://github.com/HuangZhuoRui/LocationSpoofer>`_
+* `Hulenkius/sotyr <https://github.com/Hulenkius/sotyr>`_
 * `TWRP-Test/platform_manifest_twrp_aosp <https://github.com/TWRP-Test/platform_manifest_twrp_aosp>`_
+* `TrionesType/zhuque <https://github.com/TrionesType/zhuque>`_
 * `YD-233/kimi-break <https://github.com/YD-233/kimi-break>`_
 * `ZzzLc0405/photo-abstract-editorial <https://github.com/ZzzLc0405/photo-abstract-editorial>`_
 * `awesome-foss/awesome-sysadmin <https://github.com/awesome-foss/awesome-sysadmin>`_
@@ -415,6 +418,7 @@ Python
 * `gidgethub/gidgethub <https://github.com/gidgethub/gidgethub>`_
 * `jawah/niquests <https://github.com/jawah/niquests>`_
 * `justinwetch/HIGAgentSkills <https://github.com/justinwetch/HIGAgentSkills>`_
+* `kaonashi-tyc/zi2zi-JiT <https://github.com/kaonashi-tyc/zi2zi-JiT>`_
 * `karpetrosyan/hishel <https://github.com/karpetrosyan/hishel>`_
 * `madeye/subtitle_anywhere <https://github.com/madeye/subtitle_anywhere>`_
 * `marshmallow-code/marshmallow <https://github.com/marshmallow-code/marshmallow>`_
@@ -433,6 +437,7 @@ Python
 * `python-openxml/python-docx <https://github.com/python-openxml/python-docx>`_
 * `subframe7536/maple-font <https://github.com/subframe7536/maple-font>`_
 * `ungoogled-software/ungoogled-chromium-macos <https://github.com/ungoogled-software/ungoogled-chromium-macos>`_
+* `wangwenho/HanziGen <https://github.com/wangwenho/HanziGen>`_
 * `yanyongyu/githubkit <https://github.com/yanyongyu/githubkit>`_
 
 QML
@@ -689,7 +694,6 @@ Swift
 * `nickustinov/itsyhome-macos <https://github.com/nickustinov/itsyhome-macos>`_
 * `niklasr22/BrightIntosh <https://github.com/niklasr22/BrightIntosh>`_
 * `ninxsoft/Mist <https://github.com/ninxsoft/Mist>`_
-* `nodes-app/swift-markdown-engine <https://github.com/nodes-app/swift-markdown-engine>`_
 * `omlahore/RemoveMacAI <https://github.com/omlahore/RemoveMacAI>`_
 * `orchetect/MenuBarExtraAccess <https://github.com/orchetect/MenuBarExtraAccess>`_
 * `ordo-one/FuzzyMatch <https://github.com/ordo-one/FuzzyMatch>`_
@@ -738,6 +742,7 @@ Swift
 * `vanvoorden/MemoProperty <https://github.com/vanvoorden/MemoProperty>`_
 * `vanvoorden/TaskProperty <https://github.com/vanvoorden/TaskProperty>`_
 * `vmanot/Swallow <https://github.com/vmanot/Swallow>`_
+* `werk-42/swift-markdown-engine <https://github.com/werk-42/swift-markdown-engine>`_
 * `windingwind/zotero-spotlight-search <https://github.com/windingwind/zotero-spotlight-search>`_
 * `yellowplushq/ScribbleLetterView <https://github.com/yellowplushq/ScribbleLetterView>`_
 * `yichengchen/ATV-Bilibili-demo <https://github.com/yichengchen/ATV-Bilibili-demo>`_
@@ -760,7 +765,6 @@ TypeScript
 * `DavidHDev/canvas-ui <https://github.com/DavidHDev/canvas-ui>`_
 * `EveryInc/compound-engineering-plugin <https://github.com/EveryInc/compound-engineering-plugin>`_
 * `Ikaleio/dubias <https://github.com/Ikaleio/dubias>`_
-* `KOWX712/PlayIntegrityFix <https://github.com/KOWX712/PlayIntegrityFix>`_
 * `SukkaW/location-guard-ng <https://github.com/SukkaW/location-guard-ng>`_
 * `SukkaW/nolyfill <https://github.com/SukkaW/nolyfill>`_
 * `TimeleapLabs/sia <https://github.com/TimeleapLabs/sia>`_

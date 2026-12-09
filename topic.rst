@@ -156,6 +156,7 @@ Others
 * `joshpuckett/bloom <https://github.com/joshpuckett/bloom>`_
 * `jsoftware/jsource <https://github.com/jsoftware/jsource>`_
 * `juanma0511/kknd-Root-Detector <https://github.com/juanma0511/kknd-Root-Detector>`_
+* `kaonashi-tyc/zi2zi-JiT <https://github.com/kaonashi-tyc/zi2zi-JiT>`_
 * `kateinoigakukun/swift-tar <https://github.com/kateinoigakukun/swift-tar>`_
 * `kiriashi/BioPay <https://github.com/kiriashi/BioPay>`_
 * `klzgrad/naiveproxy <https://github.com/klzgrad/naiveproxy>`_
@@ -194,7 +195,6 @@ Others
 * `nfzerox/VirtualIntelMacOnAppleSilicon <https://github.com/nfzerox/VirtualIntelMacOnAppleSilicon>`_
 * `nikopueringer/CorridorKey <https://github.com/nikopueringer/CorridorKey>`_
 * `ninxsoft/Mist <https://github.com/ninxsoft/Mist>`_
-* `nodes-app/swift-markdown-engine <https://github.com/nodes-app/swift-markdown-engine>`_
 * `objective-see/BlockBlock <https://github.com/objective-see/BlockBlock>`_
 * `ohos-rs/oxc-ark <https://github.com/ohos-rs/oxc-ark>`_
 * `oozoofrog/swiftlang-wiki <https://github.com/oozoofrog/swiftlang-wiki>`_
@@ -238,6 +238,7 @@ Others
 * `vanvoorden/MemoProperty <https://github.com/vanvoorden/MemoProperty>`_
 * `vmanot/Swallow <https://github.com/vmanot/Swallow>`_
 * `voidzero-dev/vite-plus <https://github.com/voidzero-dev/vite-plus>`_
+* `werk-42/swift-markdown-engine <https://github.com/werk-42/swift-markdown-engine>`_
 * `whyorean/AuroraStore <https://github.com/whyorean/AuroraStore>`_
 * `windingwind/zotero-spotlight-search <https://github.com/windingwind/zotero-spotlight-search>`_
 * `wy51ai/floorplan-3d <https://github.com/wy51ai/floorplan-3d>`_
@@ -1732,6 +1733,11 @@ chinese-dialects
 
 * `HakkaCL/Sinitic-Lexicon-Skills <https://github.com/HakkaCL/Sinitic-Lexicon-Skills>`_
 
+chinese-font
+^^^^^^^^^^^^
+
+* `wangwenho/HanziGen <https://github.com/wangwenho/HanziGen>`_
+
 chinese-simplified
 ^^^^^^^^^^^^^^^^^^
 
@@ -1826,13 +1832,16 @@ cjk
 ^^^
 
 * `CTeX-org/ctex-kit <https://github.com/CTeX-org/ctex-kit>`_
+* `Hulenkius/sotyr <https://github.com/Hulenkius/sotyr>`_
 * `TakWolf/ark-pixel-font <https://github.com/TakWolf/ark-pixel-font>`_
+* `TrionesType/zhuque <https://github.com/TrionesType/zhuque>`_
 * `tiqian-cjk/tiqian <https://github.com/tiqian-cjk/tiqian>`_
 
 cjk-font
 ^^^^^^^^
 
 * `TakWolf/ark-pixel-font <https://github.com/TakWolf/ark-pixel-font>`_
+* `TrionesType/zhuque <https://github.com/TrionesType/zhuque>`_
 
 cjk-fonts
 ^^^^^^^^^
@@ -2815,6 +2824,7 @@ deep-learning
 ^^^^^^^^^^^^^
 
 * `lance-format/lance <https://github.com/lance-format/lance>`_
+* `wangwenho/HanziGen <https://github.com/wangwenho/HanziGen>`_
 
 deepseek-harness
 ^^^^^^^^^^^^^^^^
@@ -3731,9 +3741,16 @@ fma
 font
 ^^^^
 
+* `Hulenkius/sotyr <https://github.com/Hulenkius/sotyr>`_
 * `JetBrains/JetBrainsMono <https://github.com/JetBrains/JetBrainsMono>`_
 * `TakWolf/ark-pixel-font <https://github.com/TakWolf/ark-pixel-font>`_
+* `TrionesType/zhuque <https://github.com/TrionesType/zhuque>`_
 * `subframe7536/maple-font <https://github.com/subframe7536/maple-font>`_
+
+font-generation
+^^^^^^^^^^^^^^^
+
+* `wangwenho/HanziGen <https://github.com/wangwenho/HanziGen>`_
 
 fonts
 ^^^^^
@@ -5402,6 +5419,11 @@ laravel
 ^^^^^^^
 
 * `shadcn-ui/ui <https://github.com/shadcn-ui/ui>`_
+
+latent-diffusion-model
+^^^^^^^^^^^^^^^^^^^^^^
+
+* `wangwenho/HanziGen <https://github.com/wangwenho/HanziGen>`_
 
 latex
 ^^^^^
@@ -7954,6 +7976,11 @@ python36
 ^^^^^^^^
 
 * `profusion/sgqlc <https://github.com/profusion/sgqlc>`_
+
+pytorch
+^^^^^^^
+
+* `wangwenho/HanziGen <https://github.com/wangwenho/HanziGen>`_
 
 qemu
 ^^^^
