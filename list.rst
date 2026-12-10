@@ -248,9 +248,9 @@ KNOWHOW: Agent
 * `MobAI-App/simslim <https://github.com/MobAI-App/simslim>`_
 * `Neywa-Labs/mlx-vlm <https://github.com/Neywa-Labs/mlx-vlm>`_
 * `OpenBMB/MiniCPM <https://github.com/OpenBMB/MiniCPM>`_
+* `QwenLM/Qwen-SVG <https://github.com/QwenLM/Qwen-SVG>`_
 * `YD-233/kimi-break <https://github.com/YD-233/kimi-break>`_
 * `ZzzLc0405/photo-abstract-editorial <https://github.com/ZzzLc0405/photo-abstract-editorial>`_
-* `baidu/Unlimited-OCR <https://github.com/baidu/Unlimited-OCR>`_
 * `deepseek-ai/chat-demo <https://github.com/deepseek-ai/chat-demo>`_
 * `deepseek-ai/deepseek-harness <https://github.com/deepseek-ai/deepseek-harness>`_
 * `drumih/turbo-fieldfare <https://github.com/drumih/turbo-fieldfare>`_
@@ -668,6 +668,7 @@ PLAT: Android
 * `ssut/payload-dumper-go <https://github.com/ssut/payload-dumper-go>`_
 * `thedjchi/Shizuku <https://github.com/thedjchi/Shizuku>`_
 * `thunderbird/thunderbird-android <https://github.com/thunderbird/thunderbird-android>`_
+* `tiann/iDroid <https://github.com/tiann/iDroid>`_
 * `uazo/cromite <https://github.com/uazo/cromite>`_
 * `whyorean/AuroraStore <https://github.com/whyorean/AuroraStore>`_
 * `wxxsfxyzm/InstallerX-Revived <https://github.com/wxxsfxyzm/InstallerX-Revived>`_
@@ -763,6 +764,7 @@ PLAT: Windows
 * `Diolinux/PhotoGIMP <https://github.com/Diolinux/PhotoGIMP>`_
 * `HandBrake/HandBrake <https://github.com/HandBrake/HandBrake>`_
 * `JetBrains/intellij-community <https://github.com/JetBrains/intellij-community>`_
+* `Koimsurai/Arke <https://github.com/Koimsurai/Arke>`_
 * `LadybirdBrowser/ladybird <https://github.com/LadybirdBrowser/ladybird>`_
 * `Losses/rune <https://github.com/Losses/rune>`_
 * `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_

@@ -73,6 +73,7 @@ Others
 * `OpenSwiftUIProject/OpenSwiftUI <https://github.com/OpenSwiftUIProject/OpenSwiftUI>`_
 * `PKUFlyingPig/cs-self-learning <https://github.com/PKUFlyingPig/cs-self-learning>`_
 * `Paidax01/math-curve-loaders <https://github.com/Paidax01/math-curve-loaders>`_
+* `QwenLM/Qwen-SVG <https://github.com/QwenLM/Qwen-SVG>`_
 * `RTLPlayground/firmware <https://github.com/RTLPlayground/firmware>`_
 * `SagerNet/sing-box <https://github.com/SagerNet/sing-box>`_
 * `SchildiChat/schildichat-android-next <https://github.com/SchildiChat/schildichat-android-next>`_
@@ -109,7 +110,6 @@ Others
 * `aviraxp/ZN-AuditPatch <https://github.com/aviraxp/ZN-AuditPatch>`_
 * `aviraxp/ZN-hostsredirect <https://github.com/aviraxp/ZN-hostsredirect>`_
 * `ax-design/ax-design.github.io <https://github.com/ax-design/ax-design.github.io>`_
-* `baidu/Unlimited-OCR <https://github.com/baidu/Unlimited-OCR>`_
 * `biggerstar/wedecode <https://github.com/biggerstar/wedecode>`_
 * `bytedance/DanceUI <https://github.com/bytedance/DanceUI>`_
 * `cashwu/iphoneLocationMove <https://github.com/cashwu/iphoneLocationMove>`_
@@ -616,6 +616,7 @@ android
 * `ssut/payload-dumper-go <https://github.com/ssut/payload-dumper-go>`_
 * `terrakok/kmp-awesome <https://github.com/terrakok/kmp-awesome>`_
 * `thunderbird/thunderbird-android <https://github.com/thunderbird/thunderbird-android>`_
+* `tiann/iDroid <https://github.com/tiann/iDroid>`_
 * `wxxsfxyzm/InstallerX-Revived <https://github.com/wxxsfxyzm/InstallerX-Revived>`_
 * `you-apps/ClockYou <https://github.com/you-apps/ClockYou>`_
 * `zhanghai/MaterialFiles <https://github.com/zhanghai/MaterialFiles>`_
@@ -3617,6 +3618,11 @@ figma
 * `lucide-icons/lucide <https://github.com/lucide-icons/lucide>`_
 * `robb/Redline <https://github.com/robb/Redline>`_
 
+file-explorer
+^^^^^^^^^^^^^
+
+* `Koimsurai/Arke <https://github.com/Koimsurai/Arke>`_
+
 file-hider
 ^^^^^^^^^^
 
@@ -3625,6 +3631,7 @@ file-hider
 file-manager
 ^^^^^^^^^^^^
 
+* `Koimsurai/Arke <https://github.com/Koimsurai/Arke>`_
 * `devld/go-drive <https://github.com/devld/go-drive>`_
 * `lgse/strata <https://github.com/lgse/strata>`_
 * `zhanghai/MaterialFiles <https://github.com/zhanghai/MaterialFiles>`_
@@ -4197,6 +4204,7 @@ gpu-monitor
 gpui
 ^^^^
 
+* `Koimsurai/Arke <https://github.com/Koimsurai/Arke>`_
 * `Ray-lea/Argus <https://github.com/Ray-lea/Argus>`_
 * `zed-industries/zed <https://github.com/zed-industries/zed>`_
 
@@ -4846,6 +4854,7 @@ ios
 * `sindresorhus/Defaults <https://github.com/sindresorhus/Defaults>`_
 * `square/workflow-swift <https://github.com/square/workflow-swift>`_
 * `terrakok/kmp-awesome <https://github.com/terrakok/kmp-awesome>`_
+* `tiann/iDroid <https://github.com/tiann/iDroid>`_
 * `tuist/XcodeProj <https://github.com/tuist/XcodeProj>`_
 * `utmapp/UTM <https://github.com/utmapp/UTM>`_
 
@@ -8420,6 +8429,7 @@ rust
 * `CLoaKY233/siltop <https://github.com/CLoaKY233/siltop>`_
 * `DioxusLabs/taffy <https://github.com/DioxusLabs/taffy>`_
 * `HenryXiaoYang/realtime-tex <https://github.com/HenryXiaoYang/realtime-tex>`_
+* `Koimsurai/Arke <https://github.com/Koimsurai/Arke>`_
 * `Ray-lea/Argus <https://github.com/Ray-lea/Argus>`_
 * `TableProApp/TablePro <https://github.com/TableProApp/TablePro>`_
 * `TeddyHuang-00/sshping <https://github.com/TeddyHuang-00/sshping>`_
@@ -10612,6 +10622,7 @@ virtual-machine
 
 * `insidegui/VirtualBuddy <https://github.com/insidegui/VirtualBuddy>`_
 * `smol-machines/smolvm <https://github.com/smol-machines/smolvm>`_
+* `tiann/iDroid <https://github.com/tiann/iDroid>`_
 
 virtual-machines
 ^^^^^^^^^^^^^^^^
@@ -11010,6 +11021,7 @@ windows
 
 * `87owo/PYAS <https://github.com/87owo/PYAS>`_
 * `BCUninstaller/Bulk-Crap-Uninstaller <https://github.com/BCUninstaller/Bulk-Crap-Uninstaller>`_
+* `Koimsurai/Arke <https://github.com/Koimsurai/Arke>`_
 * `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
 * `PerryTS/perry <https://github.com/PerryTS/perry>`_
 * `Ray-lea/Argus <https://github.com/Ray-lea/Argus>`_
@@ -11030,6 +11042,7 @@ windows-10
 windows-11
 ^^^^^^^^^^
 
+* `Koimsurai/Arke <https://github.com/Koimsurai/Arke>`_
 * `Ray-lea/Argus <https://github.com/Ray-lea/Argus>`_
 * `massgravel/Microsoft-Activation-Scripts <https://github.com/massgravel/Microsoft-Activation-Scripts>`_
 

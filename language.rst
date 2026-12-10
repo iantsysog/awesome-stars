@@ -86,6 +86,7 @@ C++
 * `mxhm11cr/WSM <https://github.com/mxhm11cr/WSM>`_
 * `sainnhe/caj2pdf-qt <https://github.com/sainnhe/caj2pdf-qt>`_
 * `sheredom/utest.h <https://github.com/sheredom/utest.h>`_
+* `tiann/iDroid <https://github.com/tiann/iDroid>`_
 * `uazo/cromite <https://github.com/uazo/cromite>`_
 * `wolfpld/tracy <https://github.com/wolfpld/tracy>`_
 
@@ -188,7 +189,6 @@ Java
 * `ByteJuno/fcmfix-coloros <https://github.com/ByteJuno/fcmfix-coloros>`_
 * `Droid-VM/DroidVM <https://github.com/Droid-VM/DroidVM>`_
 * `Fadouse/neko-obfuscator <https://github.com/Fadouse/neko-obfuscator>`_
-* `JetBrains/intellij-community <https://github.com/JetBrains/intellij-community>`_
 * `LSPosed/DirtySepolicy <https://github.com/LSPosed/DirtySepolicy>`_
 * `LSPosed/DisableFlagSecure <https://github.com/LSPosed/DisableFlagSecure>`_
 * `Leviidev/Husk <https://github.com/Leviidev/Husk>`_
@@ -247,6 +247,7 @@ Kotlin
 * `Droid-ify/client <https://github.com/Droid-ify/client>`_
 * `GrapheneOS/PdfViewer <https://github.com/GrapheneOS/PdfViewer>`_
 * `IacobIonut01/ReFra <https://github.com/IacobIonut01/ReFra>`_
+* `JetBrains/intellij-community <https://github.com/JetBrains/intellij-community>`_
 * `JingMatrix/ChromeXt <https://github.com/JingMatrix/ChromeXt>`_
 * `JingMatrix/Vector <https://github.com/JingMatrix/Vector>`_
 * `KitsunePie/AppErrorsTracking <https://github.com/KitsunePie/AppErrorsTracking>`_
@@ -364,6 +365,7 @@ Others
 * `HammingDev/haiming-app-monetization <https://github.com/HammingDev/haiming-app-monetization>`_
 * `HuangZhuoRui/LocationSpoofer <https://github.com/HuangZhuoRui/LocationSpoofer>`_
 * `Hulenkius/sotyr <https://github.com/Hulenkius/sotyr>`_
+* `QwenLM/Qwen-SVG <https://github.com/QwenLM/Qwen-SVG>`_
 * `TWRP-Test/platform_manifest_twrp_aosp <https://github.com/TWRP-Test/platform_manifest_twrp_aosp>`_
 * `TrionesType/zhuque <https://github.com/TrionesType/zhuque>`_
 * `YD-233/kimi-break <https://github.com/YD-233/kimi-break>`_
@@ -411,7 +413,6 @@ Python
 * `TakWolf/ark-pixel-font <https://github.com/TakWolf/ark-pixel-font>`_
 * `WeblateOrg/weblate <https://github.com/WeblateOrg/weblate>`_
 * `astral-sh/ty <https://github.com/astral-sh/ty>`_
-* `baidu/Unlimited-OCR <https://github.com/baidu/Unlimited-OCR>`_
 * `chenshuo/typeset <https://github.com/chenshuo/typeset>`_
 * `dortania/OpenCore-Legacy-Patcher <https://github.com/dortania/OpenCore-Legacy-Patcher>`_
 * `dwolfhub/zxcvbn-python <https://github.com/dwolfhub/zxcvbn-python>`_
@@ -468,6 +469,7 @@ Rust
 * `ITxiao6666/CustomMyKeymint <https://github.com/ITxiao6666/CustomMyKeymint>`_
 * `JohnnyMorganz/StyLua <https://github.com/JohnnyMorganz/StyLua>`_
 * `Kampfkarren/selene <https://github.com/Kampfkarren/selene>`_
+* `Koimsurai/Arke <https://github.com/Koimsurai/Arke>`_
 * `LadybirdBrowser/ladybird <https://github.com/LadybirdBrowser/ladybird>`_
 * `LalitMaganti/buildprof <https://github.com/LalitMaganti/buildprof>`_
 * `Libera-Chat/sable <https://github.com/Libera-Chat/sable>`_
