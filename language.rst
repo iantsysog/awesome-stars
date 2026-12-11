@@ -157,6 +157,7 @@ Go
 * `shoenig/test <https://github.com/shoenig/test>`_
 * `ssut/payload-dumper-go <https://github.com/ssut/payload-dumper-go>`_
 * `syncthing/syncthing <https://github.com/syncthing/syncthing>`_
+* `usememos/memos <https://github.com/usememos/memos>`_
 * `woodpecker-ci/woodpecker <https://github.com/woodpecker-ci/woodpecker>`_
 
 HTML
@@ -307,6 +308,11 @@ Kotlin
 * `you-apps/ClockYou <https://github.com/you-apps/ClockYou>`_
 * `zhanghai/MaterialFiles <https://github.com/zhanghai/MaterialFiles>`_
 
+Lean
+^^^^
+
+* `lean-cn-law/lean-cn-law <https://github.com/lean-cn-law/lean-cn-law>`_
+
 Lua
 ^^^
 
@@ -372,6 +378,7 @@ Others
 * `ZzzLc0405/photo-abstract-editorial <https://github.com/ZzzLc0405/photo-abstract-editorial>`_
 * `awesome-foss/awesome-sysadmin <https://github.com/awesome-foss/awesome-sysadmin>`_
 * `awesome-selfhosted/awesome-selfhosted <https://github.com/awesome-selfhosted/awesome-selfhosted>`_
+* `denoland/celld <https://github.com/denoland/celld>`_
 * `gistya/swift-concurrency-reference <https://github.com/gistya/swift-concurrency-reference>`_
 * `imputnet/ublock-origin-crx <https://github.com/imputnet/ublock-origin-crx>`_
 * `kstenerud/bonjson <https://github.com/kstenerud/bonjson>`_
@@ -489,7 +496,6 @@ Rust
 * `cardisoft/cardinal <https://github.com/cardisoft/cardinal>`_
 * `daeuniverse/honk <https://github.com/daeuniverse/honk>`_
 * `dani-garcia/vaultwarden <https://github.com/dani-garcia/vaultwarden>`_
-* `denoland/celld <https://github.com/denoland/celld>`_
 * `denoland/deno <https://github.com/denoland/deno>`_
 * `dsully/macos-defaults <https://github.com/dsully/macos-defaults>`_
 * `eltavine/Duck-ToolBox <https://github.com/eltavine/Duck-ToolBox>`_
@@ -818,7 +824,6 @@ TypeScript
 * `toss/es-toolkit <https://github.com/toss/es-toolkit>`_
 * `umami-software/umami <https://github.com/umami-software/umami>`_
 * `unocss/unocss <https://github.com/unocss/unocss>`_
-* `usememos/memos <https://github.com/usememos/memos>`_
 * `useplunk/plunk <https://github.com/useplunk/plunk>`_
 * `voidzero-dev/vite-plus <https://github.com/voidzero-dev/vite-plus>`_
 * `withastro/astro <https://github.com/withastro/astro>`_

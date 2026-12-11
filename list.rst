@@ -262,6 +262,7 @@ KNOWHOW: Agent
 * `laosb/agentc <https://github.com/laosb/agentc>`_
 * `lcandy2/sim-agentation <https://github.com/lcandy2/sim-agentation>`_
 * `ldomaradzki/xcsift <https://github.com/ldomaradzki/xcsift>`_
+* `lean-cn-law/lean-cn-law <https://github.com/lean-cn-law/lean-cn-law>`_
 * `lycorp-jp/sim-use <https://github.com/lycorp-jp/sim-use>`_
 * `mexicat/pdoom-video <https://github.com/mexicat/pdoom-video>`_
 * `mfskys/M3E-Skills <https://github.com/mfskys/M3E-Skills>`_
