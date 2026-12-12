@@ -587,8 +587,8 @@ android
 * `NEORUAA/Glasmio <https://github.com/NEORUAA/Glasmio>`_
 * `PerryTS/perry <https://github.com/PerryTS/perry>`_
 * `Riteshp2001/mpvRx <https://github.com/Riteshp2001/mpvRx>`_
-* `Rouyashiki/ZNNext <https://github.com/Rouyashiki/ZNNext>`_
 * `Rove24/XposedSmsCode <https://github.com/Rove24/XposedSmsCode>`_
+* `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
 * `Vstory/AppErrorNotify <https://github.com/Vstory/AppErrorNotify>`_
 * `XiaoTong6666/Sui <https://github.com/XiaoTong6666/Sui>`_
 * `aistra0528/Hail <https://github.com/aistra0528/Hail>`_
@@ -689,7 +689,7 @@ android-root
 ^^^^^^^^^^^^
 
 * `Baka-SU/BakaSU <https://github.com/Baka-SU/BakaSU>`_
-* `Rouyashiki/ZNNext <https://github.com/Rouyashiki/ZNNext>`_
+* `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
 * `awesome-android-root/awesome-android-root <https://github.com/awesome-android-root/awesome-android-root>`_
 
 android-tweaks
@@ -782,14 +782,14 @@ apache-arrow
 apatch
 ^^^^^^
 
-* `Rouyashiki/ZNNext <https://github.com/Rouyashiki/ZNNext>`_
+* `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
 * `awesome-android-root/awesome-android-root <https://github.com/awesome-android-root/awesome-android-root>`_
 * `bindhosts/bindhosts <https://github.com/bindhosts/bindhosts>`_
 
 apatch-module
 ^^^^^^^^^^^^^
 
-* `Rouyashiki/ZNNext <https://github.com/Rouyashiki/ZNNext>`_
+* `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
 
 api
 ^^^
@@ -5238,8 +5238,8 @@ kernelsu
 
 * `Baka-SU/BakaSU <https://github.com/Baka-SU/BakaSU>`_
 * `Dr-TSNG/ZygiskNext <https://github.com/Dr-TSNG/ZygiskNext>`_
-* `Rouyashiki/ZNNext <https://github.com/Rouyashiki/ZNNext>`_
 * `Tools-cx-app/meta-magic_mount-rs <https://github.com/Tools-cx-app/meta-magic_mount-rs>`_
+* `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
 * `awesome-android-root/awesome-android-root <https://github.com/awesome-android-root/awesome-android-root>`_
 * `bindhosts/bindhosts <https://github.com/bindhosts/bindhosts>`_
 
@@ -5247,8 +5247,8 @@ kernelsu-module
 ^^^^^^^^^^^^^^^
 
 * `Dr-TSNG/altdb <https://github.com/Dr-TSNG/altdb>`_
-* `Rouyashiki/ZNNext <https://github.com/Rouyashiki/ZNNext>`_
 * `Tools-cx-app/meta-magic_mount-rs <https://github.com/Tools-cx-app/meta-magic_mount-rs>`_
+* `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
 * `awesome-android-root/awesome-android-root <https://github.com/awesome-android-root/awesome-android-root>`_
 
 kernelsu-next
@@ -6069,7 +6069,7 @@ magisk
 
 * `DP-Hridayan/aShellYou <https://github.com/DP-Hridayan/aShellYou>`_
 * `Dr-TSNG/ZygiskNext <https://github.com/Dr-TSNG/ZygiskNext>`_
-* `Rouyashiki/ZNNext <https://github.com/Rouyashiki/ZNNext>`_
+* `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
 * `awesome-android-root/awesome-android-root <https://github.com/awesome-android-root/awesome-android-root>`_
 * `bindhosts/bindhosts <https://github.com/bindhosts/bindhosts>`_
 
@@ -6087,7 +6087,7 @@ magisk-module
 ^^^^^^^^^^^^^
 
 * `JingMatrix/NeoZygisk <https://github.com/JingMatrix/NeoZygisk>`_
-* `Rouyashiki/ZNNext <https://github.com/Rouyashiki/ZNNext>`_
+* `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
 * `awesome-android-root/awesome-android-root <https://github.com/awesome-android-root/awesome-android-root>`_
 
 mail
@@ -8363,8 +8363,8 @@ root
 * `Baka-SU/BakaSU <https://github.com/Baka-SU/BakaSU>`_
 * `Bartixxx32/OnePlus-antirollchecker <https://github.com/Bartixxx32/OnePlus-antirollchecker>`_
 * `DP-Hridayan/aShellYou <https://github.com/DP-Hridayan/aShellYou>`_
-* `Rouyashiki/ZNNext <https://github.com/Rouyashiki/ZNNext>`_
 * `Tools-cx-app/meta-magic_mount-rs <https://github.com/Tools-cx-app/meta-magic_mount-rs>`_
+* `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
 * `XiaoTong6666/Sui <https://github.com/XiaoTong6666/Sui>`_
 * `aistra0528/Hail <https://github.com/aistra0528/Hail>`_
 * `awesome-android-root/awesome-android-root <https://github.com/awesome-android-root/awesome-android-root>`_

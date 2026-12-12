@@ -70,7 +70,6 @@ C++
 * `KOWX712/PlayIntegrityFix <https://github.com/KOWX712/PlayIntegrityFix>`_
 * `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
 * `NEURAX-FX/Widevine-deviceUniqueId <https://github.com/NEURAX-FX/Widevine-deviceUniqueId>`_
-* `Rouyashiki/ZNNext <https://github.com/Rouyashiki/ZNNext>`_
 * `SethRobinson/Patchy <https://github.com/SethRobinson/Patchy>`_
 * `TelegramMessenger/twidget <https://github.com/TelegramMessenger/twidget>`_
 * `XiaoTong6666/FuseHide <https://github.com/XiaoTong6666/FuseHide>`_
@@ -204,7 +203,6 @@ Java
 * `apple/pkl <https://github.com/apple/pkl>`_
 * `bazelbuild/bazel <https://github.com/bazelbuild/bazel>`_
 * `cryptomator/cryptomator <https://github.com/cryptomator/cryptomator>`_
-* `deltazefiro/Amarok-Hider <https://github.com/deltazefiro/Amarok-Hider>`_
 * `diffplug/spotless <https://github.com/diffplug/spotless>`_
 * `eclipse-openvsx/openvsx <https://github.com/eclipse-openvsx/openvsx>`_
 * `emanuele-f/PCAPdroid <https://github.com/emanuele-f/PCAPdroid>`_
@@ -280,6 +278,7 @@ Kotlin
 * `d4rken-org/capod <https://github.com/d4rken-org/capod>`_
 * `d4rken-org/sdmaid-se <https://github.com/d4rken-org/sdmaid-se>`_
 * `daxiaamu/Guise_Reborn <https://github.com/daxiaamu/Guise_Reborn>`_
+* `deltazefiro/Amarok-Hider <https://github.com/deltazefiro/Amarok-Hider>`_
 * `eltavine/Duck-Detector-Refactoring <https://github.com/eltavine/Duck-Detector-Refactoring>`_
 * `fcitx5-android/fcitx5-android <https://github.com/fcitx5-android/fcitx5-android>`_
 * `fork-maintainers/iceraven-browser <https://github.com/fork-maintainers/iceraven-browser>`_
@@ -486,6 +485,7 @@ Rust
 * `Ray-lea/Argus <https://github.com/Ray-lea/Argus>`_
 * `TeddyHuang-00/sshping <https://github.com/TeddyHuang-00/sshping>`_
 * `Tools-cx-app/meta-magic_mount-rs <https://github.com/Tools-cx-app/meta-magic_mount-rs>`_
+* `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
 * `amll-dev/amll-ttml-db <https://github.com/amll-dev/amll-ttml-db>`_
 * `anomalyco/rift <https://github.com/anomalyco/rift>`_
 * `arxanas/git-branchless <https://github.com/arxanas/git-branchless>`_
