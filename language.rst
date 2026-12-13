@@ -19,6 +19,7 @@ C
 * `Bibapcs/BibaYanji <https://github.com/Bibapcs/BibaYanji>`_
 * `Cisco-Talos/clamav <https://github.com/Cisco-Talos/clamav>`_
 * `Dr-TSNG/ZygiskNext <https://github.com/Dr-TSNG/ZygiskNext>`_
+* `Evian-Zhang/learn-assembly-on-Apple-Silicon-Mac <https://github.com/Evian-Zhang/learn-assembly-on-Apple-Silicon-Mac>`_
 * `HandBrake/HandBrake <https://github.com/HandBrake/HandBrake>`_
 * `LuaJIT/LuaJIT <https://github.com/LuaJIT/LuaJIT>`_
 * `NLnetLabs/unbound <https://github.com/NLnetLabs/unbound>`_
@@ -31,6 +32,7 @@ C
 * `clerkma/ptex-ng <https://github.com/clerkma/ptex-ng>`_
 * `edgcpp/compiler <https://github.com/edgcpp/compiler>`_
 * `emexlab/Nyxian <https://github.com/emexlab/Nyxian>`_
+* `ibireme/yyjson <https://github.com/ibireme/yyjson>`_
 * `inikep/lzbench <https://github.com/inikep/lzbench>`_
 * `jsoftware/jsource <https://github.com/jsoftware/jsource>`_
 * `libffi/libffi <https://github.com/libffi/libffi>`_
@@ -220,7 +222,6 @@ JavaScript
 * `Paidax01/math-curve-loaders <https://github.com/Paidax01/math-curve-loaders>`_
 * `PrismarineJS/mineflayer <https://github.com/PrismarineJS/mineflayer>`_
 * `SukkaW/dnscontrol-gitops-template <https://github.com/SukkaW/dnscontrol-gitops-template>`_
-* `SwiftOldDriver/iOS-Weekly <https://github.com/SwiftOldDriver/iOS-Weekly>`_
 * `bindhosts/bindhosts <https://github.com/bindhosts/bindhosts>`_
 * `cinnyapp/cinny-desktop <https://github.com/cinnyapp/cinny-desktop>`_
 * `eamonxg/luci-theme-aurora <https://github.com/eamonxg/luci-theme-aurora>`_
@@ -341,6 +342,7 @@ Nushell
 OCaml
 ^^^^^
 
+* `LdBeth/GML <https://github.com/LdBeth/GML>`_
 * `gfngfn/SATySFi <https://github.com/gfngfn/SATySFi>`_
 * `ocaml/opam <https://github.com/ocaml/opam>`_
 
@@ -471,7 +473,6 @@ Rust
 * `Dr-TSNG/altdb <https://github.com/Dr-TSNG/altdb>`_
 * `Dr-TSNG/fancyboot <https://github.com/Dr-TSNG/fancyboot>`_
 * `EpicGames/lore <https://github.com/EpicGames/lore>`_
-* `HenryXiaoYang/realtime-tex <https://github.com/HenryXiaoYang/realtime-tex>`_
 * `ITxiao6666/CustomMyKeymint <https://github.com/ITxiao6666/CustomMyKeymint>`_
 * `JohnnyMorganz/StyLua <https://github.com/JohnnyMorganz/StyLua>`_
 * `Kampfkarren/selene <https://github.com/Kampfkarren/selene>`_
@@ -508,6 +509,7 @@ Rust
 * `jj-vcs/jj <https://github.com/jj-vcs/jj>`_
 * `killercup/cargo-edit <https://github.com/killercup/cargo-edit>`_
 * `kingsword09/gvc <https://github.com/kingsword09/gvc>`_
+* `kunobi-ninja/kache <https://github.com/kunobi-ninja/kache>`_
 * `lance-format/lance <https://github.com/lance-format/lance>`_
 * `lgse/strata <https://github.com/lgse/strata>`_
 * `lingqiqi5211/CrashCatcher <https://github.com/lingqiqi5211/CrashCatcher>`_
@@ -553,7 +555,6 @@ Shell
 ^^^^^
 
 * `CHIZI-0618/ColorOS-Google-Firewall-Fixer <https://github.com/CHIZI-0618/ColorOS-Google-Firewall-Fixer>`_
-* `JetBrains/JetBrainsMono <https://github.com/JetBrains/JetBrainsMono>`_
 * `anyproto/any-sync-dockercompose <https://github.com/anyproto/any-sync-dockercompose>`_
 * `artginzburg/sudo-touchid <https://github.com/artginzburg/sudo-touchid>`_
 * `bohanwood/debi <https://github.com/bohanwood/debi>`_
@@ -759,7 +760,6 @@ Swift
 TeX
 ^^^
 
-* `CTeX-org/ctex-kit <https://github.com/CTeX-org/ctex-kit>`_
 * `chianjin/zhvt-classic <https://github.com/chianjin/zhvt-classic>`_
 * `cmhughes/latexindent.pl <https://github.com/cmhughes/latexindent.pl>`_
 * `latex3/latex3 <https://github.com/latex3/latex3>`_

@@ -43,6 +43,7 @@ APP: Miscellaneous
 * `jdx/mise <https://github.com/jdx/mise>`_
 * `jj-vcs/jj <https://github.com/jj-vcs/jj>`_
 * `kksimp/Mac.apk <https://github.com/kksimp/Mac.apk>`_
+* `kunobi-ninja/kache <https://github.com/kunobi-ninja/kache>`_
 * `lightpanda-io/browser <https://github.com/lightpanda-io/browser>`_
 * `localsend/localsend <https://github.com/localsend/localsend>`_
 * `lwtw123456/one_byte_patchN <https://github.com/lwtw123456/one_byte_patchN>`_
@@ -173,10 +174,8 @@ DOMAIN: Typography
 ^^^^^^^^^^^^^^^^^^
 
 * `BYVoid/OpenCC <https://github.com/BYVoid/OpenCC>`_
-* `CTeX-org/ctex-kit <https://github.com/CTeX-org/ctex-kit>`_
-* `HenryXiaoYang/realtime-tex <https://github.com/HenryXiaoYang/realtime-tex>`_
 * `Hulenkius/sotyr <https://github.com/Hulenkius/sotyr>`_
-* `JetBrains/JetBrainsMono <https://github.com/JetBrains/JetBrainsMono>`_
+* `LdBeth/GML <https://github.com/LdBeth/GML>`_
 * `TakWolf/ark-pixel-font <https://github.com/TakWolf/ark-pixel-font>`_
 * `chenshuo/typeset <https://github.com/chenshuo/typeset>`_
 * `chianjin/zhvt-classic <https://github.com/chianjin/zhvt-classic>`_
@@ -278,8 +277,10 @@ KNOWHOW: Agent
 KNOWHOW: Guidance
 ^^^^^^^^^^^^^^^^^
 
+* `Evian-Zhang/learn-assembly-on-Apple-Silicon-Mac <https://github.com/Evian-Zhang/learn-assembly-on-Apple-Silicon-Mac>`_
 * `PKUFlyingPig/cs-self-learning <https://github.com/PKUFlyingPig/cs-self-learning>`_
-* `SwiftOldDriver/iOS-Weekly <https://github.com/SwiftOldDriver/iOS-Weekly>`_
+* `changkun/modern-cpp-tutorial <https://github.com/changkun/modern-cpp-tutorial>`_
+* `isocpp/CppCoreGuidelines <https://github.com/isocpp/CppCoreGuidelines>`_
 * `lexifina/global-law <https://github.com/lexifina/global-law>`_
 * `malikpiara/logicola <https://github.com/malikpiara/logicola>`_
 * `zgwl/chinese-buy-us-stock-guide <https://github.com/zgwl/chinese-buy-us-stock-guide>`_
@@ -294,6 +295,7 @@ LANG: C / C++ / C#
 * `dotnet/roslynator <https://github.com/dotnet/roslynator>`_
 * `edgcpp/compiler <https://github.com/edgcpp/compiler>`_
 * `greg7mdp/gtl <https://github.com/greg7mdp/gtl>`_
+* `ibireme/yyjson <https://github.com/ibireme/yyjson>`_
 * `isocpp/CppCoreGuidelines <https://github.com/isocpp/CppCoreGuidelines>`_
 * `kstenerud/bonjson <https://github.com/kstenerud/bonjson>`_
 * `lance-format/lance <https://github.com/lance-format/lance>`_
@@ -728,6 +730,7 @@ PLAT: Linux
 * `imputnet/ublock-origin-crx <https://github.com/imputnet/ublock-origin-crx>`_
 * `keepassxreboot/keepassxc <https://github.com/keepassxreboot/keepassxc>`_
 * `komi-store/komi-store <https://github.com/komi-store/komi-store>`_
+* `kunobi-ninja/kache <https://github.com/kunobi-ninja/kache>`_
 * `lgse/strata <https://github.com/lgse/strata>`_
 * `lightpanda-io/browser <https://github.com/lightpanda-io/browser>`_
 * `localsend/localsend <https://github.com/localsend/localsend>`_
@@ -782,6 +785,7 @@ PLAT: Windows
 * `imputnet/ublock-origin-crx <https://github.com/imputnet/ublock-origin-crx>`_
 * `keepassxreboot/keepassxc <https://github.com/keepassxreboot/keepassxc>`_
 * `komi-store/komi-store <https://github.com/komi-store/komi-store>`_
+* `kunobi-ninja/kache <https://github.com/kunobi-ninja/kache>`_
 * `libxzr/FastbootEnhance <https://github.com/libxzr/FastbootEnhance>`_
 * `lightpanda-io/browser <https://github.com/lightpanda-io/browser>`_
 * `localsend/localsend <https://github.com/localsend/localsend>`_
@@ -897,6 +901,7 @@ PLAT: macOS
 * `keytyapp/Keyty <https://github.com/keytyapp/Keyty>`_
 * `kksimp/Mac.apk <https://github.com/kksimp/Mac.apk>`_
 * `komi-store/komi-store <https://github.com/komi-store/komi-store>`_
+* `kunobi-ninja/kache <https://github.com/kunobi-ninja/kache>`_
 * `lightpanda-io/browser <https://github.com/lightpanda-io/browser>`_
 * `lingyired/status-trio <https://github.com/lingyired/status-trio>`_
 * `localsend/localsend <https://github.com/localsend/localsend>`_
