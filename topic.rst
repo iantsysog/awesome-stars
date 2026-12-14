@@ -54,6 +54,7 @@ Others
 * `Lakr233/ui-copy-polish <https://github.com/Lakr233/ui-copy-polish>`_
 * `Lakr233/vphone-cli <https://github.com/Lakr233/vphone-cli>`_
 * `LdBeth/GML <https://github.com/LdBeth/GML>`_
+* `Lean-zh/fp-lean-zh <https://github.com/Lean-zh/fp-lean-zh>`_
 * `LemonAppDev/konsist <https://github.com/LemonAppDev/konsist>`_
 * `LiYanan2004/MathShape <https://github.com/LiYanan2004/MathShape>`_
 * `Liam0205/fdwm <https://github.com/Liam0205/fdwm>`_
@@ -1981,7 +1982,7 @@ cloud-sync
 cloudflare
 ^^^^^^^^^^
 
-* `hieunc229/mailflare <https://github.com/hieunc229/mailflare>`_
+* `coworkinc/mailflare <https://github.com/coworkinc/mailflare>`_
 * `honojs/hono <https://github.com/honojs/hono>`_
 * `whoisyurii/checkmygit <https://github.com/whoisyurii/checkmygit>`_
 
@@ -1994,7 +1995,7 @@ cloudflare-workers
 ^^^^^^^^^^^^^^^^^^
 
 * `akazwz/hostc <https://github.com/akazwz/hostc>`_
-* `hieunc229/mailflare <https://github.com/hieunc229/mailflare>`_
+* `coworkinc/mailflare <https://github.com/coworkinc/mailflare>`_
 * `honojs/hono <https://github.com/honojs/hono>`_
 
 cloudkit
@@ -3427,7 +3428,7 @@ elixir
 email
 ^^^^^
 
-* `hieunc229/mailflare <https://github.com/hieunc229/mailflare>`_
+* `coworkinc/mailflare <https://github.com/coworkinc/mailflare>`_
 * `mahaupt/mailgpg <https://github.com/mahaupt/mailgpg>`_
 * `thunderbird/thunderbird-android <https://github.com/thunderbird/thunderbird-android>`_
 
@@ -7114,8 +7115,8 @@ open-source
 * `EpicGames/lore <https://github.com/EpicGames/lore>`_
 * `HMAKT99/UnTouchID <https://github.com/HMAKT99/UnTouchID>`_
 * `Torteous44/radioform <https://github.com/Torteous44/radioform>`_
+* `coworkinc/mailflare <https://github.com/coworkinc/mailflare>`_
 * `harflabs/SwiftVLC <https://github.com/harflabs/SwiftVLC>`_
-* `hieunc229/mailflare <https://github.com/hieunc229/mailflare>`_
 * `jithin-sabu/purge-app <https://github.com/jithin-sabu/purge-app>`_
 * `keytyapp/Keyty <https://github.com/keytyapp/Keyty>`_
 * `pinchen147/PageFlow <https://github.com/pinchen147/PageFlow>`_

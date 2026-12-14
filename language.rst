@@ -311,6 +311,7 @@ Kotlin
 Lean
 ^^^^
 
+* `Lean-zh/fp-lean-zh <https://github.com/Lean-zh/fp-lean-zh>`_
 * `lean-cn-law/lean-cn-law <https://github.com/lean-cn-law/lean-cn-law>`_
 
 Lua
@@ -786,6 +787,7 @@ TypeScript
 * `cloudflare/nimbus <https://github.com/cloudflare/nimbus>`_
 * `codse/animata <https://github.com/codse/animata>`_
 * `cordiverse/cordis <https://github.com/cordiverse/cordis>`_
+* `coworkinc/mailflare <https://github.com/coworkinc/mailflare>`_
 * `deepseek-ai/chat-demo <https://github.com/deepseek-ai/chat-demo>`_
 * `deepseek-ai/deepseek-harness <https://github.com/deepseek-ai/deepseek-harness>`_
 * `dip/cmdk <https://github.com/dip/cmdk>`_
@@ -796,7 +798,6 @@ TypeScript
 * `frostming/ai-guard <https://github.com/frostming/ai-guard>`_
 * `getsentry/MobileBuildMCP <https://github.com/getsentry/MobileBuildMCP>`_
 * `guillermolg00/morphicons <https://github.com/guillermolg00/morphicons>`_
-* `hieunc229/mailflare <https://github.com/hieunc229/mailflare>`_
 * `honojs/hono <https://github.com/honojs/hono>`_
 * `insel-null/lemmih <https://github.com/insel-null/lemmih>`_
 * `insel-null/uuid <https://github.com/insel-null/uuid>`_

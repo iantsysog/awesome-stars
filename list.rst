@@ -113,6 +113,7 @@ DOMAIN: LANG
 
 * `JohnnyMorganz/StyLua <https://github.com/JohnnyMorganz/StyLua>`_
 * `Kampfkarren/selene <https://github.com/Kampfkarren/selene>`_
+* `Lean-zh/fp-lean-zh <https://github.com/Lean-zh/fp-lean-zh>`_
 * `LuaJIT/LuaJIT <https://github.com/LuaJIT/LuaJIT>`_
 * `jsoftware/jsource <https://github.com/jsoftware/jsource>`_
 * `lxsmnsyc/narra <https://github.com/lxsmnsyc/narra>`_
@@ -208,6 +209,7 @@ DOMAIN: VPS / VDS
 * `awesome-foss/awesome-sysadmin <https://github.com/awesome-foss/awesome-sysadmin>`_
 * `awesome-selfhosted/awesome-selfhosted <https://github.com/awesome-selfhosted/awesome-selfhosted>`_
 * `bohanwood/debi <https://github.com/bohanwood/debi>`_
+* `coworkinc/mailflare <https://github.com/coworkinc/mailflare>`_
 * `dani-garcia/vaultwarden <https://github.com/dani-garcia/vaultwarden>`_
 * `denoland/celld <https://github.com/denoland/celld>`_
 * `devld/go-drive <https://github.com/devld/go-drive>`_
@@ -215,7 +217,6 @@ DOMAIN: VPS / VDS
 * `go-acme/lego <https://github.com/go-acme/lego>`_
 * `grafana/grafana <https://github.com/grafana/grafana>`_
 * `henrygd/beszel <https://github.com/henrygd/beszel>`_
-* `hieunc229/mailflare <https://github.com/hieunc229/mailflare>`_
 * `matrix-construct/tuwunel <https://github.com/matrix-construct/tuwunel>`_
 * `matrix-org/synapse-s3-storage-provider <https://github.com/matrix-org/synapse-s3-storage-provider>`_
 * `mili-tan/ArashiDNS.C <https://github.com/mili-tan/ArashiDNS.C>`_
