@@ -312,7 +312,6 @@ Lean
 ^^^^
 
 * `Lean-zh/fp-lean-zh <https://github.com/Lean-zh/fp-lean-zh>`_
-* `lean-cn-law/lean-cn-law <https://github.com/lean-cn-law/lean-cn-law>`_
 
 Lua
 ^^^

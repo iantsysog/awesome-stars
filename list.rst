@@ -245,6 +245,7 @@ KNOWHOW: Agent
 * `Ikaleio/dubias <https://github.com/Ikaleio/dubias>`_
 * `JetBrains/go-modern-guidelines <https://github.com/JetBrains/go-modern-guidelines>`_
 * `Lakr233/ui-copy-polish <https://github.com/Lakr233/ui-copy-polish>`_
+* `Lakr233/vphone-cli <https://github.com/Lakr233/vphone-cli>`_
 * `MobAI-App/simslim <https://github.com/MobAI-App/simslim>`_
 * `Neywa-Labs/mlx-vlm <https://github.com/Neywa-Labs/mlx-vlm>`_
 * `OpenBMB/MiniCPM <https://github.com/OpenBMB/MiniCPM>`_
@@ -262,7 +263,6 @@ KNOWHOW: Agent
 * `laosb/agentc <https://github.com/laosb/agentc>`_
 * `lcandy2/sim-agentation <https://github.com/lcandy2/sim-agentation>`_
 * `ldomaradzki/xcsift <https://github.com/ldomaradzki/xcsift>`_
-* `lean-cn-law/lean-cn-law <https://github.com/lean-cn-law/lean-cn-law>`_
 * `lycorp-jp/sim-use <https://github.com/lycorp-jp/sim-use>`_
 * `mexicat/pdoom-video <https://github.com/mexicat/pdoom-video>`_
 * `mfskys/M3E-Skills <https://github.com/mfskys/M3E-Skills>`_
@@ -849,7 +849,6 @@ PLAT: macOS
 * `Lakr233/FixTim <https://github.com/Lakr233/FixTim>`_
 * `Lakr233/MobileTransfer <https://github.com/Lakr233/MobileTransfer>`_
 * `Lakr233/MuseAmp <https://github.com/Lakr233/MuseAmp>`_
-* `Lakr233/vphone-cli <https://github.com/Lakr233/vphone-cli>`_
 * `Lessica/Reveil <https://github.com/Lessica/Reveil>`_
 * `Losses/rune <https://github.com/Losses/rune>`_
 * `LunarBar-app/LunarBar <https://github.com/LunarBar-app/LunarBar>`_

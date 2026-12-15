@@ -1738,11 +1738,6 @@ chat
 
 * `matrix-construct/tuwunel <https://github.com/matrix-construct/tuwunel>`_
 
-china-law
-^^^^^^^^^
-
-* `lean-cn-law/lean-cn-law <https://github.com/lean-cn-law/lean-cn-law>`_
-
 chinese
 ^^^^^^^
 
@@ -2298,11 +2293,6 @@ compressor
 ^^^^^^^^^^
 
 * `inikep/lzbench <https://github.com/inikep/lzbench>`_
-
-computational-law
-^^^^^^^^^^^^^^^^^
-
-* `lean-cn-law/lean-cn-law <https://github.com/lean-cn-law/lean-cn-law>`_
 
 computational-linguistics
 ^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -3799,11 +3789,6 @@ formal-logic
 ^^^^^^^^^^^^
 
 * `malikpiara/logicola <https://github.com/malikpiara/logicola>`_
-
-formal-verification
-^^^^^^^^^^^^^^^^^^^
-
-* `lean-cn-law/lean-cn-law <https://github.com/lean-cn-law/lean-cn-law>`_
 
 format
 ^^^^^^
@@ -5499,11 +5484,6 @@ layout
 
 * `DioxusLabs/taffy <https://github.com/DioxusLabs/taffy>`_
 
-lean4
-^^^^^
-
-* `lean-cn-law/lean-cn-law <https://github.com/lean-cn-law/lean-cn-law>`_
-
 learning
 ^^^^^^^^
 
@@ -5518,7 +5498,6 @@ ledger
 legal-tech
 ^^^^^^^^^^
 
-* `lean-cn-law/lean-cn-law <https://github.com/lean-cn-law/lean-cn-law>`_
 * `lexifina/global-law <https://github.com/lexifina/global-law>`_
 
 legislation
@@ -6105,6 +6084,11 @@ mail-proxy-server
 ^^^^^^^^^^^^^^^^^
 
 * `nginx/nginx <https://github.com/nginx/nginx>`_
+
+mailflare
+^^^^^^^^^
+
+* `coworkinc/mailflare <https://github.com/coworkinc/mailflare>`_
 
 mailkit
 ^^^^^^^
@@ -7720,11 +7704,6 @@ powershell
 
 * `massgravel/Microsoft-Activation-Scripts <https://github.com/massgravel/Microsoft-Activation-Scripts>`_
 * `starship/starship <https://github.com/starship/starship>`_
-
-prc-law
-^^^^^^^
-
-* `lean-cn-law/lean-cn-law <https://github.com/lean-cn-law/lean-cn-law>`_
 
 pre-commit
 ^^^^^^^^^^
