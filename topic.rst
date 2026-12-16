@@ -107,6 +107,7 @@ Others
 * `anomalyco/rift <https://github.com/anomalyco/rift>`_
 * `anthony1810/ScreenStateKit <https://github.com/anthony1810/ScreenStateKit>`_
 * `anytls/anytls-go <https://github.com/anytls/anytls-go>`_
+* `aosstudio/avd <https://github.com/aosstudio/avd>`_
 * `apple/swift-protobuf <https://github.com/apple/swift-protobuf>`_
 * `astral-sh/ty <https://github.com/astral-sh/ty>`_
 * `aviraxp/ZN-AuditPatch <https://github.com/aviraxp/ZN-AuditPatch>`_
@@ -4848,6 +4849,7 @@ ios
 * `insidegui/AssetCatalogTinkerer <https://github.com/insidegui/AssetCatalogTinkerer>`_
 * `krzysztofzablocki/Sourcery <https://github.com/krzysztofzablocki/Sourcery>`_
 * `lcandy2/sim-agentation <https://github.com/lcandy2/sim-agentation>`_
+* `lynns-lab/ABIBridge <https://github.com/lynns-lab/ABIBridge>`_
 * `madsmtm/objc2 <https://github.com/madsmtm/objc2>`_
 * `majd/ipatool <https://github.com/majd/ipatool>`_
 * `microsoft/SwiftStreamingMarkdown <https://github.com/microsoft/SwiftStreamingMarkdown>`_
@@ -5947,6 +5949,7 @@ macos
 * `krzyzanowskim/STTextView <https://github.com/krzyzanowskim/STTextView>`_
 * `lcandy2/sim-agentation <https://github.com/lcandy2/sim-agentation>`_
 * `lingyired/status-trio <https://github.com/lingyired/status-trio>`_
+* `lynns-lab/ABIBridge <https://github.com/lynns-lab/ABIBridge>`_
 * `madsmtm/objc2 <https://github.com/madsmtm/objc2>`_
 * `mahaupt/mailgpg <https://github.com/mahaupt/mailgpg>`_
 * `majd/ipatool <https://github.com/majd/ipatool>`_
@@ -8236,6 +8239,7 @@ reverse-engineering
 
 * `MG1937/ASC <https://github.com/MG1937/ASC>`_
 * `librepods-org/librepods <https://github.com/librepods-org/librepods>`_
+* `lynns-lab/ABIBridge <https://github.com/lynns-lab/ABIBridge>`_
 * `majd/ipatool <https://github.com/majd/ipatool>`_
 * `p-x9/MachOKit <https://github.com/p-x9/MachOKit>`_
 * `p-x9/swift-dwarf <https://github.com/p-x9/swift-dwarf>`_
@@ -9368,6 +9372,7 @@ swift
 * `krzyzanowskim/STTextView <https://github.com/krzyzanowskim/STTextView>`_
 * `lcandy2/sim-agentation <https://github.com/lcandy2/sim-agentation>`_
 * `lingyired/status-trio <https://github.com/lingyired/status-trio>`_
+* `lynns-lab/ABIBridge <https://github.com/lynns-lab/ABIBridge>`_
 * `mahaupt/mailgpg <https://github.com/mahaupt/mailgpg>`_
 * `majd/ipatool <https://github.com/majd/ipatool>`_
 * `manuelCarlos/Easing <https://github.com/manuelCarlos/Easing>`_
@@ -9460,6 +9465,7 @@ swift-package-manager
 * `fatbobman/ObservableDefaults <https://github.com/fatbobman/ObservableDefaults>`_
 * `fatbobman/PersistentHistoryTrackingKit <https://github.com/fatbobman/PersistentHistoryTrackingKit>`_
 * `fatbobman/TinyDependency <https://github.com/fatbobman/TinyDependency>`_
+* `lynns-lab/ABIBridge <https://github.com/lynns-lab/ABIBridge>`_
 * `manuelCarlos/Easing <https://github.com/manuelCarlos/Easing>`_
 * `microsoft/SwiftStreamingMarkdown <https://github.com/microsoft/SwiftStreamingMarkdown>`_
 * `nenadvulic/solid-like-a-rock <https://github.com/nenadvulic/solid-like-a-rock>`_
@@ -10066,6 +10072,7 @@ tvos
 
 * `fatbobman/PersistentHistoryTrackingKit <https://github.com/fatbobman/PersistentHistoryTrackingKit>`_
 * `harflabs/SwiftVLC <https://github.com/harflabs/SwiftVLC>`_
+* `lynns-lab/ABIBridge <https://github.com/lynns-lab/ABIBridge>`_
 * `madsmtm/objc2 <https://github.com/madsmtm/objc2>`_
 
 tweak
@@ -10639,6 +10646,7 @@ visionos
 
 * `fatbobman/PersistentHistoryTrackingKit <https://github.com/fatbobman/PersistentHistoryTrackingKit>`_
 * `harflabs/SwiftVLC <https://github.com/harflabs/SwiftVLC>`_
+* `lynns-lab/ABIBridge <https://github.com/lynns-lab/ABIBridge>`_
 * `madsmtm/objc2 <https://github.com/madsmtm/objc2>`_
 * `majd/ipatool <https://github.com/majd/ipatool>`_
 
@@ -10779,6 +10787,7 @@ watchos
 * `HMAKT99/UnTouchID <https://github.com/HMAKT99/UnTouchID>`_
 * `PerryTS/perry <https://github.com/PerryTS/perry>`_
 * `fatbobman/PersistentHistoryTrackingKit <https://github.com/fatbobman/PersistentHistoryTrackingKit>`_
+* `lynns-lab/ABIBridge <https://github.com/lynns-lab/ABIBridge>`_
 * `madsmtm/objc2 <https://github.com/madsmtm/objc2>`_
 
 wayland

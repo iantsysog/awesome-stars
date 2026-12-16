@@ -420,6 +420,7 @@ Python
 * `ReactiveX/RxPY <https://github.com/ReactiveX/RxPY>`_
 * `TakWolf/ark-pixel-font <https://github.com/TakWolf/ark-pixel-font>`_
 * `WeblateOrg/weblate <https://github.com/WeblateOrg/weblate>`_
+* `aosstudio/avd <https://github.com/aosstudio/avd>`_
 * `astral-sh/ty <https://github.com/astral-sh/ty>`_
 * `chenshuo/typeset <https://github.com/chenshuo/typeset>`_
 * `dortania/OpenCore-Legacy-Patcher <https://github.com/dortania/OpenCore-Legacy-Patcher>`_
@@ -686,6 +687,7 @@ Swift
 * `ldomaradzki/xcsift <https://github.com/ldomaradzki/xcsift>`_
 * `lingyired/status-trio <https://github.com/lingyired/status-trio>`_
 * `lycorp-jp/sim-use <https://github.com/lycorp-jp/sim-use>`_
+* `lynns-lab/ABIBridge <https://github.com/lynns-lab/ABIBridge>`_
 * `mahaupt/mailgpg <https://github.com/mahaupt/mailgpg>`_
 * `manuelCarlos/Easing <https://github.com/manuelCarlos/Easing>`_
 * `mattt/Uncertain <https://github.com/mattt/Uncertain>`_

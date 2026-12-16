@@ -461,6 +461,7 @@ LANG: Swift
 * `kstenerud/bonjson <https://github.com/kstenerud/bonjson>`_
 * `kylebrowning/BLESwift <https://github.com/kylebrowning/BLESwift>`_
 * `kylebshr/slots <https://github.com/kylebshr/slots>`_
+* `lynns-lab/ABIBridge <https://github.com/lynns-lab/ABIBridge>`_
 * `manuelCarlos/Easing <https://github.com/manuelCarlos/Easing>`_
 * `mattt/Uncertain <https://github.com/mattt/Uncertain>`_
 * `mhayes853/swift-uuidv7 <https://github.com/mhayes853/swift-uuidv7>`_
@@ -713,6 +714,7 @@ PLAT: Linux
 * `abiosoft/colima <https://github.com/abiosoft/colima>`_
 * `akazwz/hostc <https://github.com/akazwz/hostc>`_
 * `anyproto/any-sync-dockercompose <https://github.com/anyproto/any-sync-dockercompose>`_
+* `aosstudio/avd <https://github.com/aosstudio/avd>`_
 * `awesome-foss/awesome-sysadmin <https://github.com/awesome-foss/awesome-sysadmin>`_
 * `awesome-selfhosted/awesome-selfhosted <https://github.com/awesome-selfhosted/awesome-selfhosted>`_
 * `bohanwood/debi <https://github.com/bohanwood/debi>`_
@@ -779,6 +781,7 @@ PLAT: Windows
 * `SethRobinson/Patchy <https://github.com/SethRobinson/Patchy>`_
 * `Stapxs/pinentry-modern <https://github.com/Stapxs/pinentry-modern>`_
 * `YuKongA/payload_extract_gui <https://github.com/YuKongA/payload_extract_gui>`_
+* `aosstudio/avd <https://github.com/aosstudio/avd>`_
 * `cinnyapp/cinny-desktop <https://github.com/cinnyapp/cinny-desktop>`_
 * `cryptomator/cryptomator <https://github.com/cryptomator/cryptomator>`_
 * `h4ckf0r0day/obscura <https://github.com/h4ckf0r0day/obscura>`_
@@ -873,6 +876,7 @@ PLAT: macOS
 * `alexey-lysiuk/macos-sdk <https://github.com/alexey-lysiuk/macos-sdk>`_
 * `amll-dev/amll-ttml-db <https://github.com/amll-dev/amll-ttml-db>`_
 * `andrew-waters/orchard <https://github.com/andrew-waters/orchard>`_
+* `aosstudio/avd <https://github.com/aosstudio/avd>`_
 * `artginzburg/sudo-touchid <https://github.com/artginzburg/sudo-touchid>`_
 * `cardisoft/cardinal <https://github.com/cardisoft/cardinal>`_
 * `chocoford/SwiftyDMG <https://github.com/chocoford/SwiftyDMG>`_
