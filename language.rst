@@ -250,7 +250,7 @@ Kotlin
 * `JetBrains/intellij-community <https://github.com/JetBrains/intellij-community>`_
 * `JingMatrix/ChromeXt <https://github.com/JingMatrix/ChromeXt>`_
 * `JingMatrix/Vector <https://github.com/JingMatrix/Vector>`_
-* `KitsunePie/AppErrorsTracking <https://github.com/KitsunePie/AppErrorsTracking>`_
+* `KitsunePie/AppErrorTracker <https://github.com/KitsunePie/AppErrorTracker>`_
 * `Kotlin/ktfmt <https://github.com/Kotlin/ktfmt>`_
 * `Kr0oked/Compass <https://github.com/Kr0oked/Compass>`_
 * `Kyant0/AndroidLiquidGlass <https://github.com/Kyant0/AndroidLiquidGlass>`_
@@ -673,6 +673,7 @@ Swift
 * `insidegui/AssetCatalogTinkerer <https://github.com/insidegui/AssetCatalogTinkerer>`_
 * `insidegui/VirtualBuddy <https://github.com/insidegui/VirtualBuddy>`_
 * `ivg-design/SidebarFavorites <https://github.com/ivg-design/SidebarFavorites>`_
+* `jhao941/Vitro <https://github.com/jhao941/Vitro>`_
 * `jithin-sabu/purge-app <https://github.com/jithin-sabu/purge-app>`_
 * `johnrbent/Rearrange <https://github.com/johnrbent/Rearrange>`_
 * `kateinoigakukun/swift-tar <https://github.com/kateinoigakukun/swift-tar>`_

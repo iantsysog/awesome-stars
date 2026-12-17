@@ -1,11 +1,6 @@
 Topic
 =====
 
-2b2t-utility-mod
-^^^^^^^^^^^^^^^^
-
-* `NekoyaHouse/Epsilon <https://github.com/NekoyaHouse/Epsilon>`_
-
 Others
 ^^^^^^
 
@@ -154,6 +149,7 @@ Others
 * `isocpp/CppCoreGuidelines <https://github.com/isocpp/CppCoreGuidelines>`_
 * `ivg-design/SidebarFavorites <https://github.com/ivg-design/SidebarFavorites>`_
 * `jdx/mise <https://github.com/jdx/mise>`_
+* `jhao941/Vitro <https://github.com/jhao941/Vitro>`_
 * `jiacai2050/zig-maker <https://github.com/jiacai2050/zig-maker>`_
 * `jj-vcs/jj <https://github.com/jj-vcs/jj>`_
 * `joshpuckett/bloom <https://github.com/joshpuckett/bloom>`_
@@ -583,7 +579,7 @@ android
 * `JingMatrix/NeoZygisk <https://github.com/JingMatrix/NeoZygisk>`_
 * `JingMatrix/TEESimulator <https://github.com/JingMatrix/TEESimulator>`_
 * `JingMatrix/Vector <https://github.com/JingMatrix/Vector>`_
-* `KitsunePie/AppErrorsTracking <https://github.com/KitsunePie/AppErrorsTracking>`_
+* `KitsunePie/AppErrorTracker <https://github.com/KitsunePie/AppErrorTracker>`_
 * `Kr0oked/Compass <https://github.com/Kr0oked/Compass>`_
 * `Leviidev/Husk <https://github.com/Leviidev/Husk>`_
 * `MG1937/ASC <https://github.com/MG1937/ASC>`_
@@ -632,7 +628,7 @@ android
 android-anr
 ^^^^^^^^^^^
 
-* `KitsunePie/AppErrorsTracking <https://github.com/KitsunePie/AppErrorsTracking>`_
+* `KitsunePie/AppErrorTracker <https://github.com/KitsunePie/AppErrorTracker>`_
 
 android-app
 ^^^^^^^^^^^
@@ -666,7 +662,7 @@ android-emulator
 android-exceptions
 ^^^^^^^^^^^^^^^^^^
 
-* `KitsunePie/AppErrorsTracking <https://github.com/KitsunePie/AppErrorsTracking>`_
+* `KitsunePie/AppErrorTracker <https://github.com/KitsunePie/AppErrorTracker>`_
 
 android-gallery
 ^^^^^^^^^^^^^^^
@@ -841,12 +837,12 @@ app
 app-error
 ^^^^^^^^^
 
-* `KitsunePie/AppErrorsTracking <https://github.com/KitsunePie/AppErrorsTracking>`_
+* `KitsunePie/AppErrorTracker <https://github.com/KitsunePie/AppErrorTracker>`_
 
 app-errors
 ^^^^^^^^^^
 
-* `KitsunePie/AppErrorsTracking <https://github.com/KitsunePie/AppErrorsTracking>`_
+* `KitsunePie/AppErrorTracker <https://github.com/KitsunePie/AppErrorTracker>`_
 
 app-launcher
 ^^^^^^^^^^^^
@@ -3499,7 +3495,7 @@ equalizer
 error-tracker
 ^^^^^^^^^^^^^
 
-* `KitsunePie/AppErrorsTracking <https://github.com/KitsunePie/AppErrorsTracking>`_
+* `KitsunePie/AppErrorTracker <https://github.com/KitsunePie/AppErrorTracker>`_
 
 eruda
 ^^^^^
@@ -5551,7 +5547,7 @@ libs-versions-toml
 libxposed
 ^^^^^^^^^
 
-* `KitsunePie/AppErrorsTracking <https://github.com/KitsunePie/AppErrorsTracking>`_
+* `KitsunePie/AppErrorTracker <https://github.com/KitsunePie/AppErrorTracker>`_
 * `Vstory/AppErrorNotify <https://github.com/Vstory/AppErrorNotify>`_
 
 ligatures
@@ -5753,7 +5749,7 @@ lsposed
 * `ByteJuno/fcmfix-coloros <https://github.com/ByteJuno/fcmfix-coloros>`_
 * `JingMatrix/ChromeXt <https://github.com/JingMatrix/ChromeXt>`_
 * `JingMatrix/Vector <https://github.com/JingMatrix/Vector>`_
-* `KitsunePie/AppErrorsTracking <https://github.com/KitsunePie/AppErrorsTracking>`_
+* `KitsunePie/AppErrorTracker <https://github.com/KitsunePie/AppErrorTracker>`_
 * `Rove24/XposedSmsCode <https://github.com/Rove24/XposedSmsCode>`_
 * `Vstory/AppErrorNotify <https://github.com/Vstory/AppErrorNotify>`_
 * `awesome-android-root/awesome-android-root <https://github.com/awesome-android-root/awesome-android-root>`_
@@ -11126,7 +11122,7 @@ xposed
 
 * `Dr-TSNG/Hide-My-Applist <https://github.com/Dr-TSNG/Hide-My-Applist>`_
 * `JingMatrix/Vector <https://github.com/JingMatrix/Vector>`_
-* `KitsunePie/AppErrorsTracking <https://github.com/KitsunePie/AppErrorsTracking>`_
+* `KitsunePie/AppErrorTracker <https://github.com/KitsunePie/AppErrorTracker>`_
 * `Rove24/XposedSmsCode <https://github.com/Rove24/XposedSmsCode>`_
 * `Vstory/AppErrorNotify <https://github.com/Vstory/AppErrorNotify>`_
 * `XiaoTong6666/FuseHide <https://github.com/XiaoTong6666/FuseHide>`_
@@ -11144,7 +11140,7 @@ xposed-module
 xposedmodule
 ^^^^^^^^^^^^
 
-* `KitsunePie/AppErrorsTracking <https://github.com/KitsunePie/AppErrorsTracking>`_
+* `KitsunePie/AppErrorTracker <https://github.com/KitsunePie/AppErrorTracker>`_
 
 xyz
 ^^^

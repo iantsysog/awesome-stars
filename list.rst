@@ -603,7 +603,7 @@ PLAT: Android
 * `JingMatrix/TEESimulator <https://github.com/JingMatrix/TEESimulator>`_
 * `JingMatrix/Vector <https://github.com/JingMatrix/Vector>`_
 * `KOWX712/PlayIntegrityFix <https://github.com/KOWX712/PlayIntegrityFix>`_
-* `KitsunePie/AppErrorsTracking <https://github.com/KitsunePie/AppErrorsTracking>`_
+* `KitsunePie/AppErrorTracker <https://github.com/KitsunePie/AppErrorTracker>`_
 * `Kr0oked/Compass <https://github.com/Kr0oked/Compass>`_
 * `LSPosed/DirtySepolicy <https://github.com/LSPosed/DirtySepolicy>`_
 * `LSPosed/DisableFlagSecure <https://github.com/LSPosed/DisableFlagSecure>`_
@@ -899,6 +899,7 @@ PLAT: macOS
 * `insidegui/AssetCatalogTinkerer <https://github.com/insidegui/AssetCatalogTinkerer>`_
 * `insidegui/VirtualBuddy <https://github.com/insidegui/VirtualBuddy>`_
 * `ivg-design/SidebarFavorites <https://github.com/ivg-design/SidebarFavorites>`_
+* `jhao941/Vitro <https://github.com/jhao941/Vitro>`_
 * `jithin-sabu/purge-app <https://github.com/jithin-sabu/purge-app>`_
 * `keepassxreboot/keepassxc <https://github.com/keepassxreboot/keepassxc>`_
 * `kennss/SiliconScope <https://github.com/kennss/SiliconScope>`_
