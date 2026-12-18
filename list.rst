@@ -279,6 +279,7 @@ KNOWHOW: Guidance
 ^^^^^^^^^^^^^^^^^
 
 * `Evian-Zhang/learn-assembly-on-Apple-Silicon-Mac <https://github.com/Evian-Zhang/learn-assembly-on-Apple-Silicon-Mac>`_
+* `OyatsuSuki/rinshiu-atlas <https://github.com/OyatsuSuki/rinshiu-atlas>`_
 * `PKUFlyingPig/cs-self-learning <https://github.com/PKUFlyingPig/cs-self-learning>`_
 * `changkun/modern-cpp-tutorial <https://github.com/changkun/modern-cpp-tutorial>`_
 * `isocpp/CppCoreGuidelines <https://github.com/isocpp/CppCoreGuidelines>`_
@@ -462,6 +463,7 @@ LANG: Swift
 * `kylebrowning/BLESwift <https://github.com/kylebrowning/BLESwift>`_
 * `kylebshr/slots <https://github.com/kylebshr/slots>`_
 * `lynns-lab/ABIBridge <https://github.com/lynns-lab/ABIBridge>`_
+* `lynns-lab/PrivateHeaderKit <https://github.com/lynns-lab/PrivateHeaderKit>`_
 * `manuelCarlos/Easing <https://github.com/manuelCarlos/Easing>`_
 * `mattt/Uncertain <https://github.com/mattt/Uncertain>`_
 * `mhayes853/swift-uuidv7 <https://github.com/mhayes853/swift-uuidv7>`_

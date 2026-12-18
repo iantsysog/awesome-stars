@@ -689,6 +689,7 @@ Swift
 * `lingyired/status-trio <https://github.com/lingyired/status-trio>`_
 * `lycorp-jp/sim-use <https://github.com/lycorp-jp/sim-use>`_
 * `lynns-lab/ABIBridge <https://github.com/lynns-lab/ABIBridge>`_
+* `lynns-lab/PrivateHeaderKit <https://github.com/lynns-lab/PrivateHeaderKit>`_
 * `mahaupt/mailgpg <https://github.com/mahaupt/mailgpg>`_
 * `manuelCarlos/Easing <https://github.com/manuelCarlos/Easing>`_
 * `mattt/Uncertain <https://github.com/mattt/Uncertain>`_
@@ -776,6 +777,7 @@ TypeScript
 * `DavidHDev/canvas-ui <https://github.com/DavidHDev/canvas-ui>`_
 * `EveryInc/compound-engineering-plugin <https://github.com/EveryInc/compound-engineering-plugin>`_
 * `Ikaleio/dubias <https://github.com/Ikaleio/dubias>`_
+* `OyatsuSuki/rinshiu-atlas <https://github.com/OyatsuSuki/rinshiu-atlas>`_
 * `SukkaW/location-guard-ng <https://github.com/SukkaW/location-guard-ng>`_
 * `SukkaW/nolyfill <https://github.com/SukkaW/nolyfill>`_
 * `TimeleapLabs/sia <https://github.com/TimeleapLabs/sia>`_

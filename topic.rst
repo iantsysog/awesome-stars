@@ -68,6 +68,7 @@ Others
 * `OpenBMB/MiniCPM <https://github.com/OpenBMB/MiniCPM>`_
 * `OpenSwiftUIProject/OpenObservation <https://github.com/OpenSwiftUIProject/OpenObservation>`_
 * `OpenSwiftUIProject/OpenSwiftUI <https://github.com/OpenSwiftUIProject/OpenSwiftUI>`_
+* `OyatsuSuki/rinshiu-atlas <https://github.com/OyatsuSuki/rinshiu-atlas>`_
 * `PKUFlyingPig/cs-self-learning <https://github.com/PKUFlyingPig/cs-self-learning>`_
 * `Paidax01/math-curve-loaders <https://github.com/Paidax01/math-curve-loaders>`_
 * `QwenLM/Qwen-SVG <https://github.com/QwenLM/Qwen-SVG>`_
@@ -3301,6 +3302,7 @@ dyld
 dyld-shared-cache
 ^^^^^^^^^^^^^^^^^
 
+* `lynns-lab/PrivateHeaderKit <https://github.com/lynns-lab/PrivateHeaderKit>`_
 * `p-x9/MachOKit <https://github.com/p-x9/MachOKit>`_
 
 dylib
@@ -4846,6 +4848,7 @@ ios
 * `krzysztofzablocki/Sourcery <https://github.com/krzysztofzablocki/Sourcery>`_
 * `lcandy2/sim-agentation <https://github.com/lcandy2/sim-agentation>`_
 * `lynns-lab/ABIBridge <https://github.com/lynns-lab/ABIBridge>`_
+* `lynns-lab/PrivateHeaderKit <https://github.com/lynns-lab/PrivateHeaderKit>`_
 * `madsmtm/objc2 <https://github.com/madsmtm/objc2>`_
 * `majd/ipatool <https://github.com/majd/ipatool>`_
 * `microsoft/SwiftStreamingMarkdown <https://github.com/microsoft/SwiftStreamingMarkdown>`_
@@ -5946,6 +5949,7 @@ macos
 * `lcandy2/sim-agentation <https://github.com/lcandy2/sim-agentation>`_
 * `lingyired/status-trio <https://github.com/lingyired/status-trio>`_
 * `lynns-lab/ABIBridge <https://github.com/lynns-lab/ABIBridge>`_
+* `lynns-lab/PrivateHeaderKit <https://github.com/lynns-lab/PrivateHeaderKit>`_
 * `madsmtm/objc2 <https://github.com/madsmtm/objc2>`_
 * `mahaupt/mailgpg <https://github.com/mahaupt/mailgpg>`_
 * `majd/ipatool <https://github.com/majd/ipatool>`_
@@ -7773,7 +7777,13 @@ privacy-protection
 private-api
 ^^^^^^^^^^^
 
+* `lynns-lab/PrivateHeaderKit <https://github.com/lynns-lab/PrivateHeaderKit>`_
 * `mhdhejazi/Dynamic <https://github.com/mhdhejazi/Dynamic>`_
+
+private-frameworks
+^^^^^^^^^^^^^^^^^^
+
+* `lynns-lab/PrivateHeaderKit <https://github.com/lynns-lab/PrivateHeaderKit>`_
 
 procedural-generation
 ^^^^^^^^^^^^^^^^^^^^^
@@ -9369,6 +9379,7 @@ swift
 * `lcandy2/sim-agentation <https://github.com/lcandy2/sim-agentation>`_
 * `lingyired/status-trio <https://github.com/lingyired/status-trio>`_
 * `lynns-lab/ABIBridge <https://github.com/lynns-lab/ABIBridge>`_
+* `lynns-lab/PrivateHeaderKit <https://github.com/lynns-lab/PrivateHeaderKit>`_
 * `mahaupt/mailgpg <https://github.com/mahaupt/mailgpg>`_
 * `majd/ipatool <https://github.com/majd/ipatool>`_
 * `manuelCarlos/Easing <https://github.com/manuelCarlos/Easing>`_
