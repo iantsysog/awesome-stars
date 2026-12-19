@@ -949,4 +949,5 @@ PLAT: macOS
 * `vChewing/vChewing-macOS <https://github.com/vChewing/vChewing-macOS>`_
 * `veracrypt/VeraCrypt <https://github.com/veracrypt/VeraCrypt>`_
 * `zed-industries/zed <https://github.com/zed-industries/zed>`_
+* `zhs852/thufur <https://github.com/zhs852/thufur>`_
 * `zqxwce/vphone-ws <https://github.com/zqxwce/vphone-ws>`_

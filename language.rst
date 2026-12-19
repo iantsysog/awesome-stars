@@ -546,6 +546,7 @@ Rust
 * `trycua/cua <https://github.com/trycua/cua>`_
 * `zed-industries/zed <https://github.com/zed-industries/zed>`_
 * `zhang-accounting/zhang <https://github.com/zhang-accounting/zhang>`_
+* `zhs852/thufur <https://github.com/zhs852/thufur>`_
 
 SCSS
 ^^^^

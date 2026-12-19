@@ -952,6 +952,7 @@ apple-silicon
 * `kksimp/Mac.apk <https://github.com/kksimp/Mac.apk>`_
 * `mizorewww/laya-coreml <https://github.com/mizorewww/laya-coreml>`_
 * `mizorewww/laya-mlx <https://github.com/mizorewww/laya-mlx>`_
+* `zhs852/thufur <https://github.com/zhs852/thufur>`_
 
 apple-silicon-mac
 ^^^^^^^^^^^^^^^^^
@@ -3031,6 +3032,11 @@ diffing
 
 * `ra1028/DifferenceKit <https://github.com/ra1028/DifferenceKit>`_
 
+directx
+^^^^^^^
+
+* `zhs852/thufur <https://github.com/zhs852/thufur>`_
+
 disk-cleanup
 ^^^^^^^^^^^^
 
@@ -3445,6 +3451,7 @@ emulation
 ^^^^^^^^^
 
 * `utmapp/UTM <https://github.com/utmapp/UTM>`_
+* `zhs852/thufur <https://github.com/zhs852/thufur>`_
 
 emulator
 ^^^^^^^^
@@ -4582,6 +4589,11 @@ hyperos
 
 * `magisk317/MiPushFramework <https://github.com/magisk317/MiPushFramework>`_
 
+hypervisor
+^^^^^^^^^^
+
+* `zhs852/thufur <https://github.com/zhs852/thufur>`_
+
 hyprland
 ^^^^^^^^
 
@@ -4883,6 +4895,11 @@ ios-development
 ^^^^^^^^^^^^^^^
 
 * `Leviidev/Husk <https://github.com/Leviidev/Husk>`_
+
+ios-on-android
+^^^^^^^^^^^^^^
+
+* `tiann/iDroid <https://github.com/tiann/iDroid>`_
 
 ios-sdk
 ^^^^^^^
@@ -5605,6 +5622,7 @@ linux
 * `librepods-org/librepods <https://github.com/librepods-org/librepods>`_
 * `manuelCarlos/Easing <https://github.com/manuelCarlos/Easing>`_
 * `topgrade-rs/topgrade <https://github.com/topgrade-rs/topgrade>`_
+* `zhs852/thufur <https://github.com/zhs852/thufur>`_
 
 linux-app
 ^^^^^^^^^
@@ -5977,6 +5995,7 @@ macos
 * `ungoogled-software/ungoogled-chromium-macos <https://github.com/ungoogled-software/ungoogled-chromium-macos>`_
 * `utmapp/UTM <https://github.com/utmapp/UTM>`_
 * `vChewing/vChewing-macOS <https://github.com/vChewing/vChewing-macOS>`_
+* `zhs852/thufur <https://github.com/zhs852/thufur>`_
 
 macos-26
 ^^^^^^^^
@@ -6252,6 +6271,7 @@ mcp
 * `getsentry/MobileBuildMCP <https://github.com/getsentry/MobileBuildMCP>`_
 * `lcandy2/sim-agentation <https://github.com/lcandy2/sim-agentation>`_
 * `lexifina/global-law <https://github.com/lexifina/global-law>`_
+* `zhs852/thufur <https://github.com/zhs852/thufur>`_
 
 mcp-server
 ^^^^^^^^^^
@@ -6350,6 +6370,7 @@ metal
 * `kksimp/Mac.apk <https://github.com/kksimp/Mac.apk>`_
 * `nullmoth/nvidia-macos-driver <https://github.com/nullmoth/nvidia-macos-driver>`_
 * `stackotter/delta-client <https://github.com/stackotter/delta-client>`_
+* `zhs852/thufur <https://github.com/zhs852/thufur>`_
 
 metamodule
 ^^^^^^^^^^
@@ -8462,6 +8483,7 @@ rust
 * `storytold/pdfcraft <https://github.com/storytold/pdfcraft>`_
 * `storytold/vectorcraft <https://github.com/storytold/vectorcraft>`_
 * `topgrade-rs/topgrade <https://github.com/topgrade-rs/topgrade>`_
+* `zhs852/thufur <https://github.com/zhs852/thufur>`_
 
 rust-crate
 ^^^^^^^^^^
@@ -10610,7 +10632,7 @@ virtual-machine
 
 * `insidegui/VirtualBuddy <https://github.com/insidegui/VirtualBuddy>`_
 * `smol-machines/smolvm <https://github.com/smol-machines/smolvm>`_
-* `tiann/iDroid <https://github.com/tiann/iDroid>`_
+* `zhs852/thufur <https://github.com/zhs852/thufur>`_
 
 virtual-machines
 ^^^^^^^^^^^^^^^^
@@ -10622,6 +10644,7 @@ virtualization
 
 * `smol-machines/smolvm <https://github.com/smol-machines/smolvm>`_
 * `trycua/cua <https://github.com/trycua/cua>`_
+* `zhs852/thufur <https://github.com/zhs852/thufur>`_
 
 virtualization-framework
 ^^^^^^^^^^^^^^^^^^^^^^^^
@@ -10710,6 +10733,11 @@ vmess
 
 * `netchx/netch <https://github.com/netchx/netch>`_
 
+vmm
+^^^
+
+* `zhs852/thufur <https://github.com/zhs852/thufur>`_
+
 volume
 ^^^^^^
 
@@ -10760,6 +10788,7 @@ vulkan
 
 * `NekoyaHouse/Epsilon <https://github.com/NekoyaHouse/Epsilon>`_
 * `nullmoth/nvidia-macos-driver <https://github.com/nullmoth/nvidia-macos-driver>`_
+* `zhs852/thufur <https://github.com/zhs852/thufur>`_
 
 wai-aria
 ^^^^^^^^
@@ -11016,6 +11045,7 @@ windows
 * `topgrade-rs/topgrade <https://github.com/topgrade-rs/topgrade>`_
 * `trycua/cua <https://github.com/trycua/cua>`_
 * `tw93/Mole <https://github.com/tw93/Mole>`_
+* `zhs852/thufur <https://github.com/zhs852/thufur>`_
 
 windows-10
 ^^^^^^^^^^
