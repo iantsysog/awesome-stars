@@ -109,6 +109,7 @@ Others
 * `aviraxp/ZN-AuditPatch <https://github.com/aviraxp/ZN-AuditPatch>`_
 * `aviraxp/ZN-hostsredirect <https://github.com/aviraxp/ZN-hostsredirect>`_
 * `ax-design/ax-design.github.io <https://github.com/ax-design/ax-design.github.io>`_
+* `baidu/Unlimited-OCR <https://github.com/baidu/Unlimited-OCR>`_
 * `biggerstar/wedecode <https://github.com/biggerstar/wedecode>`_
 * `bytedance/DanceUI <https://github.com/bytedance/DanceUI>`_
 * `cashwu/iphoneLocationMove <https://github.com/cashwu/iphoneLocationMove>`_
@@ -336,6 +337,16 @@ ad-blocking
 
 * `razvandimescu/numa <https://github.com/razvandimescu/numa>`_
 
+ada
+^^^
+
+* `alire-project/alire <https://github.com/alire-project/alire>`_
+
+ada-2012
+^^^^^^^^
+
+* `alire-project/alire <https://github.com/alire-project/alire>`_
+
 adb
 ^^^
 
@@ -449,6 +460,11 @@ ai-vs-ai
 ^^^^^^^^
 
 * `rust-alert/ra2.exe <https://github.com/rust-alert/ra2.exe>`_
+
+ai4science
+^^^^^^^^^^
+
+* `PaddlePaddle/PaddleOCR <https://github.com/PaddlePaddle/PaddleOCR>`_
 
 aiohttp
 ^^^^^^^
@@ -1774,6 +1790,11 @@ chinese-translation
 
 * `BYVoid/OpenCC <https://github.com/BYVoid/OpenCC>`_
 
+chineseocr
+^^^^^^^^^^
+
+* `PaddlePaddle/PaddleOCR <https://github.com/PaddlePaddle/PaddleOCR>`_
+
 chrome
 ^^^^^^
 
@@ -2419,6 +2440,11 @@ coppa
 
 * `mjmirza/app-store-compliance <https://github.com/mjmirza/app-store-compliance>`_
 
+coq
+^^^
+
+* `rocq-prover/rocq <https://github.com/rocq-prover/rocq>`_
+
 cordis
 ^^^^^^
 
@@ -2893,6 +2919,11 @@ dependency-injection
 * `fatbobman/TinyDependency <https://github.com/fatbobman/TinyDependency>`_
 * `hmlongco/Factory <https://github.com/hmlongco/Factory>`_
 
+dependent-types
+^^^^^^^^^^^^^^^
+
+* `rocq-prover/rocq <https://github.com/rocq-prover/rocq>`_
+
 deserialization
 ^^^^^^^^^^^^^^^
 
@@ -3161,10 +3192,20 @@ docker-image
 
 * `docker-easyconnect/docker-easyconnect <https://github.com/docker-easyconnect/docker-easyconnect>`_
 
+document-parsing
+^^^^^^^^^^^^^^^^
+
+* `PaddlePaddle/PaddleOCR <https://github.com/PaddlePaddle/PaddleOCR>`_
+
 document-processing
 ^^^^^^^^^^^^^^^^^^^
 
 * `storytold/pdfcraft <https://github.com/storytold/pdfcraft>`_
+
+document-translation
+^^^^^^^^^^^^^^^^^^^^
+
+* `PaddlePaddle/PaddleOCR <https://github.com/PaddlePaddle/PaddleOCR>`_
 
 documents
 ^^^^^^^^^
@@ -5321,6 +5362,11 @@ keystrokes
 
 * `keytyapp/Keyty <https://github.com/keytyapp/Keyty>`_
 
+kie
+^^^
+
+* `PaddlePaddle/PaddleOCR <https://github.com/PaddlePaddle/PaddleOCR>`_
+
 kiss
 ^^^^
 
@@ -7022,6 +7068,11 @@ oci
 
 * `anchore/syft <https://github.com/anchore/syft>`_
 
+ocr
+^^^
+
+* `PaddlePaddle/PaddleOCR <https://github.com/PaddlePaddle/PaddleOCR>`_
+
 ocsp
 ^^^^
 
@@ -7289,6 +7340,7 @@ package
 package-management
 ^^^^^^^^^^^^^^^^^^
 
+* `alire-project/alire <https://github.com/alire-project/alire>`_
 * `package-url/purl-spec <https://github.com/package-url/purl-spec>`_
 * `topgrade-rs/topgrade <https://github.com/topgrade-rs/topgrade>`_
 
@@ -7296,9 +7348,15 @@ package-manager
 ^^^^^^^^^^^^^^^
 
 * `MuntashirAkon/AppManager <https://github.com/MuntashirAkon/AppManager>`_
+* `alire-project/alire <https://github.com/alire-project/alire>`_
 * `nubjs/nub <https://github.com/nubjs/nub>`_
 * `ocaml/opam <https://github.com/ocaml/opam>`_
 * `topgrade-rs/topgrade <https://github.com/topgrade-rs/topgrade>`_
+
+package-manager-tool
+^^^^^^^^^^^^^^^^^^^^
+
+* `alire-project/alire <https://github.com/alire-project/alire>`_
 
 package-url
 ^^^^^^^^^^^
@@ -7314,6 +7372,11 @@ padding
 ^^^^^^^
 
 * `dkorunic/betteralign <https://github.com/dkorunic/betteralign>`_
+
+paddleocr-vl
+^^^^^^^^^^^^
+
+* `PaddlePaddle/PaddleOCR <https://github.com/PaddlePaddle/PaddleOCR>`_
 
 paligemma
 ^^^^^^^^^
@@ -7411,6 +7474,11 @@ pdf-annotation
 
 * `pinchen147/PageFlow <https://github.com/pinchen147/PageFlow>`_
 
+pdf-extractor-rag
+^^^^^^^^^^^^^^^^^
+
+* `PaddlePaddle/PaddleOCR <https://github.com/PaddlePaddle/PaddleOCR>`_
+
 pdf-generation
 ^^^^^^^^^^^^^^
 
@@ -7418,6 +7486,11 @@ pdf-generation
 * `gfngfn/SATySFi <https://github.com/gfngfn/SATySFi>`_
 * `sile-typesetter/sile <https://github.com/sile-typesetter/sile>`_
 * `storytold/pdfcraft <https://github.com/storytold/pdfcraft>`_
+
+pdf-parser
+^^^^^^^^^^
+
+* `PaddlePaddle/PaddleOCR <https://github.com/PaddlePaddle/PaddleOCR>`_
 
 pdf-processing
 ^^^^^^^^^^^^^^
@@ -7439,6 +7512,11 @@ pdf-viewer
 
 * `GrapheneOS/PdfViewer <https://github.com/GrapheneOS/PdfViewer>`_
 * `storytold/pdfcraft <https://github.com/storytold/pdfcraft>`_
+
+pdf2markdown
+^^^^^^^^^^^^
+
+* `PaddlePaddle/PaddleOCR <https://github.com/PaddlePaddle/PaddleOCR>`_
 
 pdfjs
 ^^^^^
@@ -7729,6 +7807,16 @@ powershell
 * `massgravel/Microsoft-Activation-Scripts <https://github.com/massgravel/Microsoft-Activation-Scripts>`_
 * `starship/starship <https://github.com/starship/starship>`_
 
+pp-ocr
+^^^^^^
+
+* `PaddlePaddle/PaddleOCR <https://github.com/PaddlePaddle/PaddleOCR>`_
+
+pp-structure
+^^^^^^^^^^^^
+
+* `PaddlePaddle/PaddleOCR <https://github.com/PaddlePaddle/PaddleOCR>`_
+
 pre-commit
 ^^^^^^^^^^
 
@@ -7886,6 +7974,11 @@ promql
 ^^^^^^
 
 * `VictoriaMetrics/VictoriaMetrics <https://github.com/VictoriaMetrics/VictoriaMetrics>`_
+
+proof-assistant
+^^^^^^^^^^^^^^^
+
+* `rocq-prover/rocq <https://github.com/rocq-prover/rocq>`_
 
 properties
 ^^^^^^^^^^
@@ -8072,6 +8165,11 @@ radix-ui
 * `dip/cmdk <https://github.com/dip/cmdk>`_
 * `shadcn-ui/ui <https://github.com/shadcn-ui/ui>`_
 
+rag
+^^^
+
+* `PaddlePaddle/PaddleOCR <https://github.com/PaddlePaddle/PaddleOCR>`_
+
 random
 ^^^^^^
 
@@ -8222,6 +8320,11 @@ remote-cache
 ^^^^^^^^^^^^
 
 * `tuist/tuist <https://github.com/tuist/tuist>`_
+
+reproducible-builds
+^^^^^^^^^^^^^^^^^^^
+
+* `alire-project/alire <https://github.com/alire-project/alire>`_
 
 requests
 ^^^^^^^^
@@ -9928,6 +10031,11 @@ theme-ui
 ^^^^^^^^
 
 * `Mahmud0808/ColorBlendr <https://github.com/Mahmud0808/ColorBlendr>`_
+
+theorem-proving
+^^^^^^^^^^^^^^^
+
+* `rocq-prover/rocq <https://github.com/rocq-prover/rocq>`_
 
 thorium-browser
 ^^^^^^^^^^^^^^^

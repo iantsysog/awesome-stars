@@ -1,6 +1,11 @@
 Language
 ========
 
+Ada
+^^^
+
+* `alire-project/alire <https://github.com/alire-project/alire>`_
+
 Awk
 ^^^
 
@@ -345,6 +350,7 @@ OCaml
 * `LdBeth/GML <https://github.com/LdBeth/GML>`_
 * `gfngfn/SATySFi <https://github.com/gfngfn/SATySFi>`_
 * `ocaml/opam <https://github.com/ocaml/opam>`_
+* `rocq-prover/rocq <https://github.com/rocq-prover/rocq>`_
 
 Objective-C
 ^^^^^^^^^^^
@@ -416,12 +422,14 @@ Python
 * `Nephelium/PhoneticToolbox <https://github.com/Nephelium/PhoneticToolbox>`_
 * `Neywa-Labs/mlx-vlm <https://github.com/Neywa-Labs/mlx-vlm>`_
 * `OpenBMB/MiniCPM <https://github.com/OpenBMB/MiniCPM>`_
+* `PaddlePaddle/PaddleOCR <https://github.com/PaddlePaddle/PaddleOCR>`_
 * `Rainbow-Dreamer/musicpy <https://github.com/Rainbow-Dreamer/musicpy>`_
 * `ReactiveX/RxPY <https://github.com/ReactiveX/RxPY>`_
 * `TakWolf/ark-pixel-font <https://github.com/TakWolf/ark-pixel-font>`_
 * `WeblateOrg/weblate <https://github.com/WeblateOrg/weblate>`_
 * `aosstudio/avd <https://github.com/aosstudio/avd>`_
 * `astral-sh/ty <https://github.com/astral-sh/ty>`_
+* `baidu/Unlimited-OCR <https://github.com/baidu/Unlimited-OCR>`_
 * `chenshuo/typeset <https://github.com/chenshuo/typeset>`_
 * `dortania/OpenCore-Legacy-Patcher <https://github.com/dortania/OpenCore-Legacy-Patcher>`_
 * `dwolfhub/zxcvbn-python <https://github.com/dwolfhub/zxcvbn-python>`_

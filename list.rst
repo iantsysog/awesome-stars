@@ -49,7 +49,6 @@ APP: Miscellaneous
 * `lwtw123456/one_byte_patchN <https://github.com/lwtw123456/one_byte_patchN>`_
 * `meta/sapling <https://github.com/meta/sapling>`_
 * `mgth/mpv-omniphony <https://github.com/mgth/mpv-omniphony>`_
-* `ocaml/opam <https://github.com/ocaml/opam>`_
 * `ouch-org/ouch <https://github.com/ouch-org/ouch>`_
 * `oxipng/oxipng <https://github.com/oxipng/oxipng>`_
 * `package-url/purl-spec <https://github.com/package-url/purl-spec>`_
@@ -115,8 +114,11 @@ DOMAIN: LANG
 * `Kampfkarren/selene <https://github.com/Kampfkarren/selene>`_
 * `Lean-zh/fp-lean-zh <https://github.com/Lean-zh/fp-lean-zh>`_
 * `LuaJIT/LuaJIT <https://github.com/LuaJIT/LuaJIT>`_
+* `alire-project/alire <https://github.com/alire-project/alire>`_
 * `jsoftware/jsource <https://github.com/jsoftware/jsource>`_
 * `lxsmnsyc/narra <https://github.com/lxsmnsyc/narra>`_
+* `ocaml/opam <https://github.com/ocaml/opam>`_
+* `rocq-prover/rocq <https://github.com/rocq-prover/rocq>`_
 * `ruby-formatter/rufo <https://github.com/ruby-formatter/rufo>`_
 * `ucsd-progsys/liquidhaskell <https://github.com/ucsd-progsys/liquidhaskell>`_
 
@@ -249,9 +251,11 @@ KNOWHOW: Agent
 * `MobAI-App/simslim <https://github.com/MobAI-App/simslim>`_
 * `Neywa-Labs/mlx-vlm <https://github.com/Neywa-Labs/mlx-vlm>`_
 * `OpenBMB/MiniCPM <https://github.com/OpenBMB/MiniCPM>`_
+* `PaddlePaddle/PaddleOCR <https://github.com/PaddlePaddle/PaddleOCR>`_
 * `QwenLM/Qwen-SVG <https://github.com/QwenLM/Qwen-SVG>`_
 * `YD-233/kimi-break <https://github.com/YD-233/kimi-break>`_
 * `ZzzLc0405/photo-abstract-editorial <https://github.com/ZzzLc0405/photo-abstract-editorial>`_
+* `baidu/Unlimited-OCR <https://github.com/baidu/Unlimited-OCR>`_
 * `deepseek-ai/chat-demo <https://github.com/deepseek-ai/chat-demo>`_
 * `deepseek-ai/deepseek-harness <https://github.com/deepseek-ai/deepseek-harness>`_
 * `drumih/turbo-fieldfare <https://github.com/drumih/turbo-fieldfare>`_
