@@ -148,6 +148,7 @@ DOMAIN: Network
 * `mitchellh/vouch <https://github.com/mitchellh/vouch>`_
 * `mitmproxy/mitmproxy <https://github.com/mitmproxy/mitmproxy>`_
 * `orris-inc/orris <https://github.com/orris-inc/orris>`_
+* `zydou/arti <https://github.com/zydou/arti>`_
 
 DOMAIN: Security
 ^^^^^^^^^^^^^^^^
@@ -528,6 +529,7 @@ LANG: TypeScript / JavaScript
 * `Paidax01/math-curve-loaders <https://github.com/Paidax01/math-curve-loaders>`_
 * `PerryTS/perry <https://github.com/PerryTS/perry>`_
 * `SukkaW/nolyfill <https://github.com/SukkaW/nolyfill>`_
+* `Tencent/tdesign <https://github.com/Tencent/tdesign>`_
 * `TimeleapLabs/sia <https://github.com/TimeleapLabs/sia>`_
 * `angular/angular <https://github.com/angular/angular>`_
 * `ax-design/ax-design.github.io <https://github.com/ax-design/ax-design.github.io>`_

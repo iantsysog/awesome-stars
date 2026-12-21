@@ -555,6 +555,7 @@ Rust
 * `zed-industries/zed <https://github.com/zed-industries/zed>`_
 * `zhang-accounting/zhang <https://github.com/zhang-accounting/zhang>`_
 * `zhs852/thufur <https://github.com/zhs852/thufur>`_
+* `zydou/arti <https://github.com/zydou/arti>`_
 
 SCSS
 ^^^^
@@ -789,6 +790,7 @@ TypeScript
 * `OyatsuSuki/rinshiu-atlas <https://github.com/OyatsuSuki/rinshiu-atlas>`_
 * `SukkaW/location-guard-ng <https://github.com/SukkaW/location-guard-ng>`_
 * `SukkaW/nolyfill <https://github.com/SukkaW/nolyfill>`_
+* `Tencent/tdesign <https://github.com/Tencent/tdesign>`_
 * `TimeleapLabs/sia <https://github.com/TimeleapLabs/sia>`_
 * `UNIkeEN/SJMCL <https://github.com/UNIkeEN/SJMCL>`_
 * `akazwz/hostc <https://github.com/akazwz/hostc>`_

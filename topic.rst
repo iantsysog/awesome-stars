@@ -815,6 +815,7 @@ apatch
 apatch-module
 ^^^^^^^^^^^^^
 
+* `Tools-cx-app/meta-magic_mount-rs <https://github.com/Tools-cx-app/meta-magic_mount-rs>`_
 * `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
 
 api
@@ -2271,6 +2272,7 @@ compose
 ^^^^^^^
 
 * `AChep/keyguard-app <https://github.com/AChep/keyguard-app>`_
+* `NekoyaHouse/Epsilon <https://github.com/NekoyaHouse/Epsilon>`_
 * `YuKongA/payload_extract_gui <https://github.com/YuKongA/payload_extract_gui>`_
 * `YuKongA/scripta <https://github.com/YuKongA/scripta>`_
 * `lihenggui/blocker <https://github.com/lihenggui/blocker>`_
@@ -5298,7 +5300,6 @@ kernelsu
 
 * `Baka-SU/BakaSU <https://github.com/Baka-SU/BakaSU>`_
 * `Dr-TSNG/ZygiskNext <https://github.com/Dr-TSNG/ZygiskNext>`_
-* `Tools-cx-app/meta-magic_mount-rs <https://github.com/Tools-cx-app/meta-magic_mount-rs>`_
 * `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
 * `awesome-android-root/awesome-android-root <https://github.com/awesome-android-root/awesome-android-root>`_
 * `bindhosts/bindhosts <https://github.com/bindhosts/bindhosts>`_
@@ -5417,6 +5418,7 @@ kotlin
 * `HMAKT99/UnTouchID <https://github.com/HMAKT99/UnTouchID>`_
 * `IacobIonut01/ReFra <https://github.com/IacobIonut01/ReFra>`_
 * `NEORUAA/Glasmio <https://github.com/NEORUAA/Glasmio>`_
+* `NekoyaHouse/Epsilon <https://github.com/NekoyaHouse/Epsilon>`_
 * `Riteshp2001/mpvRx <https://github.com/Riteshp2001/mpvRx>`_
 * `anilbeesetti/nextplayer <https://github.com/anilbeesetti/nextplayer>`_
 * `apple/pkl <https://github.com/apple/pkl>`_
@@ -6498,6 +6500,11 @@ minecraft-world-generator
 ^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * `louis-e/arnis <https://github.com/louis-e/arnis>`_
+
+miniapp
+^^^^^^^
+
+* `Tencent/tdesign <https://github.com/Tencent/tdesign>`_
 
 minifier
 ^^^^^^^^
@@ -8199,6 +8206,7 @@ react
 ^^^^^
 
 * `DavidHDev/canvas-ui <https://github.com/DavidHDev/canvas-ui>`_
+* `Tencent/tdesign <https://github.com/Tencent/tdesign>`_
 * `barvian/number-flow <https://github.com/barvian/number-flow>`_
 * `codse/animata <https://github.com/codse/animata>`_
 * `dip/cmdk <https://github.com/dip/cmdk>`_
@@ -8587,6 +8595,7 @@ rust
 * `storytold/vectorcraft <https://github.com/storytold/vectorcraft>`_
 * `topgrade-rs/topgrade <https://github.com/topgrade-rs/topgrade>`_
 * `zhs852/thufur <https://github.com/zhs852/thufur>`_
+* `zydou/arti <https://github.com/zydou/arti>`_
 
 rust-crate
 ^^^^^^^^^^
@@ -9907,6 +9916,11 @@ tcp-proxy-server
 
 * `nginx/nginx <https://github.com/nginx/nginx>`_
 
+tdesign
+^^^^^^^
+
+* `Tencent/tdesign <https://github.com/Tencent/tdesign>`_
+
 tearing
 ^^^^^^^
 
@@ -10101,6 +10115,11 @@ tools
 
 * `87owo/PYAS <https://github.com/87owo/PYAS>`_
 * `terrakok/kmp-awesome <https://github.com/terrakok/kmp-awesome>`_
+
+tor
+^^^
+
+* `zydou/arti <https://github.com/zydou/arti>`_
 
 tornado
 ^^^^^^^
@@ -10882,6 +10901,7 @@ vue
 ^^^
 
 * `DavidHDev/canvas-ui <https://github.com/DavidHDev/canvas-ui>`_
+* `Tencent/tdesign <https://github.com/Tencent/tdesign>`_
 * `barvian/number-flow <https://github.com/barvian/number-flow>`_
 * `lucide-icons/lucide <https://github.com/lucide-icons/lucide>`_
 * `slidevjs/slidev <https://github.com/slidevjs/slidev>`_
