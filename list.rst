@@ -22,6 +22,7 @@ APP: Miscellaneous
 * `MarkEdit-app/MarkEdit <https://github.com/MarkEdit-app/MarkEdit>`_
 * `Nephelium/PhoneticToolbox <https://github.com/Nephelium/PhoneticToolbox>`_
 * `Nongfsq/ftop <https://github.com/Nongfsq/ftop>`_
+* `RXLX-CHINA/Airport-Canvas <https://github.com/RXLX-CHINA/Airport-Canvas>`_
 * `YuKongA/payload_extract_gui <https://github.com/YuKongA/payload_extract_gui>`_
 * `aliveranme/BBDown <https://github.com/aliveranme/BBDown>`_
 * `anchore/syft <https://github.com/anchore/syft>`_
@@ -351,6 +352,7 @@ LANG: Kotlin / Java
 * `ktlint/ktlint <https://github.com/ktlint/ktlint>`_
 * `lance-format/lance <https://github.com/lance-format/lance>`_
 * `lnkiai/m3e-canvas <https://github.com/lnkiai/m3e-canvas>`_
+* `meta/redex <https://github.com/meta/redex>`_
 * `mikepenz/AboutLibraries <https://github.com/mikepenz/AboutLibraries>`_
 * `nyas1/Material-You-app-list <https://github.com/nyas1/Material-You-app-list>`_
 * `slackhq/circuit <https://github.com/slackhq/circuit>`_

@@ -73,6 +73,7 @@ Others
 * `Paidax01/math-curve-loaders <https://github.com/Paidax01/math-curve-loaders>`_
 * `QwenLM/Qwen-SVG <https://github.com/QwenLM/Qwen-SVG>`_
 * `RTLPlayground/firmware <https://github.com/RTLPlayground/firmware>`_
+* `RXLX-CHINA/Airport-Canvas <https://github.com/RXLX-CHINA/Airport-Canvas>`_
 * `SagerNet/sing-box <https://github.com/SagerNet/sing-box>`_
 * `SchildiChat/schildichat-android-next <https://github.com/SchildiChat/schildichat-android-next>`_
 * `SlimeNull/OppoCustomSideButtonFunctions <https://github.com/SlimeNull/OppoCustomSideButtonFunctions>`_
@@ -176,6 +177,7 @@ Others
 * `madeye/subtitle_anywhere <https://github.com/madeye/subtitle_anywhere>`_
 * `mattt/Uncertain <https://github.com/mattt/Uncertain>`_
 * `meta/lexical <https://github.com/meta/lexical>`_
+* `meta/redex <https://github.com/meta/redex>`_
 * `meta/sapling <https://github.com/meta/sapling>`_
 * `mexicat/pdoom-video <https://github.com/mexicat/pdoom-video>`_
 * `mickadesign/fluid-functionalism <https://github.com/mickadesign/fluid-functionalism>`_

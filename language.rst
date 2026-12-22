@@ -88,6 +88,7 @@ C++
 * `keepassxreboot/keepassxc <https://github.com/keepassxreboot/keepassxc>`_
 * `klzgrad/naiveproxy <https://github.com/klzgrad/naiveproxy>`_
 * `lwtw123456/one_byte_patchN <https://github.com/lwtw123456/one_byte_patchN>`_
+* `meta/redex <https://github.com/meta/redex>`_
 * `mizorewww/rime-qwen-freq <https://github.com/mizorewww/rime-qwen-freq>`_
 * `mxhm11cr/WSM <https://github.com/mxhm11cr/WSM>`_
 * `sainnhe/caj2pdf-qt <https://github.com/sainnhe/caj2pdf-qt>`_
@@ -423,6 +424,7 @@ Python
 * `Neywa-Labs/mlx-vlm <https://github.com/Neywa-Labs/mlx-vlm>`_
 * `OpenBMB/MiniCPM <https://github.com/OpenBMB/MiniCPM>`_
 * `PaddlePaddle/PaddleOCR <https://github.com/PaddlePaddle/PaddleOCR>`_
+* `RXLX-CHINA/Airport-Canvas <https://github.com/RXLX-CHINA/Airport-Canvas>`_
 * `Rainbow-Dreamer/musicpy <https://github.com/Rainbow-Dreamer/musicpy>`_
 * `ReactiveX/RxPY <https://github.com/ReactiveX/RxPY>`_
 * `TakWolf/ark-pixel-font <https://github.com/TakWolf/ark-pixel-font>`_
