@@ -4518,6 +4518,11 @@ homelab
 
 * `henrygd/beszel <https://github.com/henrygd/beszel>`_
 
+homeview
+^^^^^^^^
+
+* `tiann/iDroid <https://github.com/tiann/iDroid>`_
+
 hosting
 ^^^^^^^
 
@@ -4989,6 +4994,7 @@ ipados
 ^^^^^^
 
 * `claration/feather <https://github.com/claration/feather>`_
+* `tiann/iDroid <https://github.com/tiann/iDroid>`_
 
 iphone
 ^^^^^^
@@ -6038,6 +6044,7 @@ macos
 * `sunnyyoung/WeChatTweak <https://github.com/sunnyyoung/WeChatTweak>`_
 * `superhighfives/pika <https://github.com/superhighfives/pika>`_
 * `syncthing/syncthing-macos <https://github.com/syncthing/syncthing-macos>`_
+* `tiann/iDroid <https://github.com/tiann/iDroid>`_
 * `topgrade-rs/topgrade <https://github.com/topgrade-rs/topgrade>`_
 * `trycua/cua <https://github.com/trycua/cua>`_
 * `tuist/XcodeProj <https://github.com/tuist/XcodeProj>`_
@@ -10232,6 +10239,7 @@ tvos
 * `harflabs/SwiftVLC <https://github.com/harflabs/SwiftVLC>`_
 * `lynns-lab/ABIBridge <https://github.com/lynns-lab/ABIBridge>`_
 * `madsmtm/objc2 <https://github.com/madsmtm/objc2>`_
+* `tiann/iDroid <https://github.com/tiann/iDroid>`_
 
 tweak
 ^^^^^
@@ -10955,6 +10963,7 @@ watchos
 * `fatbobman/PersistentHistoryTrackingKit <https://github.com/fatbobman/PersistentHistoryTrackingKit>`_
 * `lynns-lab/ABIBridge <https://github.com/lynns-lab/ABIBridge>`_
 * `madsmtm/objc2 <https://github.com/madsmtm/objc2>`_
+* `tiann/iDroid <https://github.com/tiann/iDroid>`_
 
 wayland
 ^^^^^^^
