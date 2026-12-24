@@ -4327,7 +4327,6 @@ groovy
 gtk4
 ^^^^
 
-* `TableProApp/TablePro <https://github.com/TableProApp/TablePro>`_
 * `lgse/strata <https://github.com/lgse/strata>`_
 
 gui
@@ -11177,6 +11176,7 @@ windows
 * `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
 * `PerryTS/perry <https://github.com/PerryTS/perry>`_
 * `Ray-lea/Argus <https://github.com/Ray-lea/Argus>`_
+* `TableProApp/TablePro <https://github.com/TableProApp/TablePro>`_
 * `keepassxreboot/keepassxc <https://github.com/keepassxreboot/keepassxc>`_
 * `komi-store/komi-store <https://github.com/komi-store/komi-store>`_
 * `massgravel/Microsoft-Activation-Scripts <https://github.com/massgravel/Microsoft-Activation-Scripts>`_
