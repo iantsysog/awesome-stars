@@ -94,6 +94,7 @@ Others
 * `VeryBaaad/HMA-OSS <https://github.com/VeryBaaad/HMA-OSS>`_
 * `Vstory/ColorOSGalleryNomediaGuard <https://github.com/Vstory/ColorOSGalleryNomediaGuard>`_
 * `YD-233/kimi-break <https://github.com/YD-233/kimi-break>`_
+* `YuKongA/oplus-connect <https://github.com/YuKongA/oplus-connect>`_
 * `Yyilin001/TurboList <https://github.com/Yyilin001/TurboList>`_
 * `Zollerboy1/SwiftCommand <https://github.com/Zollerboy1/SwiftCommand>`_
 * `ZzzLc0405/photo-abstract-editorial <https://github.com/ZzzLc0405/photo-abstract-editorial>`_
@@ -204,6 +205,7 @@ Others
 * `opa334/TrollStore <https://github.com/opa334/TrollStore>`_
 * `orris-inc/orris <https://github.com/orris-inc/orris>`_
 * `osm0sis/PlayIntegrityFork <https://github.com/osm0sis/PlayIntegrityFork>`_
+* `owngoal-dev/xcodebuild-linux-action-arm64 <https://github.com/owngoal-dev/xcodebuild-linux-action-arm64>`_
 * `p-x9/ObfuscateMacro <https://github.com/p-x9/ObfuscateMacro>`_
 * `p-x9/swift-asm-macro <https://github.com/p-x9/swift-asm-macro>`_
 * `patch-release/patch-swift <https://github.com/patch-release/patch-swift>`_
@@ -3319,6 +3321,11 @@ dsh-skill
 * `Alice39s/agent-stash <https://github.com/Alice39s/agent-stash>`_
 * `tw93/Mole <https://github.com/tw93/Mole>`_
 
+dsl
+^^^
+
+* `theos/orion <https://github.com/theos/orion>`_
+
 duckdb
 ^^^^^^
 
@@ -4926,6 +4933,7 @@ ios
 * `sindresorhus/Defaults <https://github.com/sindresorhus/Defaults>`_
 * `square/workflow-swift <https://github.com/square/workflow-swift>`_
 * `terrakok/kmp-awesome <https://github.com/terrakok/kmp-awesome>`_
+* `theos/orion <https://github.com/theos/orion>`_
 * `tiann/iDroid <https://github.com/tiann/iDroid>`_
 * `tuist/XcodeProj <https://github.com/tuist/XcodeProj>`_
 * `utmapp/UTM <https://github.com/utmapp/UTM>`_
@@ -5084,6 +5092,7 @@ jailbreak
 ^^^^^^^^^
 
 * `owngoal-dev/TrollRecorder <https://github.com/owngoal-dev/TrollRecorder>`_
+* `theos/orion <https://github.com/theos/orion>`_
 * `utmapp/UTM <https://github.com/utmapp/UTM>`_
 
 jailbreak-detection
@@ -6043,6 +6052,7 @@ macos
 * `sunnyyoung/WeChatTweak <https://github.com/sunnyyoung/WeChatTweak>`_
 * `superhighfives/pika <https://github.com/superhighfives/pika>`_
 * `syncthing/syncthing-macos <https://github.com/syncthing/syncthing-macos>`_
+* `theos/orion <https://github.com/theos/orion>`_
 * `tiann/iDroid <https://github.com/tiann/iDroid>`_
 * `topgrade-rs/topgrade <https://github.com/topgrade-rs/topgrade>`_
 * `trycua/cua <https://github.com/trycua/cua>`_
@@ -7049,6 +7059,7 @@ objective-c
 * `mhdhejazi/Dynamic <https://github.com/mhdhejazi/Dynamic>`_
 * `mulle-objc/mulle-objc-runtime <https://github.com/mulle-objc/mulle-objc-runtime>`_
 * `syncthing/syncthing-macos <https://github.com/syncthing/syncthing-macos>`_
+* `theos/orion <https://github.com/theos/orion>`_
 * `tuist/XcodeProj <https://github.com/tuist/XcodeProj>`_
 
 observability
@@ -8549,6 +8560,7 @@ runtime
 * `bytecodealliance/wasmtime <https://github.com/bytecodealliance/wasmtime>`_
 * `mulle-objc/mulle-objc-runtime <https://github.com/mulle-objc/mulle-objc-runtime>`_
 * `open-circle/valibot <https://github.com/open-circle/valibot>`_
+* `theos/orion <https://github.com/theos/orion>`_
 
 runtime-typechecking
 ^^^^^^^^^^^^^^^^^^^^
@@ -9552,6 +9564,7 @@ swift
 * `superhighfives/pika <https://github.com/superhighfives/pika>`_
 * `swiftwasm/WasmKit <https://github.com/swiftwasm/WasmKit>`_
 * `syncthing/syncthing-macos <https://github.com/syncthing/syncthing-macos>`_
+* `theos/orion <https://github.com/theos/orion>`_
 * `toprakdeviren/msf <https://github.com/toprakdeviren/msf>`_
 * `trycua/cua <https://github.com/trycua/cua>`_
 * `tuist/XcodeProj <https://github.com/tuist/XcodeProj>`_
@@ -9768,6 +9781,7 @@ swizzling
 ^^^^^^^^^
 
 * `p-x9/swift-fishhook <https://github.com/p-x9/swift-fishhook>`_
+* `theos/orion <https://github.com/theos/orion>`_
 
 symbols
 ^^^^^^^
@@ -10058,6 +10072,11 @@ theorem-proving
 ^^^^^^^^^^^^^^^
 
 * `rocq-prover/rocq <https://github.com/rocq-prover/rocq>`_
+
+theos
+^^^^^
+
+* `theos/orion <https://github.com/theos/orion>`_
 
 thorium-browser
 ^^^^^^^^^^^^^^^

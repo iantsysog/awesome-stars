@@ -451,6 +451,7 @@ Python
 * `nikopueringer/CorridorKey <https://github.com/nikopueringer/CorridorKey>`_
 * `nullmoth/1401 <https://github.com/nullmoth/1401>`_
 * `oozoofrog/swiftlang-wiki <https://github.com/oozoofrog/swiftlang-wiki>`_
+* `owngoal-dev/xcodebuild-linux-action-arm64 <https://github.com/owngoal-dev/xcodebuild-linux-action-arm64>`_
 * `package-url/purl-spec <https://github.com/package-url/purl-spec>`_
 * `profusion/sgqlc <https://github.com/profusion/sgqlc>`_
 * `pydantic/httpx2 <https://github.com/pydantic/httpx2>`_
@@ -498,6 +499,7 @@ Rust
 * `TeddyHuang-00/sshping <https://github.com/TeddyHuang-00/sshping>`_
 * `Tools-cx-app/meta-magic_mount-rs <https://github.com/Tools-cx-app/meta-magic_mount-rs>`_
 * `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
+* `YuKongA/oplus-connect <https://github.com/YuKongA/oplus-connect>`_
 * `amll-dev/amll-ttml-db <https://github.com/amll-dev/amll-ttml-db>`_
 * `anomalyco/rift <https://github.com/anomalyco/rift>`_
 * `arxanas/git-branchless <https://github.com/arxanas/git-branchless>`_
@@ -758,6 +760,7 @@ Swift
 * `swiftlang/swift-markdown <https://github.com/swiftlang/swift-markdown>`_
 * `swiftlang/swift-serialization <https://github.com/swiftlang/swift-serialization>`_
 * `swiftwasm/WasmKit <https://github.com/swiftwasm/WasmKit>`_
+* `theos/orion <https://github.com/theos/orion>`_
 * `tokijh/ViewCondition <https://github.com/tokijh/ViewCondition>`_
 * `trickart/PBXProjKit <https://github.com/trickart/PBXProjKit>`_
 * `tuist/XcodeProj <https://github.com/tuist/XcodeProj>`_

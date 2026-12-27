@@ -51,6 +51,7 @@ APP: Miscellaneous
 * `meta/sapling <https://github.com/meta/sapling>`_
 * `mgth/mpv-omniphony <https://github.com/mgth/mpv-omniphony>`_
 * `ouch-org/ouch <https://github.com/ouch-org/ouch>`_
+* `owngoal-dev/xcodebuild-linux-action-arm64 <https://github.com/owngoal-dev/xcodebuild-linux-action-arm64>`_
 * `oxipng/oxipng <https://github.com/oxipng/oxipng>`_
 * `package-url/purl-spec <https://github.com/package-url/purl-spec>`_
 * `pinchen147/PageFlow <https://github.com/pinchen147/PageFlow>`_
@@ -510,6 +511,7 @@ LANG: Swift
 * `swiftlang/swift-markdown <https://github.com/swiftlang/swift-markdown>`_
 * `swiftlang/swift-serialization <https://github.com/swiftlang/swift-serialization>`_
 * `swiftwasm/WasmKit <https://github.com/swiftwasm/WasmKit>`_
+* `theos/orion <https://github.com/theos/orion>`_
 * `tiqian-cjk/tiqian <https://github.com/tiqian-cjk/tiqian>`_
 * `tokijh/ViewCondition <https://github.com/tokijh/ViewCondition>`_
 * `toprakdeviren/msf <https://github.com/toprakdeviren/msf>`_
@@ -720,6 +722,7 @@ PLAT: Linux
 * `SethRobinson/Patchy <https://github.com/SethRobinson/Patchy>`_
 * `SukkaW/dnscontrol-gitops-template <https://github.com/SukkaW/dnscontrol-gitops-template>`_
 * `TwiN/gatus <https://github.com/TwiN/gatus>`_
+* `YuKongA/oplus-connect <https://github.com/YuKongA/oplus-connect>`_
 * `YuKongA/payload_extract_gui <https://github.com/YuKongA/payload_extract_gui>`_
 * `abiosoft/colima <https://github.com/abiosoft/colima>`_
 * `akazwz/hostc <https://github.com/akazwz/hostc>`_
@@ -879,6 +882,7 @@ PLAT: macOS
 * `Torteous44/radioform <https://github.com/Torteous44/radioform>`_
 * `TuringSoftware/CrystalFetch <https://github.com/TuringSoftware/CrystalFetch>`_
 * `XcodesOrg/XcodesApp <https://github.com/XcodesOrg/XcodesApp>`_
+* `YuKongA/oplus-connect <https://github.com/YuKongA/oplus-connect>`_
 * `YuKongA/payload_extract_gui <https://github.com/YuKongA/payload_extract_gui>`_
 * `abiosoft/colima <https://github.com/abiosoft/colima>`_
 * `abue-ammar/tinycast <https://github.com/abue-ammar/tinycast>`_
