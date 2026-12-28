@@ -427,6 +427,7 @@ Python
 * `RXLX-CHINA/Airport-Canvas <https://github.com/RXLX-CHINA/Airport-Canvas>`_
 * `Rainbow-Dreamer/musicpy <https://github.com/Rainbow-Dreamer/musicpy>`_
 * `ReactiveX/RxPY <https://github.com/ReactiveX/RxPY>`_
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `TakWolf/ark-pixel-font <https://github.com/TakWolf/ark-pixel-font>`_
 * `WeblateOrg/weblate <https://github.com/WeblateOrg/weblate>`_
 * `aosstudio/avd <https://github.com/aosstudio/avd>`_

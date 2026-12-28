@@ -23,6 +23,7 @@ APP: Miscellaneous
 * `Nephelium/PhoneticToolbox <https://github.com/Nephelium/PhoneticToolbox>`_
 * `Nongfsq/ftop <https://github.com/Nongfsq/ftop>`_
 * `RXLX-CHINA/Airport-Canvas <https://github.com/RXLX-CHINA/Airport-Canvas>`_
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `YuKongA/payload_extract_gui <https://github.com/YuKongA/payload_extract_gui>`_
 * `aliveranme/BBDown <https://github.com/aliveranme/BBDown>`_
 * `anchore/syft <https://github.com/anchore/syft>`_

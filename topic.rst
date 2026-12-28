@@ -560,6 +560,7 @@ altivec
 altstore
 ^^^^^^^^
 
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `SideStore/SideStore <https://github.com/SideStore/SideStore>`_
 
 analytics
@@ -2288,6 +2289,7 @@ compose-multiplatform
 ^^^^^^^^^^^^^^^^^^^^^
 
 * `Kyant0/AndroidLiquidGlass <https://github.com/Kyant0/AndroidLiquidGlass>`_
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `compose-miuix-ui/miuix <https://github.com/compose-miuix-ui/miuix>`_
 * `komi-store/komi-store <https://github.com/komi-store/komi-store>`_
 * `mikepenz/AboutLibraries <https://github.com/mikepenz/AboutLibraries>`_
@@ -2582,6 +2584,11 @@ creative-coding
 ^^^^^^^^^^^^^^^
 
 * `DavidHDev/canvas-ui <https://github.com/DavidHDev/canvas-ui>`_
+
+cross-compilation
+^^^^^^^^^^^^^^^^^
+
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 
 cross-platform
 ^^^^^^^^^^^^^^
@@ -3107,6 +3114,7 @@ django
 dmg
 ^^^
 
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `chocoford/SwiftyDMG <https://github.com/chocoford/SwiftyDMG>`_
 * `ungoogled-software/ungoogled-chromium-macos <https://github.com/ungoogled-software/ungoogled-chromium-macos>`_
 
@@ -4120,6 +4128,11 @@ github
 * `whoisyurii/checkmygit <https://github.com/whoisyurii/checkmygit>`_
 * `yanyongyu/githubkit <https://github.com/yanyongyu/githubkit>`_
 
+github-actions
+^^^^^^^^^^^^^^
+
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
+
 github-api
 ^^^^^^^^^^
 
@@ -4194,6 +4207,7 @@ golang
 ^^^^^^
 
 * `JetBrains/go-modern-guidelines <https://github.com/JetBrains/go-modern-guidelines>`_
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `TwiN/gatus <https://github.com/TwiN/gatus>`_
 * `alecthomas/kong <https://github.com/alecthomas/kong>`_
 * `anchore/syft <https://github.com/anchore/syft>`_
@@ -4901,6 +4915,7 @@ ios
 * `Mijick/Camera <https://github.com/Mijick/Camera>`_
 * `NSStudent/TearKit <https://github.com/NSStudent/TearKit>`_
 * `PerryTS/perry <https://github.com/PerryTS/perry>`_
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `SideStore/SideStore <https://github.com/SideStore/SideStore>`_
 * `SteliyanH/kadr <https://github.com/SteliyanH/kadr>`_
 * `TableProApp/TablePro <https://github.com/TableProApp/TablePro>`_
@@ -4989,6 +5004,7 @@ iosmath
 ipa
 ^^^
 
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `claration/feather <https://github.com/claration/feather>`_
 * `majd/ipatool <https://github.com/majd/ipatool>`_
 
@@ -5470,6 +5486,7 @@ kotlin-flow
 kotlin-multiplatform
 ^^^^^^^^^^^^^^^^^^^^
 
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `komi-store/komi-store <https://github.com/komi-store/komi-store>`_
 * `mikepenz/AboutLibraries <https://github.com/mikepenz/AboutLibraries>`_
 * `terrakok/kmp-awesome <https://github.com/terrakok/kmp-awesome>`_
@@ -5679,7 +5696,9 @@ linux
 ^^^^^
 
 * `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `TableProApp/TablePro <https://github.com/TableProApp/TablePro>`_
+* `ac0d3r/machbox <https://github.com/ac0d3r/machbox>`_
 * `keepassxreboot/keepassxc <https://github.com/keepassxreboot/keepassxc>`_
 * `komi-store/komi-store <https://github.com/komi-store/komi-store>`_
 * `lgse/strata <https://github.com/lgse/strata>`_
@@ -5998,6 +6017,7 @@ macos
 * `Nongfsq/ftop <https://github.com/Nongfsq/ftop>`_
 * `PeronGH/esp32-universal-control <https://github.com/PeronGH/esp32-universal-control>`_
 * `PerryTS/perry <https://github.com/PerryTS/perry>`_
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `SteliyanH/kadr <https://github.com/SteliyanH/kadr>`_
 * `TableProApp/TablePro <https://github.com/TableProApp/TablePro>`_
 * `XcodesOrg/XcodesApp <https://github.com/XcodesOrg/XcodesApp>`_
@@ -8579,6 +8599,7 @@ rust
 * `DioxusLabs/taffy <https://github.com/DioxusLabs/taffy>`_
 * `Koimsurai/Arke <https://github.com/Koimsurai/Arke>`_
 * `Ray-lea/Argus <https://github.com/Ray-lea/Argus>`_
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `TableProApp/TablePro <https://github.com/TableProApp/TablePro>`_
 * `TeddyHuang-00/sshping <https://github.com/TeddyHuang-00/sshping>`_
 * `Tools-cx-app/meta-magic_mount-rs <https://github.com/Tools-cx-app/meta-magic_mount-rs>`_
@@ -9493,6 +9514,7 @@ swift
 * `Mijick/Camera <https://github.com/Mijick/Camera>`_
 * `Moya/Moya <https://github.com/Moya/Moya>`_
 * `Nongfsq/ftop <https://github.com/Nongfsq/ftop>`_
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `SteliyanH/kadr <https://github.com/SteliyanH/kadr>`_
 * `Swift-CowBox/Swift-CowBox <https://github.com/Swift-CowBox/Swift-CowBox>`_
 * `SwiftedMind/Tessera <https://github.com/SwiftedMind/Tessera>`_
@@ -9670,6 +9692,7 @@ swift6
 swiftdata
 ^^^^^^^^^
 
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `asymbas/datastorekit <https://github.com/asymbas/datastorekit>`_
 * `fatbobman/CoreDataEvolution <https://github.com/fatbobman/CoreDataEvolution>`_
 
@@ -9713,6 +9736,7 @@ swiftui
 * `Lessica/Reveil <https://github.com/Lessica/Reveil>`_
 * `Mijick/Camera <https://github.com/Mijick/Camera>`_
 * `NSStudent/TearKit <https://github.com/NSStudent/TearKit>`_
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `SteliyanH/kadr <https://github.com/SteliyanH/kadr>`_
 * `SwiftedMind/Tessera <https://github.com/SwiftedMind/Tessera>`_
 * `XcodesOrg/XcodesApp <https://github.com/XcodesOrg/XcodesApp>`_
@@ -9972,6 +9996,11 @@ terminal
 * `fish-shell/fish-shell <https://github.com/fish-shell/fish-shell>`_
 * `microsoft/edit <https://github.com/microsoft/edit>`_
 * `sharkdp/hyperfine <https://github.com/sharkdp/hyperfine>`_
+
+termux
+^^^^^^
+
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 
 test
 ^^^^
@@ -10829,6 +10858,7 @@ vision-transformer
 visionos
 ^^^^^^^^
 
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `fatbobman/PersistentHistoryTrackingKit <https://github.com/fatbobman/PersistentHistoryTrackingKit>`_
 * `harflabs/SwiftVLC <https://github.com/harflabs/SwiftVLC>`_
 * `lynns-lab/ABIBridge <https://github.com/lynns-lab/ABIBridge>`_
@@ -11195,6 +11225,7 @@ windows
 * `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
 * `PerryTS/perry <https://github.com/PerryTS/perry>`_
 * `Ray-lea/Argus <https://github.com/Ray-lea/Argus>`_
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `TableProApp/TablePro <https://github.com/TableProApp/TablePro>`_
 * `keepassxreboot/keepassxc <https://github.com/keepassxreboot/keepassxc>`_
 * `komi-store/komi-store <https://github.com/komi-store/komi-store>`_
@@ -11256,6 +11287,11 @@ workflow
 * `square/workflow-kotlin <https://github.com/square/workflow-kotlin>`_
 * `square/workflow-swift <https://github.com/square/workflow-swift>`_
 
+wsl2
+^^^^
+
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
+
 wwdc25
 ^^^^^^
 
@@ -11270,6 +11306,11 @@ x
 ^
 
 * `zedeus/nitter <https://github.com/zedeus/nitter>`_
+
+xcframework
+^^^^^^^^^^^
+
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 
 xcode
 ^^^^^
