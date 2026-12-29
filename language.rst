@@ -79,6 +79,7 @@ C++
 * `NEURAX-FX/Widevine-deviceUniqueId <https://github.com/NEURAX-FX/Widevine-deviceUniqueId>`_
 * `SethRobinson/Patchy <https://github.com/SethRobinson/Patchy>`_
 * `TelegramMessenger/twidget <https://github.com/TelegramMessenger/twidget>`_
+* `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
 * `XiaoTong6666/FuseHide <https://github.com/XiaoTong6666/FuseHide>`_
 * `aviraxp/ZN-hostsredirect <https://github.com/aviraxp/ZN-hostsredirect>`_
 * `changkun/modern-cpp-tutorial <https://github.com/changkun/modern-cpp-tutorial>`_
@@ -268,6 +269,7 @@ Kotlin
 * `Mygod/VPNHotspot <https://github.com/Mygod/VPNHotspot>`_
 * `NEORUAA/Glasmio <https://github.com/NEORUAA/Glasmio>`_
 * `NEORUAA/WeType_UI_Enhanced <https://github.com/NEORUAA/WeType_UI_Enhanced>`_
+* `NarYuki/Droidmony <https://github.com/NarYuki/Droidmony>`_
 * `NekoyaHouse/Epsilon <https://github.com/NekoyaHouse/Epsilon>`_
 * `Riteshp2001/mpvRx <https://github.com/Riteshp2001/mpvRx>`_
 * `SchildiChat/schildichat-android-next <https://github.com/SchildiChat/schildichat-android-next>`_
@@ -499,7 +501,6 @@ Rust
 * `Ray-lea/Argus <https://github.com/Ray-lea/Argus>`_
 * `TeddyHuang-00/sshping <https://github.com/TeddyHuang-00/sshping>`_
 * `Tools-cx-app/meta-magic_mount-rs <https://github.com/Tools-cx-app/meta-magic_mount-rs>`_
-* `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
 * `YuKongA/oplus-connect <https://github.com/YuKongA/oplus-connect>`_
 * `amll-dev/amll-ttml-db <https://github.com/amll-dev/amll-ttml-db>`_
 * `anomalyco/rift <https://github.com/anomalyco/rift>`_

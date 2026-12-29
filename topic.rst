@@ -64,6 +64,7 @@ Others
 * `MxIris-Reverse-Engineering/MachOSwiftSection <https://github.com/MxIris-Reverse-Engineering/MachOSwiftSection>`_
 * `NEURAX-FX/Widevine-deviceUniqueId <https://github.com/NEURAX-FX/Widevine-deviceUniqueId>`_
 * `NSAntoine/Samra <https://github.com/NSAntoine/Samra>`_
+* `NarYuki/Droidmony <https://github.com/NarYuki/Droidmony>`_
 * `Nephelium/PhoneticToolbox <https://github.com/Nephelium/PhoneticToolbox>`_
 * `OpenBMB/MiniCPM <https://github.com/OpenBMB/MiniCPM>`_
 * `OpenSwiftUIProject/OpenObservation <https://github.com/OpenSwiftUIProject/OpenObservation>`_
