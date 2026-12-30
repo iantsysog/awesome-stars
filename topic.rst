@@ -95,7 +95,6 @@ Others
 * `VeryBaaad/HMA-OSS <https://github.com/VeryBaaad/HMA-OSS>`_
 * `Vstory/ColorOSGalleryNomediaGuard <https://github.com/Vstory/ColorOSGalleryNomediaGuard>`_
 * `YD-233/kimi-break <https://github.com/YD-233/kimi-break>`_
-* `YuKongA/oplus-connect <https://github.com/YuKongA/oplus-connect>`_
 * `Yyilin001/TurboList <https://github.com/Yyilin001/TurboList>`_
 * `Zollerboy1/SwiftCommand <https://github.com/Zollerboy1/SwiftCommand>`_
 * `ZzzLc0405/photo-abstract-editorial <https://github.com/ZzzLc0405/photo-abstract-editorial>`_
@@ -561,7 +560,6 @@ altivec
 altstore
 ^^^^^^^^
 
-* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `SideStore/SideStore <https://github.com/SideStore/SideStore>`_
 
 analytics
@@ -618,6 +616,7 @@ android
 * `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
 * `Vstory/AppErrorNotify <https://github.com/Vstory/AppErrorNotify>`_
 * `XiaoTong6666/Sui <https://github.com/XiaoTong6666/Sui>`_
+* `YuKongA/payload_extract_gui <https://github.com/YuKongA/payload_extract_gui>`_
 * `aistra0528/Hail <https://github.com/aistra0528/Hail>`_
 * `anilbeesetti/nextplayer <https://github.com/anilbeesetti/nextplayer>`_
 * `awesome-android-root/awesome-android-root <https://github.com/awesome-android-root/awesome-android-root>`_
@@ -2105,6 +2104,11 @@ codemirror6
 
 * `MarkEdit-app/MarkEdit <https://github.com/MarkEdit-app/MarkEdit>`_
 
+codesign
+^^^^^^^^
+
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
+
 codex
 ^^^^^
 
@@ -2163,6 +2167,7 @@ coloros
 
 * `Bartixxx32/OnePlus-antirollchecker <https://github.com/Bartixxx32/OnePlus-antirollchecker>`_
 * `ByteJuno/fcmfix-coloros <https://github.com/ByteJuno/fcmfix-coloros>`_
+* `YuKongA/oplus-connect <https://github.com/YuKongA/oplus-connect>`_
 
 combine
 ^^^^^^^
@@ -2290,7 +2295,7 @@ compose-multiplatform
 ^^^^^^^^^^^^^^^^^^^^^
 
 * `Kyant0/AndroidLiquidGlass <https://github.com/Kyant0/AndroidLiquidGlass>`_
-* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
+* `YuKongA/payload_extract_gui <https://github.com/YuKongA/payload_extract_gui>`_
 * `compose-miuix-ui/miuix <https://github.com/compose-miuix-ui/miuix>`_
 * `komi-store/komi-store <https://github.com/komi-store/komi-store>`_
 * `mikepenz/AboutLibraries <https://github.com/mikepenz/AboutLibraries>`_
@@ -2597,6 +2602,7 @@ cross-platform
 * `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
 * `OpenRA/OpenRA <https://github.com/OpenRA/OpenRA>`_
 * `Snaipe/Criterion <https://github.com/Snaipe/Criterion>`_
+* `YuKongA/oplus-connect <https://github.com/YuKongA/oplus-connect>`_
 * `ibireme/yyjson <https://github.com/ibireme/yyjson>`_
 * `keepassxreboot/keepassxc <https://github.com/keepassxreboot/keepassxc>`_
 
@@ -3806,6 +3812,7 @@ florence2
 flutter
 ^^^^^^^
 
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `erweixin/RaTeX <https://github.com/erweixin/RaTeX>`_
 * `localsend/localsend <https://github.com/localsend/localsend>`_
 
@@ -4208,7 +4215,6 @@ golang
 ^^^^^^
 
 * `JetBrains/go-modern-guidelines <https://github.com/JetBrains/go-modern-guidelines>`_
-* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `TwiN/gatus <https://github.com/TwiN/gatus>`_
 * `alecthomas/kong <https://github.com/alecthomas/kong>`_
 * `anchore/syft <https://github.com/anchore/syft>`_
@@ -4424,6 +4430,7 @@ harmonyos
 ^^^^^^^^^
 
 * `PerryTS/perry <https://github.com/PerryTS/perry>`_
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 
 hash
 ^^^^
@@ -5005,7 +5012,6 @@ iosmath
 ipa
 ^^^
 
-* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `claration/feather <https://github.com/claration/feather>`_
 * `majd/ipatool <https://github.com/majd/ipatool>`_
 
@@ -5017,6 +5023,7 @@ ipad
 ipados
 ^^^^^^
 
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `claration/feather <https://github.com/claration/feather>`_
 * `tiann/iDroid <https://github.com/tiann/iDroid>`_
 
@@ -5697,7 +5704,6 @@ linux
 ^^^^^
 
 * `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
-* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `TableProApp/TablePro <https://github.com/TableProApp/TablePro>`_
 * `ac0d3r/machbox <https://github.com/ac0d3r/machbox>`_
 * `keepassxreboot/keepassxc <https://github.com/keepassxreboot/keepassxc>`_
@@ -7202,6 +7208,7 @@ oneplus
 
 * `Bartixxx32/OnePlus-antirollchecker <https://github.com/Bartixxx32/OnePlus-antirollchecker>`_
 * `ByteJuno/fcmfix-coloros <https://github.com/ByteJuno/fcmfix-coloros>`_
+* `YuKongA/oplus-connect <https://github.com/YuKongA/oplus-connect>`_
 
 opam
 ^^^^
@@ -7313,6 +7320,11 @@ operator
 ^^^^^^^^
 
 * `trycua/cua <https://github.com/trycua/cua>`_
+
+oppo
+^^^^
+
+* `YuKongA/oplus-connect <https://github.com/YuKongA/oplus-connect>`_
 
 ops
 ^^^
@@ -8274,6 +8286,11 @@ react-components
 
 * `mui/base-ui <https://github.com/mui/base-ui>`_
 
+react-native
+^^^^^^^^^^^^
+
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
+
 reactive
 ^^^^^^^^
 
@@ -8307,6 +8324,11 @@ real-time-strategy
 
 * `OpenRA/OpenRA <https://github.com/OpenRA/OpenRA>`_
 * `rust-alert/ra2.exe <https://github.com/rust-alert/ra2.exe>`_
+
+realme
+^^^^^^
+
+* `YuKongA/oplus-connect <https://github.com/YuKongA/oplus-connect>`_
 
 recursor
 ^^^^^^^^
@@ -8604,6 +8626,7 @@ rust
 * `TableProApp/TablePro <https://github.com/TableProApp/TablePro>`_
 * `TeddyHuang-00/sshping <https://github.com/TeddyHuang-00/sshping>`_
 * `Tools-cx-app/meta-magic_mount-rs <https://github.com/Tools-cx-app/meta-magic_mount-rs>`_
+* `YuKongA/oplus-connect <https://github.com/YuKongA/oplus-connect>`_
 * `astral-sh/ruff <https://github.com/astral-sh/ruff>`_
 * `bytecodealliance/wasmtime <https://github.com/bytecodealliance/wasmtime>`_
 * `cardisoft/cardinal <https://github.com/cardisoft/cardinal>`_
@@ -9693,7 +9716,6 @@ swift6
 swiftdata
 ^^^^^^^^^
 
-* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `asymbas/datastorekit <https://github.com/asymbas/datastorekit>`_
 * `fatbobman/CoreDataEvolution <https://github.com/fatbobman/CoreDataEvolution>`_
 
@@ -10012,6 +10034,7 @@ test
 testflight
 ^^^^^^^^^^
 
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `rorkai/App-Store-Connect-CLI <https://github.com/rorkai/App-Store-Connect-CLI>`_
 
 testing
@@ -11088,6 +11111,7 @@ web-standards
 webassembly
 ^^^^^^^^^^^
 
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `bytecodealliance/wasmtime <https://github.com/bytecodealliance/wasmtime>`_
 * `elementary-swift/covalent-rpc <https://github.com/elementary-swift/covalent-rpc>`_
 * `swiftwasm/WasmKit <https://github.com/swiftwasm/WasmKit>`_
@@ -11288,11 +11312,6 @@ workflow
 * `square/workflow-kotlin <https://github.com/square/workflow-kotlin>`_
 * `square/workflow-swift <https://github.com/square/workflow-swift>`_
 
-wsl2
-^^^^
-
-* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
-
 wwdc25
 ^^^^^^
 
@@ -11307,11 +11326,6 @@ x
 ^
 
 * `zedeus/nitter <https://github.com/zedeus/nitter>`_
-
-xcframework
-^^^^^^^^^^^
-
-* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 
 xcode
 ^^^^^
@@ -11466,6 +11480,7 @@ zig
 ^^^
 
 * `Fadouse/neko-obfuscator <https://github.com/Fadouse/neko-obfuscator>`_
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `Vexu/arocc <https://github.com/Vexu/arocc>`_
 * `Vexu/i18n-experiment <https://github.com/Vexu/i18n-experiment>`_
 * `lightpanda-io/browser <https://github.com/lightpanda-io/browser>`_
@@ -11564,4 +11579,10 @@ zygisk
 
 * `JingMatrix/NeoZygisk <https://github.com/JingMatrix/NeoZygisk>`_
 * `JingMatrix/Vector <https://github.com/JingMatrix/Vector>`_
+* `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
 * `XiaoTong6666/Sui <https://github.com/XiaoTong6666/Sui>`_
+
+zygisk-next
+^^^^^^^^^^^
+
+* `VeryBaaad/ZNNext <https://github.com/VeryBaaad/ZNNext>`_
