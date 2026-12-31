@@ -2683,6 +2683,7 @@ cua
 cuda
 ^^^^
 
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `clice-io/clice <https://github.com/clice-io/clice>`_
 
 cups
@@ -3812,7 +3813,6 @@ florence2
 flutter
 ^^^^^^^
 
-* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `erweixin/RaTeX <https://github.com/erweixin/RaTeX>`_
 * `localsend/localsend <https://github.com/localsend/localsend>`_
 
@@ -4284,7 +4284,13 @@ gplv2
 gpu
 ^^^
 
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `kennss/SiliconScope <https://github.com/kennss/SiliconScope>`_
+
+gpu-acceleration
+^^^^^^^^^^^^^^^^
+
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 
 gpu-monitor
 ^^^^^^^^^^^
@@ -5494,7 +5500,6 @@ kotlin-flow
 kotlin-multiplatform
 ^^^^^^^^^^^^^^^^^^^^
 
-* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `komi-store/komi-store <https://github.com/komi-store/komi-store>`_
 * `mikepenz/AboutLibraries <https://github.com/mikepenz/AboutLibraries>`_
 * `terrakok/kmp-awesome <https://github.com/terrakok/kmp-awesome>`_
@@ -5993,6 +5998,7 @@ mach
 mach-o
 ^^^^^^
 
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `p-x9/MachOKit <https://github.com/p-x9/MachOKit>`_
 * `p-x9/swift-dwarf <https://github.com/p-x9/swift-dwarf>`_
 
@@ -6459,6 +6465,7 @@ metal
 ^^^^^
 
 * `NSStudent/TearKit <https://github.com/NSStudent/TearKit>`_
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `drumih/turbo-fieldfare <https://github.com/drumih/turbo-fieldfare>`_
 * `kksimp/Mac.apk <https://github.com/kksimp/Mac.apk>`_
 * `nullmoth/nvidia-macos-driver <https://github.com/nullmoth/nvidia-macos-driver>`_
@@ -8286,11 +8293,6 @@ react-components
 
 * `mui/base-ui <https://github.com/mui/base-ui>`_
 
-react-native
-^^^^^^^^^^^^
-
-* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
-
 reactive
 ^^^^^^^^
 
@@ -10034,7 +10036,6 @@ test
 testflight
 ^^^^^^^^^^
 
-* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `rorkai/App-Store-Connect-CLI <https://github.com/rorkai/App-Store-Connect-CLI>`_
 
 testing
@@ -10882,7 +10883,6 @@ vision-transformer
 visionos
 ^^^^^^^^
 
-* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `fatbobman/PersistentHistoryTrackingKit <https://github.com/fatbobman/PersistentHistoryTrackingKit>`_
 * `harflabs/SwiftVLC <https://github.com/harflabs/SwiftVLC>`_
 * `lynns-lab/ABIBridge <https://github.com/lynns-lab/ABIBridge>`_
@@ -10997,6 +10997,7 @@ vulkan
 ^^^^^^
 
 * `NekoyaHouse/Epsilon <https://github.com/NekoyaHouse/Epsilon>`_
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `nullmoth/nvidia-macos-driver <https://github.com/nullmoth/nvidia-macos-driver>`_
 * `zhs852/thufur <https://github.com/zhs852/thufur>`_
 
@@ -11480,7 +11481,6 @@ zig
 ^^^
 
 * `Fadouse/neko-obfuscator <https://github.com/Fadouse/neko-obfuscator>`_
-* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `Vexu/arocc <https://github.com/Vexu/arocc>`_
 * `Vexu/i18n-experiment <https://github.com/Vexu/i18n-experiment>`_
 * `lightpanda-io/browser <https://github.com/lightpanda-io/browser>`_
