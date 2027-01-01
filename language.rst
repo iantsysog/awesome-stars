@@ -225,10 +225,12 @@ Java
 JavaScript
 ^^^^^^^^^^
 
+* `Gar-b-age/CookLikeHOC <https://github.com/Gar-b-age/CookLikeHOC>`_
 * `NeverDecaf/chromium-web-store <https://github.com/NeverDecaf/chromium-web-store>`_
 * `Paidax01/math-curve-loaders <https://github.com/Paidax01/math-curve-loaders>`_
 * `PrismarineJS/mineflayer <https://github.com/PrismarineJS/mineflayer>`_
 * `SukkaW/dnscontrol-gitops-template <https://github.com/SukkaW/dnscontrol-gitops-template>`_
+* `ayaka14732/inject-xdi8 <https://github.com/ayaka14732/inject-xdi8>`_
 * `bindhosts/bindhosts <https://github.com/bindhosts/bindhosts>`_
 * `cinnyapp/cinny-desktop <https://github.com/cinnyapp/cinny-desktop>`_
 * `eamonxg/luci-theme-aurora <https://github.com/eamonxg/luci-theme-aurora>`_
@@ -430,6 +432,7 @@ Python
 * `Rainbow-Dreamer/musicpy <https://github.com/Rainbow-Dreamer/musicpy>`_
 * `ReactiveX/RxPY <https://github.com/ReactiveX/RxPY>`_
 * `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
+* `StarCC0/starcc-py <https://github.com/StarCC0/starcc-py>`_
 * `TakWolf/ark-pixel-font <https://github.com/TakWolf/ark-pixel-font>`_
 * `WeblateOrg/weblate <https://github.com/WeblateOrg/weblate>`_
 * `aosstudio/avd <https://github.com/aosstudio/avd>`_
@@ -636,6 +639,7 @@ Swift
 * `OpenSwiftUIProject/OpenObservation <https://github.com/OpenSwiftUIProject/OpenObservation>`_
 * `OpenSwiftUIProject/OpenSwiftUI <https://github.com/OpenSwiftUIProject/OpenSwiftUI>`_
 * `SideStore/SideStore <https://github.com/SideStore/SideStore>`_
+* `SoCuul/Divano <https://github.com/SoCuul/Divano>`_
 * `SteliyanH/kadr <https://github.com/SteliyanH/kadr>`_
 * `Swift-CowBox/Swift-CowBox <https://github.com/Swift-CowBox/Swift-CowBox>`_
 * `SwiftDevStudent/PhoneNumberKitSwiftUI <https://github.com/SwiftDevStudent/PhoneNumberKitSwiftUI>`_
@@ -851,6 +855,12 @@ TypeScript
 * `voidzero-dev/vite-plus <https://github.com/voidzero-dev/vite-plus>`_
 * `withastro/astro <https://github.com/withastro/astro>`_
 * `yunheshiguang/yunheshiguang-droid <https://github.com/yunheshiguang/yunheshiguang-droid>`_
+
+Typst
+^^^^^
+
+* `guilhermegarcia/phonokit <https://github.com/guilhermegarcia/phonokit>`_
+* `guilhermegarcia/synkit <https://github.com/guilhermegarcia/synkit>`_
 
 Vim Script
 ^^^^^^^^^^

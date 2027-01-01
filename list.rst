@@ -157,12 +157,9 @@ DOMAIN: Security
 ^^^^^^^^^^^^^^^^
 
 * `Cisco-Talos/clamav <https://github.com/Cisco-Talos/clamav>`_
-* `NeverDecaf/chromium-web-store <https://github.com/NeverDecaf/chromium-web-store>`_
 * `Stapxs/pinentry-modern <https://github.com/Stapxs/pinentry-modern>`_
 * `SukkaW/location-guard-ng <https://github.com/SukkaW/location-guard-ng>`_
 * `cryptomator/cryptomator <https://github.com/cryptomator/cryptomator>`_
-* `h4ckf0r0day/obscura <https://github.com/h4ckf0r0day/obscura>`_
-* `imputnet/ublock-origin-crx <https://github.com/imputnet/ublock-origin-crx>`_
 * `keepassxreboot/keepassxc <https://github.com/keepassxreboot/keepassxc>`_
 * `nikopueringer/CorridorKey <https://github.com/nikopueringer/CorridorKey>`_
 * `veracrypt/VeraCrypt <https://github.com/veracrypt/VeraCrypt>`_
@@ -190,6 +187,8 @@ DOMAIN: Typography
 * `cmhughes/latexindent.pl <https://github.com/cmhughes/latexindent.pl>`_
 * `d2lang/d2 <https://github.com/d2lang/d2>`_
 * `gfngfn/SATySFi <https://github.com/gfngfn/SATySFi>`_
+* `guilhermegarcia/phonokit <https://github.com/guilhermegarcia/phonokit>`_
+* `guilhermegarcia/synkit <https://github.com/guilhermegarcia/synkit>`_
 * `kaonashi-tyc/zi2zi-JiT <https://github.com/kaonashi-tyc/zi2zi-JiT>`_
 * `latex3/latex3 <https://github.com/latex3/latex3>`_
 * `qinglee/maoxuan <https://github.com/qinglee/maoxuan>`_
@@ -287,6 +286,7 @@ KNOWHOW: Guidance
 ^^^^^^^^^^^^^^^^^
 
 * `Evian-Zhang/learn-assembly-on-Apple-Silicon-Mac <https://github.com/Evian-Zhang/learn-assembly-on-Apple-Silicon-Mac>`_
+* `Gar-b-age/CookLikeHOC <https://github.com/Gar-b-age/CookLikeHOC>`_
 * `OyatsuSuki/rinshiu-atlas <https://github.com/OyatsuSuki/rinshiu-atlas>`_
 * `PKUFlyingPig/cs-self-learning <https://github.com/PKUFlyingPig/cs-self-learning>`_
 * `changkun/modern-cpp-tutorial <https://github.com/changkun/modern-cpp-tutorial>`_
@@ -369,6 +369,7 @@ LANG: Python
 * `Liam0205/fdwm <https://github.com/Liam0205/fdwm>`_
 * `Rainbow-Dreamer/musicpy <https://github.com/Rainbow-Dreamer/musicpy>`_
 * `ReactiveX/RxPY <https://github.com/ReactiveX/RxPY>`_
+* `StarCC0/starcc-py <https://github.com/StarCC0/starcc-py>`_
 * `astral-sh/ruff <https://github.com/astral-sh/ruff>`_
 * `astral-sh/ty <https://github.com/astral-sh/ty>`_
 * `astral-sh/uv <https://github.com/astral-sh/uv>`_
@@ -702,6 +703,14 @@ PLAT: Apple TV / Android TV
 * `pengchujin/aerial-tv <https://github.com/pengchujin/aerial-tv>`_
 * `yichengchen/ATV-Bilibili-demo <https://github.com/yichengchen/ATV-Bilibili-demo>`_
 
+PLAT: Browser
+^^^^^^^^^^^^^
+
+* `NeverDecaf/chromium-web-store <https://github.com/NeverDecaf/chromium-web-store>`_
+* `ayaka14732/inject-xdi8 <https://github.com/ayaka14732/inject-xdi8>`_
+* `h4ckf0r0day/obscura <https://github.com/h4ckf0r0day/obscura>`_
+* `imputnet/ublock-origin-crx <https://github.com/imputnet/ublock-origin-crx>`_
+
 PLAT: HarmonyOS
 ^^^^^^^^^^^^^^^
 
@@ -720,7 +729,6 @@ PLAT: Linux
 * `Losses/rune <https://github.com/Losses/rune>`_
 * `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
 * `NLnetLabs/unbound <https://github.com/NLnetLabs/unbound>`_
-* `NeverDecaf/chromium-web-store <https://github.com/NeverDecaf/chromium-web-store>`_
 * `SethRobinson/Patchy <https://github.com/SethRobinson/Patchy>`_
 * `SukkaW/dnscontrol-gitops-template <https://github.com/SukkaW/dnscontrol-gitops-template>`_
 * `TwiN/gatus <https://github.com/TwiN/gatus>`_
@@ -742,10 +750,8 @@ PLAT: Linux
 * `ghostty-org/ghostty <https://github.com/ghostty-org/ghostty>`_
 * `go-acme/lego <https://github.com/go-acme/lego>`_
 * `grafana/grafana <https://github.com/grafana/grafana>`_
-* `h4ckf0r0day/obscura <https://github.com/h4ckf0r0day/obscura>`_
 * `henrygd/beszel <https://github.com/henrygd/beszel>`_
 * `iDescriptor/iDescriptor <https://github.com/iDescriptor/iDescriptor>`_
-* `imputnet/ublock-origin-crx <https://github.com/imputnet/ublock-origin-crx>`_
 * `keepassxreboot/keepassxc <https://github.com/keepassxreboot/keepassxc>`_
 * `komi-store/komi-store <https://github.com/komi-store/komi-store>`_
 * `kunobi-ninja/kache <https://github.com/kunobi-ninja/kache>`_
@@ -791,7 +797,6 @@ PLAT: Windows
 * `Losses/rune <https://github.com/Losses/rune>`_
 * `Lymphatus/caesium-image-compressor <https://github.com/Lymphatus/caesium-image-compressor>`_
 * `Nephelium/PhoneticToolbox <https://github.com/Nephelium/PhoneticToolbox>`_
-* `NeverDecaf/chromium-web-store <https://github.com/NeverDecaf/chromium-web-store>`_
 * `Ray-lea/Argus <https://github.com/Ray-lea/Argus>`_
 * `SethRobinson/Patchy <https://github.com/SethRobinson/Patchy>`_
 * `Stapxs/pinentry-modern <https://github.com/Stapxs/pinentry-modern>`_
@@ -799,9 +804,7 @@ PLAT: Windows
 * `aosstudio/avd <https://github.com/aosstudio/avd>`_
 * `cinnyapp/cinny-desktop <https://github.com/cinnyapp/cinny-desktop>`_
 * `cryptomator/cryptomator <https://github.com/cryptomator/cryptomator>`_
-* `h4ckf0r0day/obscura <https://github.com/h4ckf0r0day/obscura>`_
 * `iDescriptor/iDescriptor <https://github.com/iDescriptor/iDescriptor>`_
-* `imputnet/ublock-origin-crx <https://github.com/imputnet/ublock-origin-crx>`_
 * `keepassxreboot/keepassxc <https://github.com/keepassxreboot/keepassxc>`_
 * `komi-store/komi-store <https://github.com/komi-store/komi-store>`_
 * `kunobi-ninja/kache <https://github.com/kunobi-ninja/kache>`_
@@ -875,10 +878,10 @@ PLAT: macOS
 * `Mcrich-LLC/DocB <https://github.com/Mcrich-LLC/DocB>`_
 * `NSAntoine/Samra <https://github.com/NSAntoine/Samra>`_
 * `Nephelium/PhoneticToolbox <https://github.com/Nephelium/PhoneticToolbox>`_
-* `NeverDecaf/chromium-web-store <https://github.com/NeverDecaf/chromium-web-store>`_
 * `Nongfsq/ftop <https://github.com/Nongfsq/ftop>`_
 * `PeronGH/esp32-universal-control <https://github.com/PeronGH/esp32-universal-control>`_
 * `SethRobinson/Patchy <https://github.com/SethRobinson/Patchy>`_
+* `SoCuul/Divano <https://github.com/SoCuul/Divano>`_
 * `Stapxs/pinentry-modern <https://github.com/Stapxs/pinentry-modern>`_
 * `TableProApp/TablePro <https://github.com/TableProApp/TablePro>`_
 * `Torteous44/radioform <https://github.com/Torteous44/radioform>`_
@@ -906,12 +909,10 @@ PLAT: macOS
 * `fif7y/dimble <https://github.com/fif7y/dimble>`_
 * `ganeshrvel/openmtp <https://github.com/ganeshrvel/openmtp>`_
 * `ghostty-org/ghostty <https://github.com/ghostty-org/ghostty>`_
-* `h4ckf0r0day/obscura <https://github.com/h4ckf0r0day/obscura>`_
 * `iAmCorey/birth <https://github.com/iAmCorey/birth>`_
 * `iDescriptor/iDescriptor <https://github.com/iDescriptor/iDescriptor>`_
 * `idawnlight/ShichiZip <https://github.com/idawnlight/ShichiZip>`_
 * `iina/iina <https://github.com/iina/iina>`_
-* `imputnet/ublock-origin-crx <https://github.com/imputnet/ublock-origin-crx>`_
 * `insidegui/AssetCatalogTinkerer <https://github.com/insidegui/AssetCatalogTinkerer>`_
 * `insidegui/VirtualBuddy <https://github.com/insidegui/VirtualBuddy>`_
 * `ivg-design/SidebarFavorites <https://github.com/ivg-design/SidebarFavorites>`_

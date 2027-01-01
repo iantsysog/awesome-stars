@@ -28,6 +28,7 @@ Others
 * `Dr-TSNG/fancyboot <https://github.com/Dr-TSNG/fancyboot>`_
 * `DrWhax/unfairplay <https://github.com/DrWhax/unfairplay>`_
 * `Droid-VM/DroidVM <https://github.com/Droid-VM/DroidVM>`_
+* `Gar-b-age/CookLikeHOC <https://github.com/Gar-b-age/CookLikeHOC>`_
 * `HammingDev/haiming-app-monetization <https://github.com/HammingDev/haiming-app-monetization>`_
 * `Hisn00w/ASu-skills <https://github.com/Hisn00w/ASu-skills>`_
 * `HuangZhuoRui/LocationSpoofer <https://github.com/HuangZhuoRui/LocationSpoofer>`_
@@ -78,6 +79,7 @@ Others
 * `SagerNet/sing-box <https://github.com/SagerNet/sing-box>`_
 * `SchildiChat/schildichat-android-next <https://github.com/SchildiChat/schildichat-android-next>`_
 * `SlimeNull/OppoCustomSideButtonFunctions <https://github.com/SlimeNull/OppoCustomSideButtonFunctions>`_
+* `SoCuul/Divano <https://github.com/SoCuul/Divano>`_
 * `Stapxs/pinentry-modern <https://github.com/Stapxs/pinentry-modern>`_
 * `SukkaW/nolyfill <https://github.com/SukkaW/nolyfill>`_
 * `SuperTurtleDev/gbl_root_canoe <https://github.com/SuperTurtleDev/gbl_root_canoe>`_
@@ -1520,6 +1522,11 @@ browser-engine
 
 * `LadybirdBrowser/ladybird <https://github.com/LadybirdBrowser/ladybird>`_
 
+browser-extension
+^^^^^^^^^^^^^^^^^
+
+* `ayaka14732/inject-xdi8 <https://github.com/ayaka14732/inject-xdi8>`_
+
 btop
 ^^^^
 
@@ -1763,8 +1770,14 @@ chinese
 ^^^^^^^
 
 * `BYVoid/OpenCC <https://github.com/BYVoid/OpenCC>`_
+* `StarCC0/starcc-py <https://github.com/StarCC0/starcc-py>`_
 * `TakWolf/ark-pixel-font <https://github.com/TakWolf/ark-pixel-font>`_
 * `zotero-chinese/styles <https://github.com/zotero-chinese/styles>`_
+
+chinese-characters
+^^^^^^^^^^^^^^^^^^
+
+* `StarCC0/starcc-py <https://github.com/StarCC0/starcc-py>`_
 
 chinese-conversion
 ^^^^^^^^^^^^^^^^^^
@@ -1780,6 +1793,11 @@ chinese-font
 ^^^^^^^^^^^^
 
 * `wangwenho/HanziGen <https://github.com/wangwenho/HanziGen>`_
+
+chinese-language
+^^^^^^^^^^^^^^^^
+
+* `StarCC0/starcc-py <https://github.com/StarCC0/starcc-py>`_
 
 chinese-simplified
 ^^^^^^^^^^^^^^^^^^
@@ -1810,6 +1828,7 @@ chrome-extension
 ^^^^^^^^^^^^^^^^
 
 * `NeverDecaf/chromium-web-store <https://github.com/NeverDecaf/chromium-web-store>`_
+* `ayaka14732/inject-xdi8 <https://github.com/ayaka14732/inject-xdi8>`_
 * `oh-my-webbridge/oh-my-webbridge <https://github.com/oh-my-webbridge/oh-my-webbridge>`_
 
 chromium
@@ -2448,6 +2467,21 @@ conversational-awareness
 ^^^^^^^^^^^^^^^^^^^^^^^^
 
 * `librepods-org/librepods <https://github.com/librepods-org/librepods>`_
+
+conversion
+^^^^^^^^^^
+
+* `StarCC0/starcc-py <https://github.com/StarCC0/starcc-py>`_
+
+conversion-tool
+^^^^^^^^^^^^^^^
+
+* `StarCC0/starcc-py <https://github.com/StarCC0/starcc-py>`_
+
+converter
+^^^^^^^^^
+
+* `StarCC0/starcc-py <https://github.com/StarCC0/starcc-py>`_
 
 coppa
 ^^^^^
@@ -3758,9 +3792,15 @@ firebase-cloud-messaging
 
 * `ByteJuno/fcmfix-coloros <https://github.com/ByteJuno/fcmfix-coloros>`_
 
+firefox-addon
+^^^^^^^^^^^^^
+
+* `ayaka14732/inject-xdi8 <https://github.com/ayaka14732/inject-xdi8>`_
+
 firefox-extension
 ^^^^^^^^^^^^^^^^^
 
+* `ayaka14732/inject-xdi8 <https://github.com/ayaka14732/inject-xdi8>`_
 * `oh-my-webbridge/oh-my-webbridge <https://github.com/oh-my-webbridge/oh-my-webbridge>`_
 
 firewall
@@ -5145,6 +5185,11 @@ japanese
 
 * `TakWolf/ark-pixel-font <https://github.com/TakWolf/ark-pixel-font>`_
 
+japanese-language
+^^^^^^^^^^^^^^^^^
+
+* `StarCC0/starcc-py <https://github.com/StarCC0/starcc-py>`_
+
 java
 ^^^^
 
@@ -5557,8 +5602,8 @@ laravel
 
 * `shadcn-ui/ui <https://github.com/shadcn-ui/ui>`_
 
-latent-diffusion-model
-^^^^^^^^^^^^^^^^^^^^^^
+latent-diffusion
+^^^^^^^^^^^^^^^^
 
 * `wangwenho/HanziGen <https://github.com/wangwenho/HanziGen>`_
 
@@ -5688,6 +5733,12 @@ lima
 ^^^^
 
 * `abiosoft/colima <https://github.com/abiosoft/colima>`_
+
+linguistics
+^^^^^^^^^^^
+
+* `guilhermegarcia/phonokit <https://github.com/guilhermegarcia/phonokit>`_
+* `guilhermegarcia/synkit <https://github.com/guilhermegarcia/synkit>`_
 
 lint
 ^^^^
@@ -6831,6 +6882,11 @@ native-macos
 
 * `abue-ammar/tinycast <https://github.com/abue-ammar/tinycast>`_
 
+natural-language-processing
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+* `StarCC0/starcc-py <https://github.com/StarCC0/starcc-py>`_
+
 ncp
 ^^^
 
@@ -6926,6 +6982,16 @@ nits
 ^^^^
 
 * `niklasr22/BrightIntosh <https://github.com/niklasr22/BrightIntosh>`_
+
+nlp
+^^^
+
+* `StarCC0/starcc-py <https://github.com/StarCC0/starcc-py>`_
+
+nlp-library
+^^^^^^^^^^^
+
+* `StarCC0/starcc-py <https://github.com/StarCC0/starcc-py>`_
 
 no-revoke
 ^^^^^^^^^
@@ -7678,6 +7744,16 @@ pgp
 
 * `mahaupt/mailgpg <https://github.com/mahaupt/mailgpg>`_
 
+phonetics
+^^^^^^^^^
+
+* `guilhermegarcia/phonokit <https://github.com/guilhermegarcia/phonokit>`_
+
+phonology
+^^^^^^^^^
+
+* `guilhermegarcia/phonokit <https://github.com/guilhermegarcia/phonokit>`_
+
 photo-viewer
 ^^^^^^^^^^^^
 
@@ -8138,6 +8214,7 @@ python
 * `87owo/PYAS <https://github.com/87owo/PYAS>`_
 * `Rainbow-Dreamer/musicpy <https://github.com/Rainbow-Dreamer/musicpy>`_
 * `ReactiveX/RxPY <https://github.com/ReactiveX/RxPY>`_
+* `StarCC0/starcc-py <https://github.com/StarCC0/starcc-py>`_
 * `WeblateOrg/weblate <https://github.com/WeblateOrg/weblate>`_
 * `astral-sh/ruff <https://github.com/astral-sh/ruff>`_
 * `astral-sh/uv <https://github.com/astral-sh/uv>`_
@@ -8875,6 +8952,11 @@ selfhosted
 * `TwiN/gatus <https://github.com/TwiN/gatus>`_
 * `awesome-selfhosted/awesome-selfhosted <https://github.com/awesome-selfhosted/awesome-selfhosted>`_
 
+semantics
+^^^^^^^^^
+
+* `guilhermegarcia/synkit <https://github.com/guilhermegarcia/synkit>`_
+
 sendable
 ^^^^^^^^
 
@@ -9054,6 +9136,7 @@ simplified-chinese
 ^^^^^^^^^^^^^^^^^^
 
 * `BYVoid/OpenCC <https://github.com/BYVoid/OpenCC>`_
+* `StarCC0/starcc-py <https://github.com/StarCC0/starcc-py>`_
 
 sing-box
 ^^^^^^^^
@@ -9321,6 +9404,11 @@ standard-schema
 ^^^^^^^^^^^^^^^
 
 * `open-circle/valibot <https://github.com/open-circle/valibot>`_
+
+starcc
+^^^^^^
+
+* `StarCC0/starcc-py <https://github.com/StarCC0/starcc-py>`_
 
 starship
 ^^^^^^^^
@@ -9859,6 +9947,11 @@ syncthing
 
 * `syncthing/syncthing-macos <https://github.com/syncthing/syncthing-macos>`_
 
+syntax
+^^^^^^
+
+* `guilhermegarcia/synkit <https://github.com/guilhermegarcia/synkit>`_
+
 sysadmin
 ^^^^^^^^
 
@@ -10221,6 +10314,7 @@ traditional-chinese
 ^^^^^^^^^^^^^^^^^^^
 
 * `BYVoid/OpenCC <https://github.com/BYVoid/OpenCC>`_
+* `StarCC0/starcc-py <https://github.com/StarCC0/starcc-py>`_
 
 traffic-monitor
 ^^^^^^^^^^^^^^^
@@ -10425,6 +10519,8 @@ typescript
 typesetting
 ^^^^^^^^^^^
 
+* `guilhermegarcia/phonokit <https://github.com/guilhermegarcia/phonokit>`_
+* `guilhermegarcia/synkit <https://github.com/guilhermegarcia/synkit>`_
 * `sile-typesetter/sile <https://github.com/sile-typesetter/sile>`_
 
 typesetting-system
@@ -10443,6 +10539,12 @@ typography
 
 * `subframe7536/maple-font <https://github.com/subframe7536/maple-font>`_
 * `tiqian-cjk/tiqian <https://github.com/tiqian-cjk/tiqian>`_
+
+typst
+^^^^^
+
+* `guilhermegarcia/phonokit <https://github.com/guilhermegarcia/phonokit>`_
+* `guilhermegarcia/synkit <https://github.com/guilhermegarcia/synkit>`_
 
 udf
 ^^^
@@ -11362,6 +11464,11 @@ xcodeproj
 ^^^^^^^^^
 
 * `tuist/XcodeProj <https://github.com/tuist/XcodeProj>`_
+
+xdi8
+^^^^
+
+* `ayaka14732/inject-xdi8 <https://github.com/ayaka14732/inject-xdi8>`_
 
 xdr
 ^^^
