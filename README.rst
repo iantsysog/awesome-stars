@@ -19,4 +19,4 @@ Credits
 License
 -------
 
-See `COPYING <COPYING>`_. Generated for `iantsysog <https://github.com/iantsysog>`_.
+See `COPYING <COPYING>`_. Generated for `ngyehuiso <https://github.com/ngyehuiso>`_.

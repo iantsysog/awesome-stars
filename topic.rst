@@ -2680,7 +2680,6 @@ csl
 css
 ^^^
 
-* `biomejs/biome <https://github.com/biomejs/biome>`_
 * `diffplug/spotless <https://github.com/diffplug/spotless>`_
 * `saadeghi/daisyui <https://github.com/saadeghi/daisyui>`_
 
@@ -3914,7 +3913,6 @@ formatter
 
 * `JohnnyMorganz/StyLua <https://github.com/JohnnyMorganz/StyLua>`_
 * `belav/csharpier <https://github.com/belav/csharpier>`_
-* `biomejs/biome <https://github.com/biomejs/biome>`_
 * `cmhughes/latexindent.pl <https://github.com/cmhughes/latexindent.pl>`_
 * `diffplug/spotless <https://github.com/diffplug/spotless>`_
 * `google/google-java-format <https://github.com/google/google-java-format>`_
@@ -5207,7 +5205,6 @@ javascript
 
 * `Intentify-app/Intentify <https://github.com/Intentify-app/Intentify>`_
 * `angular/angular <https://github.com/angular/angular>`_
-* `biomejs/biome <https://github.com/biomejs/biome>`_
 * `denoland/deno <https://github.com/denoland/deno>`_
 * `diffplug/spotless <https://github.com/diffplug/spotless>`_
 * `freshframework/fresh <https://github.com/freshframework/fresh>`_
@@ -5280,7 +5277,6 @@ json
 ^^^^
 
 * `apple/pkl <https://github.com/apple/pkl>`_
-* `biomejs/biome <https://github.com/biomejs/biome>`_
 * `buger/jsonparser <https://github.com/buger/jsonparser>`_
 * `ibireme/yyjson <https://github.com/ibireme/yyjson>`_
 * `kstenerud/bonjson <https://github.com/kstenerud/bonjson>`_
@@ -5301,11 +5297,6 @@ json5
 ^^^^^
 
 * `ibireme/yyjson <https://github.com/ibireme/yyjson>`_
-
-jsx
-^^^
-
-* `biomejs/biome <https://github.com/biomejs/biome>`_
 
 junk-cleaner
 ^^^^^^^^^^^^
@@ -5749,7 +5740,6 @@ linter
 ^^^^^^
 
 * `astral-sh/ruff <https://github.com/astral-sh/ruff>`_
-* `biomejs/biome <https://github.com/biomejs/biome>`_
 * `dkorunic/betteralign <https://github.com/dkorunic/betteralign>`_
 * `ktlint/ktlint <https://github.com/ktlint/ktlint>`_
 * `nenadvulic/solid-like-a-rock <https://github.com/nenadvulic/solid-like-a-rock>`_
@@ -9446,7 +9436,6 @@ static-code-analysis
 ^^^^^^^^^^^^^^^^^^^^
 
 * `astral-sh/ruff <https://github.com/astral-sh/ruff>`_
-* `biomejs/biome <https://github.com/biomejs/biome>`_
 
 static-site-generator
 ^^^^^^^^^^^^^^^^^^^^^
@@ -10501,7 +10490,6 @@ typescript
 * `MarkEdit-app/MarkEdit <https://github.com/MarkEdit-app/MarkEdit>`_
 * `PerryTS/perry <https://github.com/PerryTS/perry>`_
 * `angular/angular <https://github.com/angular/angular>`_
-* `biomejs/biome <https://github.com/biomejs/biome>`_
 * `denoland/deno <https://github.com/denoland/deno>`_
 * `diffplug/spotless <https://github.com/diffplug/spotless>`_
 * `drizzle-team/drizzle-orm <https://github.com/drizzle-team/drizzle-orm>`_
@@ -11154,7 +11142,6 @@ web
 ^^^
 
 * `angular/angular <https://github.com/angular/angular>`_
-* `biomejs/biome <https://github.com/biomejs/biome>`_
 * `devld/go-drive <https://github.com/devld/go-drive>`_
 * `karpetrosyan/hishel <https://github.com/karpetrosyan/hishel>`_
 

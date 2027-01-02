@@ -431,7 +431,6 @@ Python
 * `RXLX-CHINA/Airport-Canvas <https://github.com/RXLX-CHINA/Airport-Canvas>`_
 * `Rainbow-Dreamer/musicpy <https://github.com/Rainbow-Dreamer/musicpy>`_
 * `ReactiveX/RxPY <https://github.com/ReactiveX/RxPY>`_
-* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `StarCC0/starcc-py <https://github.com/StarCC0/starcc-py>`_
 * `TakWolf/ark-pixel-font <https://github.com/TakWolf/ark-pixel-font>`_
 * `WeblateOrg/weblate <https://github.com/WeblateOrg/weblate>`_
@@ -502,6 +501,7 @@ Rust
 * `PeronGH/esp32-universal-control <https://github.com/PeronGH/esp32-universal-control>`_
 * `PerryTS/perry <https://github.com/PerryTS/perry>`_
 * `Ray-lea/Argus <https://github.com/Ray-lea/Argus>`_
+* `ShintoKosei/apple-cross-action <https://github.com/ShintoKosei/apple-cross-action>`_
 * `TeddyHuang-00/sshping <https://github.com/TeddyHuang-00/sshping>`_
 * `Tools-cx-app/meta-magic_mount-rs <https://github.com/Tools-cx-app/meta-magic_mount-rs>`_
 * `YuKongA/oplus-connect <https://github.com/YuKongA/oplus-connect>`_
@@ -510,7 +510,6 @@ Rust
 * `arxanas/git-branchless <https://github.com/arxanas/git-branchless>`_
 * `astral-sh/ruff <https://github.com/astral-sh/ruff>`_
 * `astral-sh/uv <https://github.com/astral-sh/uv>`_
-* `biomejs/biome <https://github.com/biomejs/biome>`_
 * `bytecodealliance/wasmtime <https://github.com/bytecodealliance/wasmtime>`_
 * `cardisoft/cardinal <https://github.com/cardisoft/cardinal>`_
 * `daeuniverse/honk <https://github.com/daeuniverse/honk>`_

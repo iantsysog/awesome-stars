@@ -540,7 +540,6 @@ LANG: TypeScript / JavaScript
 * `angular/angular <https://github.com/angular/angular>`_
 * `ax-design/ax-design.github.io <https://github.com/ax-design/ax-design.github.io>`_
 * `barvian/number-flow <https://github.com/barvian/number-flow>`_
-* `biomejs/biome <https://github.com/biomejs/biome>`_
 * `cloudflare/nimbus <https://github.com/cloudflare/nimbus>`_
 * `codse/animata <https://github.com/codse/animata>`_
 * `denoland/deno <https://github.com/denoland/deno>`_
